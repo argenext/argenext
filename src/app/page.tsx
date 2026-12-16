@@ -370,7 +370,7 @@ export default function Home() {
           <p className="font-mono text-xs text-zinc-600">{t.footer.copyright}</p>
         </div>
         <div className="flex items-center gap-6 font-mono text-xs text-zinc-600">
-          <Link href="/apps" className="hover:text-zinc-300 transition">{t.footer.apps}</Link>
+          <Link href="/apps" className="text-zinc-400 hover:text-zinc-200 transition">{t.footer.apps}</Link>
           <p>{t.footer.location}</p>
         </div>
       </footer>

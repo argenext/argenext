@@ -28,7 +28,7 @@ export default function AppsPage() {
           {apps.map((app) => (
             <div
               key={app.slug}
-              className="border border-zinc-800 rounded-lg p-6 hover:border-zinc-700 hover:-translate-y-0.5 hover:shadow-[0_4px_24px_-8px_rgba(59,130,246,0.25)] transition-all duration-300"
+              className="border border-zinc-800 rounded-lg p-6 hover:border-zinc-700 hover:-translate-y-0.5 motion-reduce:transform-none hover:shadow-[0_4px_24px_-8px_rgba(59,130,246,0.25)] transition-all duration-300"
             >
               <div className="flex items-center justify-between mb-3">
                 <h2 className="font-medium text-base">{app.name}</h2>
@@ -77,7 +77,7 @@ export default function AppsPage() {
           </div>
           <p className="font-mono text-xs text-zinc-600">{t.footer.copyright}</p>
         </div>
-        <Link href="/" className="font-mono text-xs text-zinc-600 hover:text-zinc-300 transition">
+        <Link href="/" className="font-mono text-xs text-zinc-400 hover:text-zinc-200 transition">
           {t.apps.back}
         </Link>
       </footer>
