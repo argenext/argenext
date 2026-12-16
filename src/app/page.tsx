@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { motion } from "motion/react";
 import { Globe, Smartphone, Monitor, Cpu, Compass } from "lucide-react";
 import { PixelAvatar } from "@/components/PixelAvatar";
@@ -107,10 +108,10 @@ export default function Home() {
         transition={{ duration: 0.6, ease: "easeOut" }}
         className="flex items-center justify-between mb-32 sm:mb-40"
       >
-        <a href="/" className="font-mono text-base font-medium flex items-center gap-2.5">
+        <Link href="/" className="font-mono text-base font-medium flex items-center gap-2.5">
           <Logo size={26} />
           <span>argenext<span className="text-blue-500">.</span></span>
-        </a>
+        </Link>
         <div className="flex items-center gap-6 sm:gap-8">
           <ul className="hidden sm:flex gap-8 font-mono text-sm text-zinc-400">
             <li><a href="#hizmetler" className="hover:text-white transition">{t.nav.services}</a></li>
@@ -133,7 +134,7 @@ export default function Home() {
           variants={itemVariants}
           className="inline-flex items-center font-mono text-xs px-3 py-1.5 mb-8 border border-zinc-800 rounded-full text-zinc-400"
         >
-          <span className="text-blue-500 mr-2">//</span>
+          <span className="text-blue-500 mr-2">{"//"}</span>
           {t.hero.badge.replace("// ", "")}
         </motion.div>
 

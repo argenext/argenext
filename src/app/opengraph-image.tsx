@@ -33,7 +33,7 @@ export default async function Image() {
             color: "#71717a",
           }}
         >
-          <span style={{ color: "#3b82f6", marginRight: "12px" }}>//</span>
+          <span style={{ color: "#3b82f6", marginRight: "12px" }}>{"//"}</span>
           software studio · ist
         </div>
 
