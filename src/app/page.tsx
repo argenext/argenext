@@ -6,8 +6,8 @@ import { Globe, Smartphone, Monitor, Cpu, Compass } from "lucide-react";
 import { PixelAvatar } from "@/components/PixelAvatar";
 import { MagneticButton } from "@/components/MagneticButton";
 import { useLanguage } from "@/hooks/useLanguage";
-import type { Language } from "@/lib/translations";
 import { Logo } from "@/components/Logo";
+import { LangToggle } from "@/components/LangToggle";
 
 const easeOutExpo: [number, number, number, number] = [0.16, 1, 0.3, 1];
 
@@ -73,26 +73,6 @@ function GithubIcon({ className = "" }: { className?: string }) {
   );
 }
 
-function LangToggle({ lang, setLang }: { lang: Language; setLang: (l: Language) => void }) {
-  return (
-    <div className="font-mono text-xs flex items-center gap-1.5 text-zinc-500">
-      <button
-        onClick={() => setLang("tr")}
-        className={lang === "tr" ? "text-white" : "hover:text-zinc-300 transition"}
-      >
-        {lang === "tr" ? "[tr]" : "tr"}
-      </button>
-      <span className="text-zinc-700">/</span>
-      <button
-        onClick={() => setLang("en")}
-        className={lang === "en" ? "text-white" : "hover:text-zinc-300 transition"}
-      >
-        {lang === "en" ? "[en]" : "en"}
-      </button>
-    </div>
-  );
-}
-
 const cardClass =
   "border border-zinc-800 rounded-lg p-6 hover:border-zinc-700 hover:-translate-y-0.5 hover:shadow-[0_4px_24px_-8px_rgba(59,130,246,0.25)] transition-all duration-300 group";
 
@@ -116,6 +96,7 @@ export default function Home() {
           <ul className="hidden sm:flex gap-8 font-mono text-sm text-zinc-400">
             <li><a href="#hizmetler" className="hover:text-white transition">{t.nav.services}</a></li>
             <li><a href="#urunler" className="hover:text-white transition">{t.nav.products}</a></li>
+            <li><Link href="/apps" className="hover:text-white transition">{t.nav.apps}</Link></li>
             <li><a href="#ekip" className="hover:text-white transition">{t.nav.team}</a></li>
             <li><a href="#iletisim" className="hover:text-white transition">{t.nav.contact}</a></li>
           </ul>
@@ -388,7 +369,10 @@ export default function Home() {
           </div>
           <p className="font-mono text-xs text-zinc-600">{t.footer.copyright}</p>
         </div>
-        <p className="font-mono text-xs text-zinc-600">{t.footer.location}</p>
+        <div className="flex items-center gap-6 font-mono text-xs text-zinc-600">
+          <Link href="/apps" className="text-zinc-400 hover:text-zinc-200 transition">{t.footer.apps}</Link>
+          <p>{t.footer.location}</p>
+        </div>
       </footer>
     </main>
   );
