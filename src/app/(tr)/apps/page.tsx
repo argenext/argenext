@@ -48,14 +48,14 @@ export default function AppsPage() {
                   )}
                   {app.privacyPath && (
                     <li>
-                      <Link href={app.privacyPath} className="hover:text-white transition">
+                      <Link href={app.privacyPath[lang]} className="hover:text-white transition">
                         {t.apps.privacy}
                       </Link>
                     </li>
                   )}
                   {app.termsPath && (
                     <li>
-                      <Link href={app.termsPath} className="hover:text-white transition">
+                      <Link href={app.termsPath[lang]} className="hover:text-white transition">
                         {t.apps.terms}
                       </Link>
                     </li>

@@ -8,8 +8,8 @@ export type AppEntry = {
   description: Record<Language, string>;
   status: AppStatus;
   storeUrl?: string;
-  privacyPath?: string;
-  termsPath?: string;
+  privacyPath?: Record<Language, string>;
+  termsPath?: Record<Language, string>;
 };
 
 export const apps: AppEntry[] = [
@@ -21,5 +21,7 @@ export const apps: AppEntry[] = [
       en: "A new mobile app from ArgeNext. Details soon.",
     },
     status: "coming-soon",
+    privacyPath: { en: "/zivmo/privacy", tr: "/zivmo/privacy/tr" },
+    termsPath: { en: "/zivmo/terms", tr: "/zivmo/terms/tr" },
   },
 ];
