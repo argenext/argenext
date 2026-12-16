@@ -1,22 +1,18 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { RootShell } from "@/components/RootShell";
-import { siteMetadata } from "@/lib/site-metadata";
+import s from "@/components/site.module.css";
 
-export const metadata: Metadata = {
-  ...siteMetadata,
-  title: "404 — ArgeNext",
-};
+export const metadata: Metadata = { title: "Page not found | Argenext", robots: { index: false } };
 
 export default function GlobalNotFound() {
   return (
-    <RootShell lang="tr">
-      <main className="mx-auto flex min-h-screen max-w-xl flex-col items-center justify-center gap-4 px-6 text-center">
-        <h1 className="text-3xl font-semibold">404</h1>
-        <p className="text-zinc-400">Sayfa bulunamadı.</p>
-        <Link href="/" className="inline-block py-1.5 underline">
-          Ana sayfa
-        </Link>
+    <RootShell lang="en">
+      <main className={s.missing}>
+        <h1>Page not found</h1>
+        <p>The address may have changed. <span lang="tr">Aradığınız sayfa bulunamadı.</span></p>
+        {/* Plain links: this page has its own root layout. */}
+        {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
+        <p><a href="/">Home page</a><a href="/tr" lang="tr">Ana sayfa</a></p>
       </main>
     </RootShell>
   );

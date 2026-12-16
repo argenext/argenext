@@ -1,7 +1,7 @@
 import type { LegalDoc, LegalKind } from "@/lib/legal";
-import type { Language } from "@/lib/translations";
+import { LEGAL_NAME, type Language } from "@/lib/site";
 
-const ENTITY = "ARGENEXT BİLİŞİM TEKNOLOJİLERİ LİMİTED ŞİRKETİ";
+const ENTITY = LEGAL_NAME;
 
 const GOOGLE_PRIVACY = "https://policies.google.com/privacy";
 const REVENUECAT_PRIVACY = "https://www.revenuecat.com/privacy/";
@@ -16,11 +16,9 @@ export const zivmoLegal: Record<LegalKind, Record<Language, LegalDoc>> = {
     en: {
       title: "Zivmo Privacy Policy",
       description: "How the Zivmo app handles your data.",
-      intro: `Zivmo is an app by ${ENTITY} ("ArgeNext", "we"). This page explains what the app does with your data.`,
+      intro: `Zivmo is an app by ${ENTITY} ("Argenext", "we"). This page explains what the app does with your data.`,
       updatedLabel: "Last updated",
       contactLabel: "Contact",
-      otherLanguageLabel: "Türkçe",
-      homeLabel: "← argenext.com",
       sections: [
         {
           heading: "No account",
@@ -84,11 +82,9 @@ export const zivmoLegal: Record<LegalKind, Record<Language, LegalDoc>> = {
     tr: {
       title: "Zivmo Gizlilik Politikası",
       description: "Zivmo uygulamasının verilerinizi nasıl işlediği.",
-      intro: `Zivmo, ${ENTITY} ("ArgeNext", "biz") tarafından sunulan bir uygulamadır. Bu sayfa, uygulamanın verilerinizle ne yaptığını açıklar.`,
+      intro: `Zivmo, ${ENTITY} ("Argenext", "biz") tarafından sunulan bir uygulamadır. Bu sayfa, uygulamanın verilerinizle ne yaptığını açıklar.`,
       updatedLabel: "Son güncelleme",
       contactLabel: "İletişim",
-      otherLanguageLabel: "English",
-      homeLabel: "← argenext.com",
       sections: [
         {
           heading: "Hesap yok",
@@ -154,11 +150,9 @@ export const zivmoLegal: Record<LegalKind, Record<Language, LegalDoc>> = {
     en: {
       title: "Zivmo Terms of Use",
       description: "The terms for using the Zivmo app.",
-      intro: `Zivmo is an app by ${ENTITY} ("ArgeNext", "we"). By using the app you accept these terms.`,
+      intro: `Zivmo is an app by ${ENTITY} ("Argenext", "we"). By using the app you accept these terms.`,
       updatedLabel: "Last updated",
       contactLabel: "Contact",
-      otherLanguageLabel: "Türkçe",
-      homeLabel: "← argenext.com",
       sections: [
         {
           heading: "The app",
@@ -196,11 +190,9 @@ export const zivmoLegal: Record<LegalKind, Record<Language, LegalDoc>> = {
     tr: {
       title: "Zivmo Kullanım Koşulları",
       description: "Zivmo uygulamasını kullanma koşulları.",
-      intro: `Zivmo, ${ENTITY} ("ArgeNext", "biz") tarafından sunulan bir uygulamadır. Uygulamayı kullanarak bu koşulları kabul edersiniz.`,
+      intro: `Zivmo, ${ENTITY} ("Argenext", "biz") tarafından sunulan bir uygulamadır. Uygulamayı kullanarak bu koşulları kabul edersiniz.`,
       updatedLabel: "Son güncelleme",
       contactLabel: "İletişim",
-      otherLanguageLabel: "English",
-      homeLabel: "← argenext.com",
       sections: [
         {
           heading: "Uygulama",

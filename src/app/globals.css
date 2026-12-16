@@ -1,70 +1,29 @@
-@import "tailwindcss";
-
 :root {
-  --background: #0a0a0a;
-  --foreground: #fafafa;
+  --ground: #f3f5f4;
+  --ink: #12201d;
+  --muted: #44524e;
+  --line: #c5cfcb;
+  --blue: #1f45d8;
+  --bezel: #0d1412;
+  --ui-line: #e1e7e5;
+  --ui-muted: #55635f;
+  --gutter: clamp(20px, 4vw, 48px);
+  --font-display: var(--font-archivo), Arial, sans-serif;
+  --font-body: var(--font-instrument), "Segoe UI", sans-serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+*, *::before, *::after { box-sizing: border-box; }
+h1, h2, h3, p, ul, ol { margin: 0; padding: 0; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--ground); color: var(--ink); font-family: var(--font-body); font-size: 18px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+h1, h2 { font-family: var(--font-display); font-stretch: 106%; font-weight: 580; letter-spacing: -0.03em; text-wrap: balance; }
+h3 { font-weight: 650; }
+p { text-wrap: pretty; }
+a { color: inherit; text-underline-offset: 4px; }
+a:hover { color: var(--blue); }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
 
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: var(--font-sans);
-  -webkit-font-smoothing: antialiased;
-  background-image: radial-gradient(
-    circle,
-    rgba(255, 255, 255, 0.04) 1px,
-    transparent 1px
-  );
-  background-size: 24px 24px;
-}
-
-.argenext-logo .argenext-circle {
-  transition: stroke 0.3s;
-}
-.argenext-logo:hover .argenext-circle {
-  stroke: #3b82f6;
-}
-
-.argenext-logo .argenext-letter {
-  stroke-dasharray: 200;
-  stroke-dashoffset: 0;
-}
-.argenext-logo:hover .argenext-letter {
-  animation: argenext-redraw 1.8s ease-in-out infinite;
-}
-
-.argenext-logo .argenext-cursor {
-  opacity: 0;
-}
-.argenext-logo:hover .argenext-cursor {
-  animation: argenext-cursor-blink 0.6s step-end infinite;
-}
-
-@keyframes argenext-redraw {
-  0%, 100% {
-    stroke-dashoffset: 200;
-  }
-  50% {
-    stroke-dashoffset: 0;
-  }
-}
-
-@keyframes argenext-cursor-blink {
-  0%, 50% {
-    opacity: 1;
-  }
-  51%, 100% {
-    opacity: 0;
-  }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; }
 }

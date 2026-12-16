@@ -1,0 +1,95 @@
+/* Everything is sized in em. The stage sets the font size from its own width, so the screens scale as a picture. */
+.screen { display: flex; min-width: 62em; height: 100%; background: #fff; color: var(--ink); line-height: 1.35; }
+.menu { flex: none; width: 13.5em; padding: 1.5em 1em; background: #f6f8f7; border-right: 1px solid var(--ui-line); }
+.menuTitle { display: block; padding: 0 0.7em 1.1em; font-size: 1.1em; font-weight: 700; }
+.menuItem, .menuOn { display: block; padding: 0.55em 0.8em; border-radius: 0.4em; color: var(--ui-muted); }
+.menuOn { background: #e4eafb; color: #17349f; font-weight: 600; }
+.main { flex: 1; min-width: 0; padding: 1.7em 2em; }
+.head { display: flex; justify-content: space-between; align-items: center; gap: 1em; margin-bottom: 1.3em; }
+.title { font-size: 1.75em; font-weight: 650; letter-spacing: -0.02em; white-space: nowrap; }
+.actions { display: flex; gap: 0.6em; }
+.button { padding: 0.5em 1.05em; border-radius: 0.4em; background: var(--blue); color: #fff; font-weight: 600; white-space: nowrap; }
+.plain { background: #fff; color: var(--ink); box-shadow: inset 0 0 0 1px #c6cfcc; }
+.tag { display: inline-block; padding: 0.2em 0.65em; border-radius: 0.35em; font-size: 0.9em; font-weight: 600; white-space: nowrap; }
+.ok { background: #dcefe3; color: #14532d; }
+.wait { background: #fbe9c6; color: #6b4300; }
+.stop { background: #f8dcda; color: #8a1c1c; }
+.info { background: #e1e8f6; color: #28406b; }
+
+.thead, .row { display: grid; grid-template-columns: var(--columns); column-gap: 1.2em; align-items: center; border-bottom: 1px solid var(--ui-line); }
+.thead { padding: 0 0.2em 0.7em; color: var(--ui-muted); }
+.row { padding: 0.82em 0.2em; }
+.row > span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.row > span:first-child { font-weight: 600; }
+.requests { --columns: 5.2em minmax(0, 1.9fr) minmax(0, 1fr) 7.5em 9em; }
+.requests .thead > :nth-child(4), .requests .row > :nth-child(4) { text-align: right; }
+.visits { --columns: 4.6em minmax(0, 1.6fr) minmax(0, 1.2fr) 8em; }
+.transfers { --columns: 4.6em minmax(0, 2.2fr) minmax(0, 1.2fr) 9.5em; }
+.findings { --columns: minmax(0, 2.3fr) minmax(0, 1.5fr) 7em; }
+
+.summary { display: flex; gap: 2em; padding: 1.3em 0.2em 0; color: var(--ui-muted); white-space: nowrap; }
+.summary > :first-child { margin-right: auto; }
+.summary b { color: var(--ink); }
+.teams { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.6em; padding: 1.8em 0.2em 0 4em; }
+.team { display: flex; justify-content: space-between; color: var(--ui-muted); }
+.team b { color: var(--ink); font-weight: 600; }
+.track { display: block; height: 0.6em; margin-top: 0.6em; border-radius: 0.3em; background: #e4eae8; }
+.track > span { display: block; height: 100%; border-radius: inherit; background: var(--blue); }
+
+.flow { display: block; width: 100%; height: auto; margin-bottom: 1.5em; }
+.flow path { fill: none; stroke: var(--blue); stroke-width: 2.2; }
+.box { fill: #fff; stroke: #b8c4c0; }
+.boxName { fill: var(--ink); font-size: 16px; font-weight: 650; }
+.boxText { fill: var(--ui-muted); font-size: 12.5px; }
+.hub { fill: var(--blue); }
+.hubName { fill: #fff; font-size: 17px; font-weight: 650; }
+.hubText { fill: #fff; font-size: 13px; }
+
+.desk { flex: 1; min-width: 0; padding: 1.8em 2em; background: #ecf0ee; }
+.paper { height: 100%; padding: 1.8em; background: #fff; box-shadow: 0 1px 3px rgb(18 32 29 / 0.18); }
+.paper mark { padding: 0.15em 0.4em; background: #ffe3a6; color: inherit; }
+.paperHead { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.8em; }
+.paperHead b { font-size: 1.5em; }
+.line, .lineOn, .lineShort { display: block; height: 0.55em; margin-bottom: 0.75em; border-radius: 0.15em; background: #d8dfdc; }
+.lineOn { width: 46%; background: #ffd98a; }
+.line { width: 62%; }
+.lineShort { width: 38%; }
+.items { margin-top: 2em; }
+.items > div { display: flex; justify-content: space-between; gap: 1em; padding: 0.7em 0; }
+.items > div:not(:last-child) { border-bottom: 1px solid var(--ui-line); }
+.total { margin-top: 1.4em; text-align: right; }
+.read { flex: 1 0 27em; max-width: 33em; padding: 1.7em 2em; }
+.pair { display: flex; justify-content: space-between; gap: 1em; padding: 0.82em 0; border-bottom: 1px solid var(--ui-line); white-space: nowrap; }
+.pair > span { color: var(--ui-muted); }
+.pair > b { font-weight: 600; }
+.note { margin: 1.2em 0 1.4em; color: var(--ui-muted); line-height: 1.45; }
+
+.roadmap { position: relative; margin-top: 1.7em; }
+.roadmap > b { display: block; margin-bottom: 0.7em; font-size: 1.25em; font-weight: 650; }
+.months { position: absolute; top: 0.3em; right: 0; left: 15em; display: flex; justify-content: space-around; color: var(--ui-muted); }
+.bar { display: grid; grid-template-columns: 14em minmax(0, 1fr); align-items: center; gap: 1em; padding: 0.34em 0; white-space: nowrap; }
+.lane { position: relative; display: block; height: 1.75em; border-radius: 0.3em; background: #f1f4f3; }
+.lane > span { position: absolute; inset-block: 0; overflow: hidden; padding-left: 0.7em; border-radius: 0.3em; background: var(--blue); color: #fff; font-size: 0.9em; font-weight: 600; line-height: 1.95em; }
+.bar:nth-of-type(2) .lane > span { background: #3e63e6; }
+.bar:nth-of-type(3) .lane > span { background: #16357f; }
+.bar:nth-of-type(4) .lane > span { background: #4a5a55; }
+
+.phone { display: flex; flex-direction: column; height: 100%; padding: 2.6em 1.3em 1.3em; background: #fff; color: var(--ink); line-height: 1.35; }
+.small { display: block; color: var(--ui-muted); font-size: 0.86em; }
+.place { margin: 0.1em 0 0.5em; font-size: 1.5em; font-weight: 680; letter-spacing: -0.02em; }
+.fields { margin-top: 0.7em; }
+.fields > div { padding: 0.75em 0; border-bottom: 1px solid var(--ui-line); }
+.fields b { display: block; margin-top: 0.1em; font-weight: 600; }
+.photos { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6em; margin-top: 1em; }
+.photos > span { display: flex; align-items: flex-end; aspect-ratio: 4 / 3; padding: 0.5em; border-radius: 0.5em; background: #c9d5e8; font-size: 0.85em; font-weight: 600; }
+.photos > :last-child { background: #e6d0be; }
+.sign { margin-top: auto; }
+.sign svg { display: block; width: 70%; height: auto; margin: 0.2em 0 0.8em; }
+.sign path { fill: none; stroke: var(--ink); stroke-width: 2.2; stroke-linecap: round; }
+.done { display: block; padding: 0.75em; border-radius: 0.6em; background: var(--blue); color: #fff; font-weight: 650; text-align: center; }
+
+/* On a narrow stage the side panels go away and the main part stays readable. */
+@container (max-width: 520px) {
+  .screen { min-width: 45em; }
+  .menu, .desk { display: none; }
+}
