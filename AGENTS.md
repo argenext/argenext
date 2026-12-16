@@ -26,6 +26,7 @@ Company website: our services, our products, and the legal pages that our apps l
 - Movement only answers a choice of the visitor. Respect reduced motion.
 - No gradients, glow, badges, icon rows, rows of equal cards, or small labels above titles.
 - Sample screens always carry the note that the data is fictional. Never use a real company name in them.
+- Sample screens fit the monitor at every width. On phones they show fewer rows and columns, but nothing is cut off or ends in dots. Look at all five at 320, 360, 390 and 430 px.
 
 ## Writing
 - Business tone. Titles are short noun phrases. No slogans, no exclamation marks, no promises that we cannot keep.

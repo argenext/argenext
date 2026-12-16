@@ -118,6 +118,13 @@ const BOXES = [
   [600, 123],
 ] as const;
 
+const SMALL_BOXES = [
+  [1, 1],
+  [1, 129],
+  [171, 1],
+  [171, 129],
+] as const;
+
 export function IntegrationScreen({ lang }: { lang: Language }) {
   const t = screens[lang].integration;
   return (
@@ -136,6 +143,18 @@ export function IntegrationScreen({ lang }: { lang: Language }) {
           <rect x="302" y="55" width="156" height="80" rx="8" className={s.hub} />
           <text x="380" y="90" textAnchor="middle" className={s.hubName}>{t.service[0]}</text>
           <text x="380" y="112" textAnchor="middle" className={s.hubText}>{t.service[1]}</text>
+        </svg>
+        <svg viewBox="0 0 300 176" aria-hidden="true" className={`${s.flow} ${s.flowSmall}`}>
+          <path d="M65 47 V129 M235 47 V129" />
+          {t.systems.map(([name], i) => (
+            <g key={name} transform={`translate(${SMALL_BOXES[i][0]} ${SMALL_BOXES[i][1]})`}>
+              <rect width="128" height="46" rx="7" className={s.box} />
+              <text x="64" y="29" textAnchor="middle" className={s.boxName}>{name}</text>
+            </g>
+          ))}
+          <rect x="1" y="64" width="298" height="48" rx="8" className={s.hub} />
+          <text x="150" y="84" textAnchor="middle" className={s.hubName}>{t.service[0]}</text>
+          <text x="150" y="102" textAnchor="middle" className={s.hubText}>{t.service[1]}</text>
         </svg>
         <Table kind={s.transfers} head={t.head} rows={t.rows} />
       </div>
