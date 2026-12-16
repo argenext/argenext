@@ -1,10 +1,12 @@
-import type { Language } from "@/lib/translations";
+import type { Language } from "@/lib/site";
 
-export type AppStatus = "coming-soon" | "available";
+export type AppStatus = "in-preparation" | "available";
 
 export type AppEntry = {
   slug: string;
   name: string;
+  /** File in public/apps. */
+  icon: string;
   description: Record<Language, string>;
   status: AppStatus;
   storeUrl?: string;
@@ -12,15 +14,17 @@ export type AppEntry = {
   termsPath?: Record<Language, string>;
 };
 
+/** The product library. A new product is one more entry here. */
 export const apps: AppEntry[] = [
   {
     slug: "zivmo",
     name: "Zivmo",
+    icon: "/apps/zivmo.svg",
     description: {
-      tr: "ArgeNext'ten yeni bir mobil uygulama. Detaylar yakında.",
-      en: "A new mobile app from ArgeNext. Details soon.",
+      en: "An Android app that plays the videos, photos and music on a phone on the TV.",
+      tr: "Telefondaki video, fotoğraf ve müziği televizyonda açan Android uygulaması.",
     },
-    status: "coming-soon",
+    status: "in-preparation",
     privacyPath: { en: "/zivmo/privacy", tr: "/zivmo/privacy/tr" },
     termsPath: { en: "/zivmo/terms", tr: "/zivmo/terms/tr" },
   },
