@@ -3,6 +3,7 @@ export const translations = {
     nav: {
       services: "hizmetler",
       products: "ürünler",
+      apps: "uygulamalar",
       team: "ekip",
       contact: "iletişim",
     },
@@ -35,12 +36,12 @@ export const translations = {
         {
           title: "Mobil uygulamalar",
           description: "iOS ve Android — kullanıcının cebine giren ürünler.",
-          tech: "React Native · Expo",
+          tech: "Flutter",
         },
         {
           title: "Masaüstü & otomasyon",
           description:
-            "Endüstriyel ortamlar için Windows uygulamaları. Depo, üretim, kalite süreçleri.",
+            "Endüstriyel ortamlar için Windows uygulamaları.",
           tech: "WPF · WinForms · .NET",
         },
         {
@@ -56,6 +57,17 @@ export const translations = {
           tech: "Clean Architecture · Code Review",
         },
       ],
+    },
+    apps: {
+      label: "// uygulamalar",
+      title: "Uygulamalarımız.",
+      subtitle: "ArgeNext tarafından geliştirilen ürünler.",
+      statusComingSoon: "Yakında",
+      statusAvailable: "Yayında",
+      store: "Mağaza",
+      privacy: "Gizlilik",
+      terms: "Koşullar",
+      back: "← ana sayfa",
     },
     approach: {
       label: "// yaklaşım",
@@ -111,12 +123,14 @@ export const translations = {
     footer: {
       copyright: "© 2026 — software studio.",
       location: "made in istanbul · ist.",
+      apps: "uygulamalar",
     },
   },
   en: {
     nav: {
       services: "services",
       products: "products",
+      apps: "apps",
       team: "team",
       contact: "contact",
     },
@@ -149,12 +163,12 @@ export const translations = {
         {
           title: "Mobile applications",
           description: "iOS and Android — products that go in the user's pocket.",
-          tech: "React Native · Expo",
+          tech: "Flutter",
         },
         {
           title: "Desktop & automation",
           description:
-            "Windows applications for industrial environments. Warehouse, production, quality control.",
+            "Windows applications for industrial environments.",
           tech: "WPF · WinForms · .NET",
         },
         {
@@ -170,6 +184,17 @@ export const translations = {
           tech: "Clean Architecture · Code Review",
         },
       ],
+    },
+    apps: {
+      label: "// apps",
+      title: "Our apps.",
+      subtitle: "Products built by ArgeNext.",
+      statusComingSoon: "Coming soon",
+      statusAvailable: "Available",
+      store: "Store",
+      privacy: "Privacy",
+      terms: "Terms",
+      back: "← home",
     },
     approach: {
       label: "// approach",
@@ -225,6 +250,7 @@ export const translations = {
     footer: {
       copyright: "© 2026 — software studio.",
       location: "made in istanbul · ist.",
+      apps: "apps",
     },
   },
 };
