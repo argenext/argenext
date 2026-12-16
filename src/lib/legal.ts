@@ -4,6 +4,7 @@ import type { Language } from "@/lib/translations";
 export const LEGAL_UPDATED = "2026-12-16";
 export const LEGAL_CONTACT = "hello@argenext.com";
 const baseUrl = "https://argenext.com";
+const SHARE_IMAGE = "/opengraph-image";
 
 export type LegalKind = "privacy" | "terms";
 
@@ -55,6 +56,13 @@ export function legalMetadata(
       siteName: "ArgeNext",
       type: "article",
       locale: lang === "tr" ? "tr_TR" : "en_US",
+      images: [{ url: SHARE_IMAGE, width: 1200, height: 630 }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${doc.title} — ArgeNext`,
+      description: doc.description,
+      images: [SHARE_IMAGE],
     },
   };
 }

@@ -10,6 +10,7 @@ export const metadata: Metadata = {
     url: "https://argenext.com/apps",
     siteName: "ArgeNext",
     type: "website",
+    images: [{ url: "/opengraph-image", width: 1200, height: 630 }],
   },
 };
 
