@@ -25,7 +25,7 @@ export function LegalPage({ lang, doc, otherLanguagePath }: Props) {
           href={otherLanguagePath}
           hrefLang={lang === "tr" ? "en" : "tr"}
           lang={lang === "tr" ? "en" : "tr"}
-          className="font-mono text-xs text-zinc-400 hover:text-zinc-200 transition"
+          className="font-mono text-xs text-zinc-400 hover:text-zinc-200 transition inline-block py-1.5"
         >
           {doc.otherLanguageLabel}
         </Link>
@@ -33,7 +33,7 @@ export function LegalPage({ lang, doc, otherLanguagePath }: Props) {
 
       <article className="mb-24">
         <h1 className="text-3xl sm:text-4xl font-medium tracking-tight mb-4">{doc.title}</h1>
-        <p className="font-mono text-xs text-zinc-500 mb-8">
+        <p className="font-mono text-xs text-zinc-400 mb-8">
           {doc.updatedLabel}: <time dateTime={LEGAL_UPDATED}>{LEGAL_UPDATED}</time>
         </p>
         <p className="text-zinc-300 leading-relaxed mb-10">{doc.intro}</p>
@@ -48,14 +48,23 @@ export function LegalPage({ lang, doc, otherLanguagePath }: Props) {
               <ul className="list-disc pl-5 text-zinc-400 leading-relaxed space-y-1">
                 {section.links.map((l) => (
                   <li key={l.href}>
-                    <a
-                      href={l.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-blue-400 underline underline-offset-2 hover:text-blue-300"
-                    >
-                      {l.label}
-                    </a>
+                    {l.href.startsWith("/") ? (
+                      <Link
+                        href={l.href}
+                        className="text-blue-400 underline underline-offset-2 hover:text-blue-300"
+                      >
+                        {l.label}
+                      </Link>
+                    ) : (
+                      <a
+                        href={l.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-blue-400 underline underline-offset-2 hover:text-blue-300"
+                      >
+                        {l.label}
+                      </a>
+                    )}
                   </li>
                 ))}
               </ul>
@@ -77,7 +86,7 @@ export function LegalPage({ lang, doc, otherLanguagePath }: Props) {
       </article>
 
       <footer className="border-t border-zinc-900 pt-8 pb-4">
-        <Link href="/" className="font-mono text-xs text-zinc-400 hover:text-zinc-200 transition">
+        <Link href="/" className="font-mono text-xs text-zinc-400 hover:text-zinc-200 transition inline-block py-1.5">
           {doc.homeLabel}
         </Link>
       </footer>
