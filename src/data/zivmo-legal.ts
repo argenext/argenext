@@ -6,6 +6,7 @@ const ENTITY = LEGAL_NAME;
 const GOOGLE_PRIVACY = "https://policies.google.com/privacy";
 const REVENUECAT_PRIVACY = "https://www.revenuecat.com/privacy/";
 const ADMOB_DATA_DISCLOSURE = "https://developers.google.com/admob/android/privacy/play-data-disclosure";
+const CAST_DATA_DISCLOSURE = "https://developers.google.com/cast/docs/android_sender/data_disclosure";
 const REVENUECAT_SECURITY = "https://www.revenuecat.com/security-and-compliance";
 const REVENUECAT_DATA_SAFETY =
   "https://www.revenuecat.com/docs/platform-resources/google-platform-resources/google-plays-data-safety";
@@ -17,6 +18,7 @@ export const zivmoLegal: Record<LegalKind, Record<Language, LegalDoc>> = {
       title: "Zivmo Privacy Policy",
       description: "How the Zivmo app handles your data.",
       intro: `Zivmo is an app by ${ENTITY} ("Argenext", "we"). This page explains what the app does with your data.`,
+      updated: "2026-12-24",
       updatedLabel: "Last updated",
       contactLabel: "Contact",
       sections: [
@@ -35,6 +37,14 @@ export const zivmoLegal: Record<LegalKind, Record<Language, LegalDoc>> = {
           paragraphs: [
             "Zivmo asks for access to your photos, videos and music to show and play them. Settings and the last TV you used are saved on your phone. They are removed when you uninstall the app.",
           ],
+        },
+        {
+          heading: "Google Cast",
+          paragraphs: [
+            "Zivmo uses the Google Cast SDK to find your TV and start casting. The SDK sends device discovery and session events, and phone and app information, to Google. Google states that this data is anonymous, encrypted in transit and not shared with third parties. This collection cannot be turned off.",
+            "Your photos, videos and music are not sent to Google.",
+          ],
+          links: [{ label: "Google Cast SDK: data disclosure", href: CAST_DATA_DISCLOSURE }],
         },
         {
           heading: "Ads and consent (free version)",
@@ -83,6 +93,7 @@ export const zivmoLegal: Record<LegalKind, Record<Language, LegalDoc>> = {
       title: "Zivmo Gizlilik Politikası",
       description: "Zivmo uygulamasının verilerinizi nasıl işlediği.",
       intro: `Zivmo, ${ENTITY} ("Argenext", "biz") tarafından sunulan bir uygulamadır. Bu sayfa, uygulamanın verilerinizle ne yaptığını açıklar.`,
+      updated: "2026-12-24",
       updatedLabel: "Son güncelleme",
       contactLabel: "İletişim",
       sections: [
@@ -101,6 +112,14 @@ export const zivmoLegal: Record<LegalKind, Record<Language, LegalDoc>> = {
           paragraphs: [
             "Zivmo, fotoğraflarınızı, videolarınızı ve müziğinizi göstermek ve oynatmak için bunlara erişim izni ister. Ayarlar ve son kullandığınız televizyon telefonunuza kaydedilir. Uygulamayı kaldırdığınızda silinir.",
           ],
+        },
+        {
+          heading: "Google Cast",
+          paragraphs: [
+            "Zivmo, televizyonunuzu bulmak ve yayını başlatmak için Google Cast SDK'yı kullanır. SDK; cihaz bulma ve oturum olaylarını, telefon ve uygulama bilgisini Google'a gönderir. Google bu verinin anonim olduğunu, şifreli iletildiğini ve üçüncü taraflarla paylaşılmadığını belirtir. Bu toplama kapatılamaz.",
+            "Fotoğraflarınız, videolarınız ve müziğiniz Google'a gönderilmez.",
+          ],
+          links: [{ label: "Google Cast SDK: veri açıklaması (İngilizce)", href: CAST_DATA_DISCLOSURE }],
         },
         {
           heading: "Reklamlar ve onay (ücretsiz sürüm)",
