@@ -8,13 +8,14 @@ import s from "./site.module.css";
 type Props = { lang: Language; doc: LegalDoc; paths: Record<Language, string> };
 
 export function LegalPage({ lang, doc, paths }: Props) {
+  const updated = doc.updated ?? LEGAL_UPDATED;
   return (
     <>
       <SiteHeader lang={lang} paths={paths} />
       <main id="content" className={s.page}>
         <article className={s.legal}>
           <h1>{doc.title}</h1>
-          <p className={s.updated}>{doc.updatedLabel}: <time dateTime={LEGAL_UPDATED}>{LEGAL_UPDATED}</time></p>
+          <p className={s.updated}>{doc.updatedLabel}: <time dateTime={updated}>{updated}</time></p>
           <p className={s.lead}>{doc.intro}</p>
           {doc.sections.map((section) => (
             <section key={section.heading}>
