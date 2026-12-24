@@ -19,6 +19,8 @@ export type LegalDoc = {
   title: string;
   description: string;
   intro: string;
+  /** Date of the last change when it differs from LEGAL_UPDATED. */
+  updated?: string;
   updatedLabel: string;
   contactLabel: string;
   sections: LegalSection[];
