@@ -19,6 +19,7 @@ export function AppList({ lang, limit, heading: Heading = "h3", links = false }:
             {links && (
               <p className={s.links}>
                 {app.storeUrl && <a href={app.storeUrl}>{t.store}</a>}
+                {app.helpPath && <a href={app.helpPath[lang]}>{t.help}</a>}
                 {app.privacyPath && <a href={app.privacyPath[lang]}>{t.privacy}</a>}
                 {app.termsPath && <a href={app.termsPath[lang]}>{t.terms}</a>}
               </p>

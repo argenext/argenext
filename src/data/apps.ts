@@ -12,6 +12,7 @@ export type AppEntry = {
   storeUrl?: string;
   privacyPath?: Record<Language, string>;
   termsPath?: Record<Language, string>;
+  helpPath?: Record<Language, string>;
 };
 
 /** The product library. A new product is one more entry here. */
@@ -27,5 +28,6 @@ export const apps: AppEntry[] = [
     status: "in-preparation",
     privacyPath: { en: "/zivmo/privacy", tr: "/zivmo/privacy/tr" },
     termsPath: { en: "/zivmo/terms", tr: "/zivmo/terms/tr" },
+    helpPath: { en: "/zivmo/help", tr: "/zivmo/help/tr" },
   },
 ];
