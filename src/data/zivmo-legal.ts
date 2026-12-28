@@ -296,7 +296,7 @@ export const zivmoLegal: Record<LegalKind, Record<Language, LegalDoc>> = {
           heading: "Free version",
           paragraphs: [
             "Casting is free and not limited. The free version shows ads (Google AdMob) and, where the law asks for it, a consent form (Google UMP).",
-            "On the plan screen you can choose to watch a video ad. It opens the locked features for the time that is written there. Ads stay on during that time.",
+            "On the plan screen you can choose to watch a video ad. It opens the locked features for the time that is written there. The number of these ads per day is limited; the screen says how many are left. Ads stay on during that time.",
           ],
         },
         {
@@ -356,7 +356,7 @@ export const zivmoLegal: Record<LegalKind, Record<Language, LegalDoc>> = {
           heading: "Ücretsiz sürüm",
           paragraphs: [
             "Yayın ücretsizdir ve sınırı yoktur. Ücretsiz sürüm reklam (Google AdMob) ve hukukun istediği yerlerde onay formu (Google UMP) gösterir.",
-            "Plan ekranında isterseniz bir video reklam izleyebilirsiniz. Bu reklam, kilitli özellikleri orada yazan süre boyunca açar. O sürede reklamlar açık kalır.",
+            "Plan ekranında isterseniz bir video reklam izleyebilirsiniz. Bu reklam, kilitli özellikleri orada yazan süre boyunca açar. Bu reklamların günlük sayısı sınırlıdır; kalan hakkınız ekranda yazar. O sürede reklamlar açık kalır.",
           ],
         },
         {
