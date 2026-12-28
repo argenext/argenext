@@ -17,6 +17,8 @@ Company website: our services, our products, and the legal pages that our apps l
 - `src/content/`: all texts. `home.ts` and `common.ts` for the pages, `screens.ts` for the sample screens, `site-privacy.ts` for the privacy notice.
 - `src/data/apps.ts`: the product library. A new product is one more entry plus its icon in `public/apps`.
 - `/<product>/privacy` and `/<product>/terms`, Turkish under `/tr` at the end: legal pages per product. These addresses never change, because apps and stores link to them.
+- `/zivmo/help`, other languages under `/tr`, `/de`, `/es`, `/fr`, `/it`, `/pt`, `/ru`: help for the Zivmo app in the languages of the app. The app links to these addresses. The texts in `src/content/zivmo-help.json` and the films in `public/zivmo/help-films` come from the app, so both say the same: change them there first. The films have no words and no sound; they start only when the visitor starts them.
+- `public/zivmo/settings.json`: read by the Zivmo app once a day. `{}` means that everything is as in the app.
 - `public/app-ads.txt`: ad seller list. Change it only with the exact line from the ad provider.
 - `public/og-en.png`, `public/og-tr.png`: share images, 1200 x 630. Make new ones when the title on the home page changes.
 
@@ -36,7 +38,7 @@ Company website: our services, our products, and the legal pages that our apps l
 - In running text the company is "Argenext". The wordmark in the header is lower case.
 
 ## Rules
-- Every text exists in English and Turkish.
+- Every text exists in English and Turkish. The Zivmo help has eight languages.
 - Legal pages: plain text that works without scripts, a visible "last updated" date, the company's contact address. A person approves every change.
 - No tracking, cookies, forms or databases without a written decision in the pull request. The privacy notice must match what the site does.
 - No internal plans, personal data, keys or customer names in code, texts, commits or pull requests.

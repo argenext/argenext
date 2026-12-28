@@ -1,0 +1,962 @@
+{
+  "en": {
+    "help": "Help",
+    "description": "Short animations show how it works",
+    "topics": [
+      {
+        "id": "cast",
+        "film": "cast",
+        "title": "Put a photo or video on the TV",
+        "steps": [
+          "Tap the TV button at the bottom and pick your TV.",
+          "Tap a photo, a video or a song.",
+          "It plays on the TV, and the phone is the remote."
+        ]
+      },
+      {
+        "id": "tv",
+        "film": "tv",
+        "title": "TV not showing up?",
+        "steps": [
+          "Connect the phone and the TV to the same Wi-Fi. A guest network does not work.",
+          "Switch off the VPN on your phone.",
+          "Switch the TV off and on, then search again."
+        ],
+        "more": {
+          "title": "Still not there?",
+          "facts": [
+            {
+              "title": "Is DLNA / media sharing on?",
+              "text": "Samsung: Settings › Connection › Device Manager. LG: Settings › General › Devices."
+            },
+            {
+              "title": "Update “Chromecast built-in” on the TV",
+              "text": "Open the app updates on your TV. An old version finds the phone but does not play."
+            }
+          ]
+        }
+      },
+      {
+        "id": "subtitles",
+        "film": "subtitles",
+        "title": "Show subtitles",
+        "steps": [
+          "Put the subtitle file next to the video, with the same name: film.mp4 and film.srt.",
+          "Play the video. Zivmo finds the subtitles by itself.",
+          "Another name? Tap \"Subtitles\" on the player and choose the file."
+        ],
+        "notes": [
+          "You need the subtitle file yourself; Zivmo does not download any. Some TVs do not show subtitles."
+        ]
+      },
+      {
+        "id": "mirroring",
+        "film": "mirror",
+        "title": "Show the whole phone screen",
+        "steps": [
+          "Open \"Screen mirroring\" on Home and tap \"Choose TV\".",
+          "Your phone opens its own list. Pick your TV there.",
+          "No TV there? \"Show in a browser\" works on any screen with a browser: type the address and the code."
+        ],
+        "notes": [
+          "Some film apps do not allow mirroring; their picture stays black."
+        ]
+      },
+      {
+        "id": "several",
+        "film": "list",
+        "title": "Play several in a row",
+        "premium": true,
+        "steps": [
+          "Hold a video or a song until it is ticked.",
+          "Tick the others in the order you want.",
+          "Tap \"Play\". When one ends, the next one starts."
+        ]
+      },
+      {
+        "id": "names",
+        "film": "names",
+        "title": "Tell your TVs apart",
+        "steps": [
+          "In the TV list, tap the three dots next to a TV.",
+          "Let that TV show a card, so you know which one it is.",
+          "Give it a name, like Bedroom."
+        ]
+      }
+    ],
+    "purchases": {
+      "title": "Cancel, refund, withdraw",
+      "steps": [
+        "Open your subscriptions in Google Play.",
+        "Choose Zivmo and cancel the subscription there.",
+        "Premium stays on until the end of the time you paid for."
+      ],
+      "notes": [
+        "Deleting the app does not cancel the subscription.",
+        "Cancel before the free trial ends and you pay nothing.",
+        "The lifetime plan is paid once and never renews."
+      ],
+      "manage": "Manage subscription",
+      "refund": "Ask Google Play for a refund",
+      "withdraw": {
+        "title": "Withdraw from contract",
+        "text": "Use this if the law where you live gives you a right of withdrawal, for example within 14 days in the EU.",
+        "mail": "I withdraw from my contract for Zivmo Premium.\n\nName:\nOrder number (GPA...):\nBought on:\n"
+      }
+    },
+    "data": {
+      "title": "Your data, in short",
+      "facts": [
+        "Photos, videos and music go only to your TV. There is no account, and no server of ours that keeps them.",
+        "Ads in the free version: Google AdMob gets your advertising ID and IP address. Premium has no ads.",
+        "Finding the TV: Google Cast sends Google technical information about the phone and the connection.",
+        "Purchases: once you open the plans, RevenueCat gets a random ID and your purchase. We never see your card.",
+        "Once a day the app reads a small settings file from argenext.com. Like any website, it sees the IP address.",
+        "Your rights (KVKK, GDPR): ask what we know, have it corrected or deleted, object. Write to us and we answer within 30 days."
+      ],
+      "policy": "Privacy Policy",
+      "terms": "Terms of Use",
+      "write": "Report a problem"
+    }
+  },
+  "tr": {
+    "help": "Yardım",
+    "description": "Kısa animasyonlarla anlatım",
+    "topics": [
+      {
+        "id": "cast",
+        "film": "cast",
+        "title": "Fotoğraf veya videoyu TV'ye gönder",
+        "steps": [
+          "Alttaki TV düğmesine dokun ve TV'ni seç.",
+          "Bir fotoğrafa, videoya veya şarkıya dokun.",
+          "TV'de oynar, telefon da kumandan olur."
+        ]
+      },
+      {
+        "id": "tv",
+        "film": "tv",
+        "title": "TV'n görünmüyor mu?",
+        "steps": [
+          "Telefonu ve TV'yi aynı Wi-Fi'ya bağla. Misafir ağı işe yaramaz.",
+          "Telefondaki VPN'i kapat.",
+          "TV'yi kapatıp aç, sonra yeniden ara."
+        ],
+        "more": {
+          "title": "Hâlâ yok mu?",
+          "facts": [
+            {
+              "title": "TV'de DLNA / medya paylaşımı açık mı?",
+              "text": "Samsung: Ayarlar › Bağlantı › Cihaz Yöneticisi. LG: Ayarlar › Genel › Cihazlar."
+            },
+            {
+              "title": "TV’de “Chromecast built-in”i güncelle",
+              "text": "TV’nde uygulama güncellemelerini aç. Eski sürüm telefonu bulur ama oynatmaz."
+            }
+          ]
+        }
+      },
+      {
+        "id": "subtitles",
+        "film": "subtitles",
+        "title": "Altyazı göster",
+        "steps": [
+          "Altyazı dosyasını videonun yanına aynı adla koy: film.mp4 ve film.srt.",
+          "Videoyu oynat. Zivmo altyazıyı kendisi bulur.",
+          "Adı farklıysa oynatıcıda \"Altyazı\" düğmesine dokun ve dosyayı seç."
+        ],
+        "notes": [
+          "Altyazı dosyası sende olmalı, Zivmo indirmez. Bazı TV'ler altyazı göstermez."
+        ]
+      },
+      {
+        "id": "mirroring",
+        "film": "mirror",
+        "title": "Telefonun bütün ekranını göster",
+        "steps": [
+          "Ana sayfada \"Ekran yansıtma\" bölümünü aç, \"TV seç\" düğmesine dokun.",
+          "Telefonun kendi listesini açar. TV'ni oradan seç.",
+          "TV orada yoksa \"Tarayıcıda göster\" seçeneği tarayıcısı olan her ekranda çalışır: adresi ve kodu yaz."
+        ],
+        "notes": [
+          "Bazı film uygulamaları yansıtmaya izin vermez; görüntüleri siyah kalır."
+        ]
+      },
+      {
+        "id": "several",
+        "film": "list",
+        "title": "Birkaçını sırayla oynat",
+        "premium": true,
+        "steps": [
+          "Bir videoya veya şarkıya işaretlenene kadar basılı tut.",
+          "Diğerlerini istediğin sırayla işaretle.",
+          "\"Oynat\" düğmesine dokun. Biri bitince sıradaki başlar."
+        ]
+      },
+      {
+        "id": "names",
+        "film": "names",
+        "title": "TV'lerini birbirinden ayır",
+        "steps": [
+          "TV listesinde bir TV'nin yanındaki üç noktaya dokun.",
+          "O TV'de bir kart açtır, hangisi olduğunu gör.",
+          "Ona Yatak odası gibi bir ad ver."
+        ]
+      }
+    ],
+    "purchases": {
+      "title": "İptal, iade ve cayma",
+      "steps": [
+        "Google Play aboneliklerini aç.",
+        "Zivmo'yu seç ve aboneliği orada iptal et.",
+        "Premium, ödediğin sürenin sonuna kadar açık kalır."
+      ],
+      "notes": [
+        "Uygulamayı silmek aboneliği iptal etmez.",
+        "Ücretsiz deneme bitmeden iptal edersen hiçbir şey ödemezsin.",
+        "Ömür boyu plan bir kez ödenir, yenilenmez."
+      ],
+      "manage": "Aboneliği yönet",
+      "refund": "Google Play'den iade iste",
+      "withdraw": {
+        "title": "Sözleşmeden cay",
+        "text": "Yaşadığın ülkenin yasası cayma hakkı veriyorsa bunu kullan; örneğin AB'de 14 gün içinde.",
+        "mail": "Zivmo Premium sözleşmemden cayıyorum.\n\nAd soyad:\nSipariş numarası (GPA...):\nSatın alma tarihi:\n"
+      }
+    },
+    "data": {
+      "title": "Verilerin, kısaca",
+      "facts": [
+        "Fotoğraf, video ve müzik yalnızca TV'ne gider. Hesap yok, onları tutan bir sunucumuz da yok.",
+        "Ücretsiz sürümde reklam: Google AdMob reklam kimliğini ve IP adresini alır. Premium'da reklam yok.",
+        "TV'yi bulmak: Google Cast, telefon ve bağlantı hakkında teknik bilgiyi Google'a gönderir.",
+        "Satın alma: planları açtığında RevenueCat rastgele bir kimlik ve satın almanı alır. Kartını biz görmeyiz.",
+        "Uygulama günde bir kez argenext.com'dan küçük bir ayar dosyası okur. Her site gibi o da IP adresini görür.",
+        "Hakların (KVKK, GDPR): ne bildiğimizi sorabilir, düzeltilmesini veya silinmesini isteyebilir, itiraz edebilirsin. Bize yaz, 30 gün içinde yanıtlarız."
+      ],
+      "policy": "Gizlilik Politikası",
+      "terms": "Kullanım Koşulları",
+      "write": "Sorun bildir"
+    }
+  },
+  "de": {
+    "help": "Hilfe",
+    "description": "Kurze Animationen zeigen, wie es geht",
+    "topics": [
+      {
+        "id": "cast",
+        "film": "cast",
+        "title": "Foto oder Video auf den Fernseher bringen",
+        "steps": [
+          "Tippe unten auf die TV-Taste und wähle deinen Fernseher.",
+          "Tippe auf ein Foto, ein Video oder einen Song.",
+          "Es läuft auf dem Fernseher, und das Handy ist die Fernbedienung."
+        ]
+      },
+      {
+        "id": "tv",
+        "film": "tv",
+        "title": "Fernseher wird nicht angezeigt?",
+        "steps": [
+          "Verbinde Handy und Fernseher mit demselben WLAN. Ein Gastnetz geht nicht.",
+          "Schalte das VPN auf dem Handy aus.",
+          "Schalte den Fernseher aus und wieder ein, dann such noch einmal."
+        ],
+        "more": {
+          "title": "Immer noch nicht da?",
+          "facts": [
+            {
+              "title": "Ist DLNA / Medienfreigabe an?",
+              "text": "Samsung: Einstellungen › Verbindung › Geräteverbindungsmanager. LG: Einstellungen › Allgemein › Geräte."
+            },
+            {
+              "title": "„Chromecast built-in“ am Fernseher aktualisieren",
+              "text": "Öffne die App-Updates am Fernseher. Eine alte Version findet das Handy, spielt aber nichts ab."
+            }
+          ]
+        }
+      },
+      {
+        "id": "subtitles",
+        "film": "subtitles",
+        "title": "Untertitel anzeigen",
+        "steps": [
+          "Leg die Untertiteldatei neben das Video, mit demselben Namen: film.mp4 und film.srt.",
+          "Spiel das Video ab. Zivmo findet die Untertitel von selbst.",
+          "Anderer Name? Tippe im Player auf „Untertitel“ und wähle die Datei."
+        ],
+        "notes": [
+          "Die Untertiteldatei brauchst du selbst, Zivmo lädt keine herunter. Manche Fernseher zeigen keine Untertitel."
+        ]
+      },
+      {
+        "id": "mirroring",
+        "film": "mirror",
+        "title": "Den ganzen Handy-Bildschirm zeigen",
+        "steps": [
+          "Öffne auf der Startseite „Bildschirm spiegeln“ und tippe auf „TV wählen“.",
+          "Dein Handy öffnet seine eigene Liste. Wähle dort den Fernseher.",
+          "Kein Fernseher da? „Im Browser zeigen“ geht auf jedem Bildschirm mit Browser: Adresse und Code eintippen."
+        ],
+        "notes": [
+          "Manche Film-Apps erlauben kein Spiegeln. Ihr Bild bleibt schwarz."
+        ]
+      },
+      {
+        "id": "several",
+        "film": "list",
+        "title": "Mehrere nacheinander abspielen",
+        "premium": true,
+        "steps": [
+          "Halte ein Video oder einen Song gedrückt, bis der Haken erscheint.",
+          "Hake die anderen in der Reihenfolge an, die du willst.",
+          "Tippe auf „Abspielen“. Ist eins zu Ende, beginnt das nächste."
+        ]
+      },
+      {
+        "id": "names",
+        "film": "names",
+        "title": "Deine Fernseher unterscheiden",
+        "steps": [
+          "Tippe in der TV-Liste auf die drei Punkte neben einem Fernseher.",
+          "Lass diesen Fernseher eine Karte zeigen, dann weißt du, welcher es ist.",
+          "Gib ihm einen Namen, zum Beispiel Schlafzimmer."
+        ]
+      }
+    ],
+    "purchases": {
+      "title": "Kündigen, Erstattung, Widerruf",
+      "steps": [
+        "Öffne deine Abos in Google Play.",
+        "Wähle Zivmo und kündige das Abo dort.",
+        "Premium bleibt bis zum Ende der bezahlten Zeit aktiv."
+      ],
+      "notes": [
+        "Wenn du die App löschst, läuft das Abo weiter.",
+        "Kündigst du vor dem Ende der Probezeit, zahlst du nichts.",
+        "Der Plan für immer wird einmal bezahlt und verlängert sich nie."
+      ],
+      "manage": "Abo verwalten",
+      "refund": "Erstattung bei Google Play anfragen",
+      "withdraw": {
+        "title": "Vertrag widerrufen",
+        "text": "Nutze das, wenn dir das Recht deines Landes einen Widerruf gibt, in der EU zum Beispiel innerhalb von 14 Tagen.",
+        "mail": "Hiermit widerrufe ich meinen Vertrag über Zivmo Premium.\n\nName:\nBestellnummer (GPA...):\nGekauft am:\n"
+      }
+    },
+    "data": {
+      "title": "Deine Daten, kurz gesagt",
+      "facts": [
+        "Fotos, Videos und Musik gehen nur an deinen Fernseher. Es gibt kein Konto und keinen Server von uns, der sie speichert.",
+        "Werbung in der Gratisversion: Google AdMob bekommt deine Werbe-ID und IP-Adresse. Premium hat keine Werbung.",
+        "Fernseher finden: Google Cast sendet Google technische Angaben zu Handy und Verbindung.",
+        "Käufe: Sobald du die Pläne öffnest, bekommt RevenueCat eine zufällige ID und deinen Kauf. Deine Karte sehen wir nie.",
+        "Einmal am Tag liest die App eine kleine Einstellungsdatei von argenext.com. Wie jede Website sieht sie dabei die IP-Adresse.",
+        "Deine Rechte (DSGVO, KVKK): Auskunft, Berichtigung, Löschung, Widerspruch. Schreib uns, wir antworten innerhalb von 30 Tagen."
+      ],
+      "policy": "Datenschutzerklärung",
+      "terms": "Nutzungsbedingungen",
+      "write": "Problem melden"
+    }
+  },
+  "es": {
+    "help": "Ayuda",
+    "description": "Animaciones cortas que muestran cómo se hace",
+    "topics": [
+      {
+        "id": "cast",
+        "film": "cast",
+        "title": "Poner una foto o un vídeo en el televisor",
+        "steps": [
+          "Toca el botón del televisor abajo y elige el tuyo.",
+          "Toca una foto, un vídeo o una canción.",
+          "Se ve en el televisor y el móvil es el mando."
+        ]
+      },
+      {
+        "id": "tv",
+        "film": "tv",
+        "title": "¿No aparece tu televisor?",
+        "steps": [
+          "Conecta el móvil y el televisor a la misma wifi. Una red de invitados no sirve.",
+          "Desactiva la VPN del móvil.",
+          "Apaga y enciende el televisor y busca otra vez."
+        ],
+        "more": {
+          "title": "¿Sigue sin aparecer?",
+          "facts": [
+            {
+              "title": "¿Está activado DLNA o el uso compartido de contenido?",
+              "text": "Samsung: Ajustes › Conexión › Administrador de dispositivos. LG: Ajustes › General › Dispositivos."
+            },
+            {
+              "title": "Actualiza «Chromecast built-in» en el televisor",
+              "text": "Abre las actualizaciones de apps del televisor. Una versión antigua encuentra el móvil, pero no reproduce."
+            }
+          ]
+        }
+      },
+      {
+        "id": "subtitles",
+        "film": "subtitles",
+        "title": "Mostrar subtítulos",
+        "steps": [
+          "Pon el archivo de subtítulos junto al vídeo, con el mismo nombre: film.mp4 y film.srt.",
+          "Reproduce el vídeo. Zivmo encuentra los subtítulos solo.",
+          "¿Tiene otro nombre? Toca «Subtítulos» en el reproductor y elige el archivo."
+        ],
+        "notes": [
+          "Necesitas tener el archivo de subtítulos; Zivmo no descarga ninguno. Algunos televisores no muestran subtítulos."
+        ]
+      },
+      {
+        "id": "mirroring",
+        "film": "mirror",
+        "title": "Mostrar toda la pantalla del móvil",
+        "steps": [
+          "Abre «Duplicar pantalla» en Inicio y toca «Elegir TV».",
+          "El móvil abre su propia lista. Elige ahí tu televisor.",
+          "¿No está? «Mostrar en un navegador» funciona en cualquier pantalla con navegador: escribe la dirección y el código."
+        ],
+        "notes": [
+          "Algunas apps de películas no permiten duplicar; su imagen se queda en negro."
+        ]
+      },
+      {
+        "id": "several",
+        "film": "list",
+        "title": "Reproducir varios seguidos",
+        "premium": true,
+        "steps": [
+          "Mantén pulsado un vídeo o una canción hasta que se marque.",
+          "Marca los demás en el orden que quieras.",
+          "Toca «Reproducir». Cuando acaba uno, empieza el siguiente."
+        ]
+      },
+      {
+        "id": "names",
+        "film": "names",
+        "title": "Distinguir tus televisores",
+        "steps": [
+          "En la lista, toca los tres puntos junto a un televisor.",
+          "Haz que ese televisor muestre una tarjeta y sabrás cuál es.",
+          "Ponle un nombre, por ejemplo Dormitorio."
+        ]
+      }
+    ],
+    "purchases": {
+      "title": "Cancelar, reembolso y desistimiento",
+      "steps": [
+        "Abre tus suscripciones en Google Play.",
+        "Elige Zivmo y cancela allí la suscripción.",
+        "Premium sigue activo hasta el final del periodo pagado."
+      ],
+      "notes": [
+        "Eliminar la app no cancela la suscripción.",
+        "Si cancelas antes de que acabe la prueba gratuita, no pagas nada.",
+        "El plan para siempre se paga una vez y no se renueva."
+      ],
+      "manage": "Gestionar suscripción",
+      "refund": "Pedir un reembolso a Google Play",
+      "withdraw": {
+        "title": "Desistir del contrato",
+        "text": "Úsalo si la ley de tu país te da derecho de desistimiento, por ejemplo 14 días en la UE.",
+        "mail": "Desisto de mi contrato de Zivmo Premium.\n\nNombre:\nNúmero de pedido (GPA...):\nFecha de compra:\n"
+      }
+    },
+    "data": {
+      "title": "Tus datos, en breve",
+      "facts": [
+        "Las fotos, los vídeos y la música van solo a tu televisor. No hay cuenta ni servidor nuestro que los guarde.",
+        "Anuncios en la versión gratuita: Google AdMob recibe tu identificador de publicidad y tu dirección IP. Premium no tiene anuncios.",
+        "Encontrar el televisor: Google Cast envía a Google datos técnicos del móvil y de la conexión.",
+        "Compras: cuando abres los planes, RevenueCat recibe un identificador aleatorio y tu compra. Nunca vemos tu tarjeta.",
+        "Una vez al día la app lee un pequeño archivo de ajustes de argenext.com. Como cualquier web, ve la dirección IP.",
+        "Tus derechos (RGPD, KVKK): saber qué datos tenemos, corregirlos, borrarlos u oponerte. Escríbenos y respondemos en 30 días."
+      ],
+      "policy": "Política de privacidad",
+      "terms": "Términos de uso",
+      "write": "Informar de un problema"
+    }
+  },
+  "fr": {
+    "help": "Aide",
+    "description": "De courtes animations montrent comment faire",
+    "topics": [
+      {
+        "id": "cast",
+        "film": "cast",
+        "title": "Mettre une photo ou une vidéo sur la télé",
+        "steps": [
+          "Touchez le bouton TV en bas et choisissez votre téléviseur.",
+          "Touchez une photo, une vidéo ou une chanson.",
+          "Elle passe sur la télé, et le téléphone sert de télécommande."
+        ]
+      },
+      {
+        "id": "tv",
+        "film": "tv",
+        "title": "Votre téléviseur n'apparaît pas ?",
+        "steps": [
+          "Connectez le téléphone et la télé au même Wi-Fi. Un réseau invité ne convient pas.",
+          "Coupez le VPN du téléphone.",
+          "Éteignez et rallumez la télé, puis relancez la recherche."
+        ],
+        "more": {
+          "title": "Toujours rien ?",
+          "facts": [
+            {
+              "title": "DLNA ou le partage multimédia est-il activé ?",
+              "text": "Samsung : Paramètres › Connexion › Gestionnaire de périphériques. LG : Paramètres › Général › Appareils."
+            },
+            {
+              "title": "Mettez à jour « Chromecast built-in » sur le téléviseur",
+              "text": "Ouvrez les mises à jour des applis du téléviseur. Une ancienne version trouve le téléphone mais ne lit rien."
+            }
+          ]
+        }
+      },
+      {
+        "id": "subtitles",
+        "film": "subtitles",
+        "title": "Afficher des sous-titres",
+        "steps": [
+          "Placez le fichier de sous-titres à côté de la vidéo, avec le même nom : film.mp4 et film.srt.",
+          "Lancez la vidéo. Zivmo trouve les sous-titres tout seul.",
+          "Un autre nom ? Touchez « Sous-titres » sur le lecteur et choisissez le fichier."
+        ],
+        "notes": [
+          "Vous devez avoir le fichier de sous-titres, Zivmo n'en télécharge pas. Certaines télés n'affichent pas les sous-titres."
+        ]
+      },
+      {
+        "id": "mirroring",
+        "film": "mirror",
+        "title": "Afficher tout l'écran du téléphone",
+        "steps": [
+          "Ouvrez « Recopie d'écran » dans l'accueil et touchez « Choisir une TV ».",
+          "Le téléphone ouvre sa propre liste. Choisissez-y votre télé.",
+          "Pas de télé ? « Afficher dans un navigateur » marche sur tout écran avec navigateur : tapez l'adresse et le code."
+        ],
+        "notes": [
+          "Certaines applis de films interdisent la recopie ; leur image reste noire."
+        ]
+      },
+      {
+        "id": "several",
+        "film": "list",
+        "title": "En lire plusieurs à la suite",
+        "premium": true,
+        "steps": [
+          "Restez appuyé sur une vidéo ou une chanson jusqu'à ce qu'elle soit cochée.",
+          "Cochez les autres dans l'ordre voulu.",
+          "Touchez « Lire ». Quand l'une se termine, la suivante commence."
+        ]
+      },
+      {
+        "id": "names",
+        "film": "names",
+        "title": "Distinguer vos téléviseurs",
+        "steps": [
+          "Dans la liste, touchez les trois points à côté d'un téléviseur.",
+          "Faites afficher une carte à cette télé : vous saurez laquelle c'est.",
+          "Donnez-lui un nom, par exemple Chambre."
+        ]
+      }
+    ],
+    "purchases": {
+      "title": "Résilier, remboursement, rétractation",
+      "steps": [
+        "Ouvrez vos abonnements dans Google Play.",
+        "Choisissez Zivmo et résiliez l'abonnement.",
+        "Premium reste actif jusqu'à la fin de la période payée."
+      ],
+      "notes": [
+        "Supprimer l'appli ne résilie pas l'abonnement.",
+        "Si vous résiliez avant la fin de l'essai gratuit, vous ne payez rien.",
+        "La formule à vie se paie une fois et ne se renouvelle jamais."
+      ],
+      "manage": "Gérer l'abonnement",
+      "refund": "Demander un remboursement à Google Play",
+      "withdraw": {
+        "title": "Renoncer au contrat",
+        "text": "À utiliser si la loi de votre pays vous donne un droit de rétractation, par exemple 14 jours dans l'UE.",
+        "mail": "Je me rétracte de mon contrat Zivmo Premium.\n\nNom :\nNuméro de commande (GPA...) :\nDate d'achat :\n"
+      }
+    },
+    "data": {
+      "title": "Vos données, en bref",
+      "facts": [
+        "Photos, vidéos et musique vont uniquement à votre téléviseur. Pas de compte, et aucun serveur à nous ne les conserve.",
+        "Publicités de la version gratuite : Google AdMob reçoit votre identifiant publicitaire et votre adresse IP. Premium est sans publicité.",
+        "Trouver la télé : Google Cast envoie à Google des informations techniques sur le téléphone et la connexion.",
+        "Achats : dès que vous ouvrez les formules, RevenueCat reçoit un identifiant aléatoire et votre achat. Nous ne voyons jamais votre carte.",
+        "Une fois par jour, l'appli lit un petit fichier de réglages sur argenext.com. Comme tout site, il voit l'adresse IP.",
+        "Vos droits (RGPD, KVKK) : accès, rectification, effacement, opposition. Écrivez-nous, nous répondons sous 30 jours."
+      ],
+      "policy": "Politique de confidentialité",
+      "terms": "Conditions d'utilisation",
+      "write": "Signaler un problème"
+    }
+  },
+  "it": {
+    "help": "Aiuto",
+    "description": "Brevi animazioni mostrano come si fa",
+    "topics": [
+      {
+        "id": "cast",
+        "film": "cast",
+        "title": "Mettere una foto o un video sulla TV",
+        "steps": [
+          "Tocca il pulsante TV in basso e scegli la tua TV.",
+          "Tocca una foto, un video o un brano.",
+          "Si vede sulla TV e il telefono fa da telecomando."
+        ]
+      },
+      {
+        "id": "tv",
+        "film": "tv",
+        "title": "La TV non compare?",
+        "steps": [
+          "Collega telefono e TV allo stesso Wi-Fi. Una rete ospiti non va bene.",
+          "Disattiva la VPN del telefono.",
+          "Spegni e riaccendi la TV, poi cerca di nuovo."
+        ],
+        "more": {
+          "title": "Ancora niente?",
+          "facts": [
+            {
+              "title": "DLNA o la condivisione multimediale è attiva?",
+              "text": "Samsung: Impostazioni › Connessione › Gestione dispositivi. LG: Impostazioni › Generali › Dispositivi."
+            },
+            {
+              "title": "Aggiorna \"Chromecast built-in\" sulla TV",
+              "text": "Apri gli aggiornamenti delle app sulla TV. Una versione vecchia trova il telefono ma non riproduce."
+            }
+          ]
+        }
+      },
+      {
+        "id": "subtitles",
+        "film": "subtitles",
+        "title": "Mostrare i sottotitoli",
+        "steps": [
+          "Metti il file dei sottotitoli accanto al video, con lo stesso nome: film.mp4 e film.srt.",
+          "Avvia il video. Zivmo trova i sottotitoli da solo.",
+          "Ha un altro nome? Tocca \"Sottotitoli\" nel lettore e scegli il file."
+        ],
+        "notes": [
+          "Il file dei sottotitoli devi averlo tu, Zivmo non ne scarica. Alcune TV non mostrano i sottotitoli."
+        ]
+      },
+      {
+        "id": "mirroring",
+        "film": "mirror",
+        "title": "Mostrare tutto lo schermo del telefono",
+        "steps": [
+          "Apri \"Duplicazione schermo\" nella Home e tocca \"Scegli TV\".",
+          "Il telefono apre il suo elenco. Scegli lì la tua TV.",
+          "La TV non c'è? \"Mostra in un browser\" funziona su ogni schermo con un browser: scrivi indirizzo e codice."
+        ],
+        "notes": [
+          "Alcune app di film non consentono la duplicazione: la loro immagine resta nera."
+        ]
+      },
+      {
+        "id": "several",
+        "film": "list",
+        "title": "Riprodurne diversi di seguito",
+        "premium": true,
+        "steps": [
+          "Tieni premuto un video o un brano finché compare la spunta.",
+          "Spunta gli altri nell'ordine che vuoi.",
+          "Tocca \"Riproduci\". Quando uno finisce, parte il successivo."
+        ]
+      },
+      {
+        "id": "names",
+        "film": "names",
+        "title": "Distinguere le tue TV",
+        "steps": [
+          "Nell'elenco tocca i tre puntini accanto a una TV.",
+          "Fai mostrare una scheda a quella TV e saprai qual è.",
+          "Dalle un nome, per esempio Camera da letto."
+        ]
+      }
+    ],
+    "purchases": {
+      "title": "Disdire, rimborso e recesso",
+      "steps": [
+        "Apri i tuoi abbonamenti in Google Play.",
+        "Scegli Zivmo e annulla lì l'abbonamento.",
+        "Premium resta attivo fino alla fine del periodo pagato."
+      ],
+      "notes": [
+        "Eliminare l'app non annulla l'abbonamento.",
+        "Se annulli prima della fine della prova gratuita, non paghi nulla.",
+        "Il piano per sempre si paga una volta e non si rinnova."
+      ],
+      "manage": "Gestisci abbonamento",
+      "refund": "Chiedi un rimborso a Google Play",
+      "withdraw": {
+        "title": "Recedere dal contratto",
+        "text": "Usalo se la legge del tuo Paese ti dà il diritto di recesso, per esempio entro 14 giorni nell'UE.",
+        "mail": "Recedo dal mio contratto per Zivmo Premium.\n\nNome:\nNumero d'ordine (GPA...):\nData di acquisto:\n"
+      }
+    },
+    "data": {
+      "title": "I tuoi dati, in breve",
+      "facts": [
+        "Foto, video e musica vanno solo alla tua TV. Non c'è un account né un nostro server che li conservi.",
+        "Annunci nella versione gratuita: Google AdMob riceve il tuo ID pubblicità e l'indirizzo IP. Premium non ha annunci.",
+        "Trovare la TV: Google Cast invia a Google informazioni tecniche su telefono e connessione.",
+        "Acquisti: quando apri i piani, RevenueCat riceve un ID casuale e il tuo acquisto. Non vediamo mai la tua carta.",
+        "Una volta al giorno l'app legge un piccolo file di impostazioni da argenext.com. Come ogni sito, vede l'indirizzo IP.",
+        "I tuoi diritti (GDPR, KVKK): accesso, rettifica, cancellazione, opposizione. Scrivici, rispondiamo entro 30 giorni."
+      ],
+      "policy": "Informativa sulla privacy",
+      "terms": "Termini di utilizzo",
+      "write": "Segnala un problema"
+    }
+  },
+  "pt": {
+    "help": "Ajuda",
+    "description": "Animações curtas mostram como fazer",
+    "topics": [
+      {
+        "id": "cast",
+        "film": "cast",
+        "title": "Colocar uma foto ou um vídeo na TV",
+        "steps": [
+          "Toque no botão da TV embaixo e escolha a sua TV.",
+          "Toque em uma foto, um vídeo ou uma música.",
+          "Passa na TV, e o celular vira o controle."
+        ]
+      },
+      {
+        "id": "tv",
+        "film": "tv",
+        "title": "A TV não aparece?",
+        "steps": [
+          "Conecte o celular e a TV ao mesmo Wi-Fi. Rede de convidados não funciona.",
+          "Desative a VPN do celular.",
+          "Desligue e ligue a TV e procure de novo."
+        ],
+        "more": {
+          "title": "Ainda não apareceu?",
+          "facts": [
+            {
+              "title": "O DLNA ou compartilhamento de mídia está ligado?",
+              "text": "Samsung: Configurações › Conexão › Gerenciador de dispositivos. LG: Configurações › Geral › Dispositivos."
+            },
+            {
+              "title": "Atualize o \"Chromecast built-in\" na TV",
+              "text": "Abra as atualizações de apps da TV. Uma versão antiga encontra o celular, mas não reproduz."
+            }
+          ]
+        }
+      },
+      {
+        "id": "subtitles",
+        "film": "subtitles",
+        "title": "Mostrar legendas",
+        "steps": [
+          "Coloque o arquivo de legenda ao lado do vídeo, com o mesmo nome: film.mp4 e film.srt.",
+          "Reproduza o vídeo. O Zivmo encontra a legenda sozinho.",
+          "Tem outro nome? Toque em \"Legendas\" no player e escolha o arquivo."
+        ],
+        "notes": [
+          "Você precisa ter o arquivo de legenda; o Zivmo não baixa nenhum. Algumas TVs não mostram legendas."
+        ]
+      },
+      {
+        "id": "mirroring",
+        "film": "mirror",
+        "title": "Mostrar a tela inteira do celular",
+        "steps": [
+          "Abra \"Espelhar tela\" no Início e toque em \"Escolher TV\".",
+          "O celular abre a lista dele. Escolha a sua TV ali.",
+          "A TV não está lá? \"Mostrar no navegador\" funciona em qualquer tela com navegador: digite o endereço e o código."
+        ],
+        "notes": [
+          "Alguns apps de filmes não permitem espelhar; a imagem deles fica preta."
+        ]
+      },
+      {
+        "id": "several",
+        "film": "list",
+        "title": "Reproduzir vários em sequência",
+        "premium": true,
+        "steps": [
+          "Segure um vídeo ou uma música até aparecer a marca.",
+          "Marque os outros na ordem que quiser.",
+          "Toque em \"Reproduzir\". Quando um termina, o próximo começa."
+        ]
+      },
+      {
+        "id": "names",
+        "film": "names",
+        "title": "Diferenciar as suas TVs",
+        "steps": [
+          "Na lista, toque nos três pontos ao lado de uma TV.",
+          "Faça essa TV mostrar um cartão e você saberá qual é.",
+          "Dê um nome a ela, por exemplo Quarto."
+        ]
+      }
+    ],
+    "purchases": {
+      "title": "Cancelar, reembolso e desistência",
+      "steps": [
+        "Abra as suas assinaturas no Google Play.",
+        "Escolha o Zivmo e cancele a assinatura ali.",
+        "O Premium continua até o fim do período pago."
+      ],
+      "notes": [
+        "Apagar o app não cancela a assinatura.",
+        "Se cancelar antes do fim do teste grátis, você não paga nada.",
+        "O plano vitalício é pago uma vez e nunca renova."
+      ],
+      "manage": "Gerenciar assinatura",
+      "refund": "Pedir reembolso ao Google Play",
+      "withdraw": {
+        "title": "Desistir do contrato",
+        "text": "Use isto se a lei do seu país der direito de desistência, por exemplo 14 dias na UE.",
+        "mail": "Desisto do meu contrato do Zivmo Premium.\n\nNome:\nNúmero do pedido (GPA...):\nData da compra:\n"
+      }
+    },
+    "data": {
+      "title": "Seus dados, em resumo",
+      "facts": [
+        "Fotos, vídeos e músicas vão só para a sua TV. Não há conta nem servidor nosso que os guarde.",
+        "Anúncios na versão grátis: o Google AdMob recebe seu ID de publicidade e endereço IP. O Premium não tem anúncios.",
+        "Encontrar a TV: o Google Cast envia ao Google informações técnicas do celular e da conexão.",
+        "Compras: ao abrir os planos, a RevenueCat recebe um ID aleatório e a sua compra. Nunca vemos o seu cartão.",
+        "Uma vez por dia o app lê um pequeno arquivo de ajustes em argenext.com. Como qualquer site, ele vê o endereço IP.",
+        "Seus direitos (LGPD, RGPD, KVKK): saber o que temos, corrigir, apagar ou se opor. Escreva para nós; respondemos em até 30 dias."
+      ],
+      "policy": "Política de Privacidade",
+      "terms": "Termos de Uso",
+      "write": "Relatar um problema"
+    }
+  },
+  "ru": {
+    "help": "Помощь",
+    "description": "Короткие анимации показывают, как это сделать",
+    "topics": [
+      {
+        "id": "cast",
+        "film": "cast",
+        "title": "Показать фото или видео на телевизоре",
+        "steps": [
+          "Нажмите кнопку телевизора внизу и выберите свой телевизор.",
+          "Нажмите на фото, видео или песню.",
+          "Оно идёт на телевизоре, а телефон становится пультом."
+        ]
+      },
+      {
+        "id": "tv",
+        "film": "tv",
+        "title": "Телевизор не появляется?",
+        "steps": [
+          "Подключите телефон и телевизор к одной сети Wi-Fi. Гостевая сеть не подойдёт.",
+          "Отключите VPN на телефоне.",
+          "Выключите и включите телевизор, затем повторите поиск."
+        ],
+        "more": {
+          "title": "Всё ещё нет?",
+          "facts": [
+            {
+              "title": "Включён ли DLNA или общий доступ к медиа?",
+              "text": "Samsung: Настройки › Подключение › Диспетчер устройств. LG: Настройки › Общие › Устройства."
+            },
+            {
+              "title": "Обновите «Chromecast built-in» на телевизоре",
+              "text": "Откройте обновления приложений на телевизоре. Старая версия видит телефон, но ничего не воспроизводит."
+            }
+          ]
+        }
+      },
+      {
+        "id": "subtitles",
+        "film": "subtitles",
+        "title": "Показать субтитры",
+        "steps": [
+          "Положите файл субтитров рядом с видео под тем же именем: film.mp4 и film.srt.",
+          "Включите видео. Zivmo сам найдёт субтитры.",
+          "Другое имя? Нажмите «Субтитры» в плеере и выберите файл."
+        ],
+        "notes": [
+          "Файл субтитров должен быть у вас: Zivmo их не скачивает. Некоторые телевизоры не показывают субтитры."
+        ]
+      },
+      {
+        "id": "mirroring",
+        "film": "mirror",
+        "title": "Показать весь экран телефона",
+        "steps": [
+          "Откройте «Дублирование экрана» на главной и нажмите «Выбрать ТВ».",
+          "Телефон откроет свой список. Выберите в нём телевизор.",
+          "Телевизора нет? «Показать в браузере» работает на любом экране с браузером: введите адрес и код."
+        ],
+        "notes": [
+          "Некоторые приложения с фильмами запрещают дублирование: вместо них виден чёрный экран."
+        ]
+      },
+      {
+        "id": "several",
+        "film": "list",
+        "title": "Включить несколько подряд",
+        "premium": true,
+        "steps": [
+          "Удерживайте видео или песню, пока не появится галочка.",
+          "Отметьте остальные в нужном порядке.",
+          "Нажмите «Включить». Когда одно закончится, начнётся следующее."
+        ]
+      },
+      {
+        "id": "names",
+        "film": "names",
+        "title": "Различать свои телевизоры",
+        "steps": [
+          "В списке нажмите три точки рядом с телевизором.",
+          "Пусть этот телевизор покажет карточку: вы увидите, какой это.",
+          "Дайте ему имя, например «Спальня»."
+        ]
+      }
+    ],
+    "purchases": {
+      "title": "Отмена, возврат и отказ от договора",
+      "steps": [
+        "Откройте свои подписки в Google Play.",
+        "Выберите Zivmo и отмените там подписку.",
+        "Premium действует до конца оплаченного срока."
+      ],
+      "notes": [
+        "Удаление приложения не отменяет подписку.",
+        "Если отменить до конца пробного периода, платить не придётся.",
+        "План навсегда оплачивается один раз и не продлевается."
+      ],
+      "manage": "Управление подпиской",
+      "refund": "Запросить возврат в Google Play",
+      "withdraw": {
+        "title": "Отказаться от договора",
+        "text": "Используйте, если закон вашей страны даёт право отказа, например 14 дней в ЕС.",
+        "mail": "Я отказываюсь от договора на Zivmo Premium.\n\nИмя:\nНомер заказа (GPA...):\nДата покупки:\n"
+      }
+    },
+    "data": {
+      "title": "Коротко о ваших данных",
+      "facts": [
+        "Фото, видео и музыка идут только на ваш телевизор. Нет ни учётной записи, ни нашего сервера, где они хранятся.",
+        "Реклама в бесплатной версии: Google AdMob получает ваш рекламный идентификатор и IP-адрес. В Premium рекламы нет.",
+        "Поиск телевизора: Google Cast отправляет Google технические сведения о телефоне и соединении.",
+        "Покупки: когда вы открываете планы, RevenueCat получает случайный идентификатор и вашу покупку. Вашу карту мы не видим.",
+        "Раз в день приложение читает небольшой файл настроек с argenext.com. Как любой сайт, он видит IP-адрес.",
+        "Ваши права (GDPR, KVKK): узнать, что нам известно, исправить, удалить, возразить. Напишите нам, ответим в течение 30 дней."
+      ],
+      "policy": "Политика конфиденциальности",
+      "terms": "Условия использования",
+      "write": "Сообщить о проблеме"
+    }
+  }
+}
