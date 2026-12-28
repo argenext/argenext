@@ -1,5 +1,5 @@
 import type { LegalDoc, LegalKind } from "@/lib/legal";
-import { LEGAL_NAME, type Language } from "@/lib/site";
+import { LEGAL_ADDRESS, LEGAL_NAME, type Language } from "@/lib/site";
 
 const ENTITY = LEGAL_NAME;
 
@@ -19,8 +19,8 @@ export const zivmoLegal: Record<LegalKind, Record<Language, LegalDoc>> = {
     en: {
       title: "Zivmo Privacy Policy",
       description: "How the Zivmo app handles your data.",
-      intro: `Zivmo is an app by ${ENTITY} ("Argenext", "we"), Istanbul, Türkiye. We are the data controller. This page says which data the app uses, why, who receives it and which rights you have (Article 10 of the Turkish Personal Data Protection Law No. 6698, KVKK, and Article 13 of the GDPR).`,
-      updated: "2026-12-27",
+      intro: `Zivmo is an app by ${ENTITY} ("Argenext", "we"), ${LEGAL_ADDRESS}. We are the data controller. This page says which data the app uses, why, who receives it and which rights you have (Article 10 of the Turkish Personal Data Protection Law No. 6698, KVKK, and Article 13 of the GDPR).`,
+      updated: "2026-12-28",
       updatedLabel: "Last updated",
       contactLabel: "Contact",
       sections: [
@@ -149,8 +149,8 @@ export const zivmoLegal: Record<LegalKind, Record<Language, LegalDoc>> = {
     tr: {
       title: "Zivmo Gizlilik Politikası",
       description: "Zivmo uygulamasının verilerinizi nasıl işlediği.",
-      intro: `Zivmo, ${ENTITY} ("Argenext", "biz"), İstanbul, Türkiye tarafından sunulan bir uygulamadır. Veri sorumlusu biziz. Bu sayfa, uygulamanın hangi verileri neden kullandığını, kimlerin aldığını ve haklarınızı açıklar (6698 sayılı Kişisel Verilerin Korunması Kanunu, KVKK, madde 10 ve GDPR madde 13).`,
-      updated: "2026-12-27",
+      intro: `Zivmo, ${ENTITY} ("Argenext", "biz"; ${LEGAL_ADDRESS}) tarafından sunulan bir uygulamadır. Veri sorumlusu biziz. Bu sayfa, uygulamanın hangi verileri neden kullandığını, kimlerin aldığını ve haklarınızı açıklar (6698 sayılı Kişisel Verilerin Korunması Kanunu, KVKK, madde 10 ve GDPR madde 13).`,
+      updated: "2026-12-28",
       updatedLabel: "Son güncelleme",
       contactLabel: "İletişim",
       sections: [
@@ -281,8 +281,8 @@ export const zivmoLegal: Record<LegalKind, Record<Language, LegalDoc>> = {
     en: {
       title: "Zivmo Terms of Use",
       description: "The terms for using the Zivmo app.",
-      intro: `Zivmo is an app by ${ENTITY} ("Argenext", "we"), Istanbul, Türkiye. By using the app you accept these terms. Rights that the law of your country gives you as a consumer stay as they are.`,
-      updated: "2026-12-27",
+      intro: `Zivmo is an app by ${ENTITY} ("Argenext", "we"), ${LEGAL_ADDRESS}. By using the app you accept these terms. Rights that the law of your country gives you as a consumer stay as they are.`,
+      updated: "2026-12-28",
       updatedLabel: "Last updated",
       contactLabel: "Contact",
       sections: [
@@ -341,8 +341,8 @@ export const zivmoLegal: Record<LegalKind, Record<Language, LegalDoc>> = {
     tr: {
       title: "Zivmo Kullanım Koşulları",
       description: "Zivmo uygulamasını kullanma koşulları.",
-      intro: `Zivmo, ${ENTITY} ("Argenext", "biz"), İstanbul, Türkiye tarafından sunulan bir uygulamadır. Uygulamayı kullanarak bu koşulları kabul edersiniz. Ülkenizin hukukunun tüketici olarak size tanıdığı haklar saklıdır.`,
-      updated: "2026-12-27",
+      intro: `Zivmo, ${ENTITY} ("Argenext", "biz"; ${LEGAL_ADDRESS}) tarafından sunulan bir uygulamadır. Uygulamayı kullanarak bu koşulları kabul edersiniz. Ülkenizin hukukunun tüketici olarak size tanıdığı haklar saklıdır.`,
+      updated: "2026-12-28",
       updatedLabel: "Son güncelleme",
       contactLabel: "İletişim",
       sections: [

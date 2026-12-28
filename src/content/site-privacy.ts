@@ -1,5 +1,5 @@
 import type { LegalDoc } from "@/lib/legal";
-import { CONTACT_EMAIL, LEGAL_NAME, type Language } from "@/lib/site";
+import { CONTACT_EMAIL, LEGAL_ADDRESS, LEGAL_NAME, type Language } from "@/lib/site";
 
 const VERCEL_PRIVACY = "https://vercel.com/legal/privacy-notice";
 const VERCEL_ANALYTICS = "https://vercel.com/docs/analytics/privacy-policy";
@@ -9,7 +9,7 @@ export const sitePrivacy: Record<Language, LegalDoc> = {
   en: {
     title: "Privacy notice",
     description: "How argenext.com handles personal data.",
-    intro: `This notice covers argenext.com and the e-mails you send to us. The data controller is ${LEGAL_NAME} ("Argenext", "we"), Istanbul, Türkiye. Each of our applications has its own privacy policy.`,
+    intro: `This notice covers argenext.com and the e-mails you send to us. The data controller is ${LEGAL_NAME} ("Argenext", "we"), ${LEGAL_ADDRESS}. Each of our applications has its own privacy policy.`,
     updatedLabel: "Last updated",
     contactLabel: "Contact",
     sections: [
@@ -62,7 +62,7 @@ export const sitePrivacy: Record<Language, LegalDoc> = {
   tr: {
     title: "Gizlilik ve KVKK aydınlatma metni",
     description: "argenext.com'un kişisel verileri nasıl işlediği.",
-    intro: `Bu metin argenext.com'u ve bize gönderdiğiniz e-postaları kapsar. Veri sorumlusu ${LEGAL_NAME}'dir ("Argenext", "biz"), İstanbul, Türkiye. Uygulamalarımızın her birinin kendi gizlilik politikası vardır.`,
+    intro: `Bu metin argenext.com'u ve bize gönderdiğiniz e-postaları kapsar. Veri sorumlusu ${LEGAL_NAME}'dir ("Argenext", "biz"), ${LEGAL_ADDRESS}. Uygulamalarımızın her birinin kendi gizlilik politikası vardır.`,
     updatedLabel: "Son güncelleme",
     contactLabel: "İletişim",
     sections: [
