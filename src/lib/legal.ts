@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/metadata";
 import { COMPANY, CONTACT_EMAIL, type Language } from "@/lib/site";
 
-export const LEGAL_UPDATED = "2026-12-16";
+export const LEGAL_UPDATED = "2026-12-30";
 export const LEGAL_CONTACT = CONTACT_EMAIL;
 
 export type LegalKind = "privacy" | "terms";

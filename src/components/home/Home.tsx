@@ -17,7 +17,14 @@ const organization = {
   logo: `${SITE_URL}/icon.svg`,
   email: CONTACT_EMAIL,
   foundingDate: "2024",
-  address: { "@type": "PostalAddress", addressLocality: "Istanbul", addressCountry: "TR" },
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "Cevizli Mah. Zuhal Cad. A Blok No: 46 İç Kapı No: 50",
+    postalCode: "34846",
+    addressLocality: "Maltepe",
+    addressRegion: "İstanbul",
+    addressCountry: "TR",
+  },
 };
 
 export function Home({ lang }: { lang: Language }) {
