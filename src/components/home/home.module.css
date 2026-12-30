@@ -78,4 +78,9 @@
 .contact { padding-top: clamp(72px, 8.4vw, 112px); }
 .contact p { max-width: 33em; margin-top: 18px; font-size: 20px; }
 .mail { display: inline-block; margin-top: 26px; padding: 6px 0; font-family: var(--font-display); font-size: clamp(24px, 2.9vw, 36px); font-stretch: 106%; font-weight: 580; letter-spacing: -0.025em; text-decoration-thickness: 2px; text-underline-offset: 8px; }
+.contact h3 { margin-top: clamp(44px, 5vw, 64px); font-size: 20px; }
+.details { max-width: 46em; margin: 14px 0 0; border-bottom: 1px solid rgb(18 32 29 / 0.2); font-size: 17px; }
+.details div { display: flex; flex-wrap: wrap; gap: 2px 24px; padding: 12px 0; border-top: 1px solid rgb(18 32 29 / 0.2); }
+.details dt { flex: 0 0 11em; color: var(--muted); }
+.details dd { flex: 1 1 260px; margin: 0; }
 .foot { padding-top: clamp(64px, 8vw, 108px); }

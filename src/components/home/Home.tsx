@@ -3,7 +3,7 @@ import { AppList } from "@/components/AppList";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { home } from "@/content/home";
-import { COMPANY, CONTACT_EMAIL, LEGAL_NAME, PATHS, SITE_URL, type Language } from "@/lib/site";
+import { COMPANY, CONTACT_EMAIL, LEGAL_ADDRESS, LEGAL_NAME, PATHS, SITE_URL, type Language } from "@/lib/site";
 import { AreaPicker, AreaRoot, AreaStage } from "./Areas";
 import { IntegrationScreen, InvoiceScreen, PhoneScreen, ReportScreen, RequestsScreen, VisitsScreen } from "./Screens";
 import s from "./home.module.css";
@@ -17,7 +17,14 @@ const organization = {
   logo: `${SITE_URL}/icon.svg`,
   email: CONTACT_EMAIL,
   foundingDate: "2024",
-  address: { "@type": "PostalAddress", addressLocality: "Istanbul", addressCountry: "TR" },
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "Cevizli Mah. Zuhal Cad. A Blok No: 46 İç Kapı No: 50",
+    postalCode: "34846",
+    addressLocality: "Maltepe",
+    addressRegion: "İstanbul",
+    addressCountry: "TR",
+  },
 };
 
 export function Home({ lang }: { lang: Language }) {
@@ -112,6 +119,12 @@ export function Home({ lang }: { lang: Language }) {
             <h2>{t.contact.title}</h2>
             <p>{t.contact.text}</p>
             <a className={s.mail} href={mail}>{CONTACT_EMAIL}</a>
+            <h3>{t.contact.details}</h3>
+            <dl className={s.details}>
+              <div><dt>{t.contact.legalName}</dt><dd lang="tr">{LEGAL_NAME}</dd></div>
+              <div><dt>{t.contact.address}</dt><dd lang="tr">{LEGAL_ADDRESS}</dd></div>
+              <div><dt>{t.contact.chamber}</dt><dd><a href="https://www.ito.org.tr">{t.contact.chamberName}</a></dd></div>
+            </dl>
           </div>
         </section>
       </main>

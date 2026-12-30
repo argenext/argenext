@@ -21,7 +21,15 @@ export type HomeContent = {
   method: { title: string; steps: Item[] };
   company: { title: string; paragraphs: [string, string] };
   products: { title: string; intro: string; all: string };
-  contact: { title: string; text: string };
+  contact: {
+    title: string;
+    text: string;
+    details: string;
+    legalName: string;
+    address: string;
+    chamber: string;
+    chamberName: string;
+  };
 };
 
 export const home: Record<Language, HomeContent> = {
@@ -143,6 +151,11 @@ export const home: Record<Language, HomeContent> = {
     contact: {
       title: "Project and consulting inquiries",
       text: "A short note about your needs and the systems you use is enough. We go through the scope together in the first meeting.",
+      details: "Contact and company details",
+      legalName: "Registered name",
+      address: "Registered address",
+      chamber: "Professional chamber",
+      chamberName: "Istanbul Chamber of Commerce",
     },
   },
   tr: {
@@ -263,6 +276,11 @@ export const home: Record<Language, HomeContent> = {
     contact: {
       title: "Proje ve danışmanlık talepleri",
       text: "İhtiyacınızı ve kullandığınız sistemleri kısaca yazmanız yeterli. İlk görüşmede kapsamı birlikte değerlendiririz.",
+      details: "İletişim ve şirket bilgileri",
+      legalName: "Ticaret unvanı",
+      address: "Merkez adresi",
+      chamber: "Meslek odası",
+      chamberName: "İstanbul Ticaret Odası",
     },
   },
 };
