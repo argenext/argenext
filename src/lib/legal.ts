@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { productPaths, type ProductSlug } from "@/data/apps";
 import { pageMetadata } from "@/lib/metadata";
 import { COMPANY, CONTACT_EMAIL, type Language } from "@/lib/site";
 
@@ -26,18 +27,10 @@ export type LegalDoc = {
   sections: LegalSection[];
 };
 
-export function legalPath(product: string, kind: LegalKind, lang: Language) {
-  return `/${product}/${kind}${lang === "tr" ? "/tr" : ""}`;
-}
-
-export function legalPaths(product: string, kind: LegalKind): Record<Language, string> {
-  return { en: legalPath(product, kind, "en"), tr: legalPath(product, kind, "tr") };
-}
-
-export function legalMetadata(product: string, kind: LegalKind, lang: Language, doc: LegalDoc): Metadata {
+export function legalMetadata(product: ProductSlug, kind: LegalKind, lang: Language, doc: LegalDoc): Metadata {
   return pageMetadata({
     lang,
-    paths: legalPaths(product, kind),
+    paths: productPaths(product, kind),
     title: `${doc.title} | ${COMPANY}`,
     description: doc.description,
     type: "article",

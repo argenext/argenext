@@ -1,9 +1,9 @@
 import { RootShell } from "@/components/RootShell";
-import { helpLanguages, type HelpLanguage } from "@/lib/zivmo-help";
+import { helpOnlyLanguages, type HelpLanguage } from "@/lib/help";
 
 /** The languages of the app that the rest of the site does not have. */
 export function generateStaticParams() {
-  return helpLanguages.filter((lang) => lang !== "en" && lang !== "tr").map((lang) => ({ lang }));
+  return helpOnlyLanguages.map((lang) => ({ lang }));
 }
 
 export const dynamicParams = false;

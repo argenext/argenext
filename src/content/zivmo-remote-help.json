@@ -1,0 +1,1050 @@
+{
+  "en": {
+    "help": "Help",
+    "description": "Short animations show how it works",
+    "topics": [
+      {
+        "id": "find",
+        "film": "find",
+        "title": "TV not showing up?",
+        "steps": [
+          "Connect the phone and the TV to the same Wi-Fi. A guest network does not work.",
+          "Switch off the VPN on your phone.",
+          "Switch the TV off and on, then search again."
+        ],
+        "more": {
+          "title": "Still not there?",
+          "facts": [
+            {
+              "title": "Which TVs work",
+              "text": "LG with webOS, Samsung from 2016, everything with Google TV or Android TV (Sony, Philips, TCL, Xiaomi and others), and Roku. Older TVs without Wi-Fi need an infrared remote."
+            },
+            {
+              "title": "The router",
+              "text": "Some routers keep devices apart. Look for \"AP isolation\" or \"client isolation\" in its settings and switch it off."
+            }
+          ]
+        }
+      },
+      {
+        "id": "allow",
+        "film": "allow",
+        "title": "The TV asks something",
+        "steps": [
+          "Tap your TV in the list.",
+          "LG and Samsung ask for a yes. Google TV shows a code of six signs.",
+          "Say yes with your old remote, or type the code on the phone. After that it never asks again."
+        ],
+        "notes": [
+          "Samsung: if you said no once, remove this phone on the TV. It stands in the device list of the \"External Device Manager\"."
+        ]
+      },
+      {
+        "id": "power",
+        "film": "power",
+        "title": "Switch the TV on from the phone",
+        "steps": [
+          "Connect once while the TV is on, so the app learns its address.",
+          "Allow phones to switch the TV on, in its settings. LG calls it \"TV On With Mobile\" (older: \"Mobile TV On\"), Samsung \"Power On with Mobile\" (Network, Expert Settings).",
+          "Press the red key. The TV can take half a minute."
+        ],
+        "notes": [
+          "A TV without power, or one that sleeps deeply on Wi-Fi, can only be switched on with its own remote."
+        ]
+      },
+      {
+        "id": "touch",
+        "film": "touch",
+        "title": "Use the touchpad",
+        "steps": [
+          "Tap the finger sign above the keys.",
+          "Slide with one finger. On LG an arrow moves, on other TVs the marked field.",
+          "A short tap opens it."
+        ]
+      },
+      {
+        "id": "motion",
+        "film": "motion",
+        "title": "Steer by turning the phone",
+        "steps": [
+          "Tap the phone sign above the keys.",
+          "Hold your thumb on the field and turn the phone like a pointer.",
+          "Lift the thumb to stop. A short tap chooses."
+        ],
+        "premium": true
+      },
+      {
+        "id": "photo",
+        "film": "photo",
+        "title": "Use a photo of your own remote",
+        "steps": [
+          "Tap the name of the TV, then the photo line.",
+          "Take a photo from straight above. The app finds the buttons and asks only about the ones it is not sure of.",
+          "Press the buttons on the photo."
+        ],
+        "premium": true
+      },
+      {
+        "id": "key",
+        "title": "A key does nothing",
+        "steps": [
+          "Look at the name of the TV at the top. If it is not connected, tap it.",
+          "Try volume up. If that works, the TV does not use the other key.",
+          "Still nothing: disconnect, then choose the TV again."
+        ]
+      }
+    ],
+    "purchases": {
+      "title": "Cancel, refund, withdraw",
+      "steps": [
+        "Open your subscriptions in {store}.",
+        "Choose Zivmo Remote and cancel the subscription there.",
+        "Premium stays on until the end of the time you paid for."
+      ],
+      "notes": [
+        "Deleting the app does not cancel the subscription.",
+        "Cancel before the free trial ends and you pay nothing.",
+        "The lifetime plan is paid once and never renews."
+      ],
+      "manage": "Manage subscription",
+      "refund": "Request a refund",
+      "withdraw": {
+        "title": "Withdraw from contract",
+        "text": "Use this if the law where you live gives you a right of withdrawal, for example within 14 days in the EU.",
+        "mail": "I withdraw from my contract for Zivmo Remote Premium.\n\nName:\nOrder number:\nBought on:\n"
+      }
+    },
+    "data": {
+      "title": "Your data, in short",
+      "facts": [
+        "Keys, texts and the name of your TV go only between your phone and your TV. There is no account and no server of ours in between.",
+        "The photo of your remote stays on this phone. The buttons are found on the phone too.",
+        "The motion sensor is read only while your thumb is on the field, and nothing of it is kept.",
+        "Ads in the free version: Google AdMob gets your advertising ID and IP address. Premium has no ads.",
+        "Purchases: once you open the plans, RevenueCat gets a random ID and your purchase. We never see your card.",
+        "Once a day the app reads a small settings file from argenext.com. Like any website, it sees the IP address.",
+        "Your rights (KVKK, GDPR): ask what we know, have it corrected or deleted, object. Write to us and we answer within 30 days."
+      ],
+      "policy": "Privacy Policy",
+      "terms": "Terms of Use",
+      "write": "Report a problem"
+    }
+  },
+  "tr": {
+    "help": "Yardım",
+    "description": "Kısa animasyonlarla anlatım",
+    "topics": [
+      {
+        "id": "find",
+        "film": "find",
+        "title": "TV'n görünmüyor mu?",
+        "steps": [
+          "Telefonu ve TV'yi aynı Wi-Fi'ya bağla. Misafir ağı işe yaramaz.",
+          "Telefondaki VPN'i kapat.",
+          "TV'yi kapatıp aç, sonra yeniden ara."
+        ],
+        "more": {
+          "title": "Hâlâ yok mu?",
+          "facts": [
+            {
+              "title": "Hangi TV'ler çalışır",
+              "text": "webOS'lu LG, 2016 ve sonrası Samsung, Google TV veya Android TV olan her TV (Sony, Philips, TCL, Xiaomi ve diğerleri) ve Roku. Wi-Fi'ı olmayan eski TV'ler kızılötesi kumanda ister."
+            },
+            {
+              "title": "Modem",
+              "text": "Bazı modemler cihazları birbirinden ayırır. Ayarlarında \"AP isolation\" veya \"client isolation\" seçeneğini bulup kapat."
+            }
+          ]
+        }
+      },
+      {
+        "id": "allow",
+        "film": "allow",
+        "title": "TV bir şey soruyor",
+        "steps": [
+          "Listede TV'ne dokun.",
+          "LG ve Samsung evet demeni ister. Google TV altı işaretlik bir kod gösterir.",
+          "Eski kumandanla evet de veya kodu telefona yaz. Sonra bir daha sormaz."
+        ],
+        "notes": [
+          "Samsung: bir kez hayır dediysen TV'de bu telefonu sil. \"External Device Manager\" (Harici Cihaz Yöneticisi) içindeki cihaz listesinde durur."
+        ]
+      },
+      {
+        "id": "power",
+        "film": "power",
+        "title": "TV'yi telefondan açma",
+        "steps": [
+          "TV açıkken bir kez bağlan, uygulama adresini öğrensin.",
+          "TV'nin ayarlarında telefonla açmaya izin ver. LG'de adı \"TV On With Mobile\" (eskilerde \"Mobile TV On\"), Samsung'da \"Power On with Mobile\" (Ağ, Uzman Ayarları). Menün Türkçeyse karşılığını ara.",
+          "Kırmızı tuşa bas. TV yarım dakika sürebilir."
+        ],
+        "notes": [
+          "Fişi çekik veya Wi-Fi'da derin uykuda olan bir TV yalnızca kendi kumandasıyla açılır."
+        ]
+      },
+      {
+        "id": "touch",
+        "film": "touch",
+        "title": "Dokunmatiği kullan",
+        "steps": [
+          "Tuşların üstündeki parmak işaretine dokun.",
+          "Bir parmağınla kaydır. LG'de ok, diğer TV'lerde seçili kutu gezer.",
+          "Kısa dokunuş açar."
+        ]
+      },
+      {
+        "id": "motion",
+        "film": "motion",
+        "title": "Telefonu çevirerek yönet",
+        "steps": [
+          "Tuşların üstündeki telefon işaretine dokun.",
+          "Başparmağını alanda tut, telefonu bir işaret çubuğu gibi çevir.",
+          "Durmak için parmağını kaldır. Kısa dokunuş seçer."
+        ],
+        "premium": true
+      },
+      {
+        "id": "photo",
+        "film": "photo",
+        "title": "Kendi kumandanın fotoğrafını kullan",
+        "steps": [
+          "TV'nin adına, sonra fotoğraf satırına dokun.",
+          "Tam üstten fotoğraf çek. Uygulama düğmeleri bulur, yalnızca emin olmadıklarını sorar.",
+          "Düğmelere fotoğrafta bas."
+        ],
+        "premium": true
+      },
+      {
+        "id": "key",
+        "title": "Bir tuş çalışmıyor",
+        "steps": [
+          "Üstte TV'nin adına bak. Bağlı değilse dokun.",
+          "Ses artırmayı dene. O çalışıyorsa TV diğer tuşu kullanmıyordur.",
+          "Hâlâ olmuyorsa bağlantıyı kes, TV'yi yeniden seç."
+        ]
+      }
+    ],
+    "purchases": {
+      "title": "İptal, iade ve cayma",
+      "steps": [
+        "{store} aboneliklerini aç.",
+        "Zivmo Kumanda uygulamasını seç ve aboneliği orada iptal et.",
+        "Premium, ödediğin sürenin sonuna kadar açık kalır."
+      ],
+      "notes": [
+        "Uygulamayı silmek aboneliği iptal etmez.",
+        "Ücretsiz deneme bitmeden iptal edersen hiçbir şey ödemezsin.",
+        "Ömür boyu plan bir kez ödenir, yenilenmez."
+      ],
+      "manage": "Aboneliği yönet",
+      "refund": "İade iste",
+      "withdraw": {
+        "title": "Sözleşmeden cay",
+        "text": "Yaşadığın ülkenin yasası cayma hakkı veriyorsa bunu kullan; örneğin AB'de 14 gün içinde.",
+        "mail": "Zivmo Kumanda Premium sözleşmemden cayıyorum.\n\nAd soyad:\nSipariş numarası:\nSatın alma tarihi:\n"
+      }
+    },
+    "data": {
+      "title": "Verilerin, kısaca",
+      "facts": [
+        "Tuşlar, yazdıkların ve TV'nin adı yalnızca telefonunla TV'n arasında kalır. Hesap yok, arada bir sunucumuz da yok.",
+        "Kumandanın fotoğrafı bu telefonda kalır. Düğmeler de telefonda bulunur.",
+        "Hareket sensörü yalnızca parmağın alandayken okunur, hiçbir şey saklanmaz.",
+        "Ücretsiz sürümde reklam: Google AdMob reklam kimliğini ve IP adresini alır. Premium'da reklam yok.",
+        "Satın alma: planları açtığında RevenueCat rastgele bir kimlik ve satın almanı alır. Kartını biz görmeyiz.",
+        "Uygulama günde bir kez argenext.com'dan küçük bir ayar dosyası okur. Her site gibi o da IP adresini görür.",
+        "Hakların (KVKK, GDPR): ne bildiğimizi sorabilir, düzeltilmesini veya silinmesini isteyebilir, itiraz edebilirsin. Bize yaz, 30 gün içinde yanıtlarız."
+      ],
+      "policy": "Gizlilik Politikası",
+      "terms": "Kullanım Koşulları",
+      "write": "Sorun bildir"
+    }
+  },
+  "de": {
+    "help": "Hilfe",
+    "description": "Kurze Animationen zeigen, wie es geht",
+    "topics": [
+      {
+        "id": "find",
+        "film": "find",
+        "title": "Fernseher nicht zu sehen?",
+        "steps": [
+          "Verbinde Handy und Fernseher mit demselben WLAN. Ein Gastnetz geht nicht.",
+          "Schalte das VPN auf dem Handy aus.",
+          "Schalte den Fernseher aus und wieder ein, dann such noch einmal."
+        ],
+        "more": {
+          "title": "Immer noch nicht da?",
+          "facts": [
+            {
+              "title": "Welche Fernseher gehen",
+              "text": "LG mit webOS, Samsung ab 2016, alles mit Google TV oder Android TV (Sony, Philips, TCL, Xiaomi und andere) und Roku. Ältere Fernseher ohne WLAN brauchen eine Infrarot-Fernbedienung."
+            },
+            {
+              "title": "Der Router",
+              "text": "Manche Router trennen die Geräte voneinander. Such in den Einstellungen nach \"AP isolation\" oder \"client isolation\" und schalte es aus."
+            }
+          ]
+        }
+      },
+      {
+        "id": "allow",
+        "film": "allow",
+        "title": "Der Fernseher fragt etwas",
+        "steps": [
+          "Tipp in der Liste auf deinen Fernseher.",
+          "LG und Samsung wollen ein Ja. Google TV zeigt einen Code aus sechs Zeichen.",
+          "Sag Ja mit der alten Fernbedienung oder tipp den Code ins Handy. Danach fragt er nie wieder."
+        ],
+        "notes": [
+          "Samsung: Wenn du einmal Nein gesagt hast, entfern dieses Handy am Fernseher. Es steht in der Geräteliste des \"External Device Manager\"."
+        ]
+      },
+      {
+        "id": "power",
+        "film": "power",
+        "title": "Den Fernseher vom Handy einschalten",
+        "steps": [
+          "Verbinde dich einmal, während der Fernseher an ist. So lernt die App seine Adresse.",
+          "Erlaub in den Einstellungen des Fernsehers das Einschalten vom Handy. Bei LG heißt es \"TV On With Mobile\" (älter: \"Mobile TV On\"), bei Samsung \"Power On with Mobile\" (Netzwerk, Experteneinstellungen).",
+          "Drück die rote Taste. Der Fernseher kann eine halbe Minute brauchen."
+        ],
+        "notes": [
+          "Ein Fernseher ohne Strom oder im tiefen Schlaf am WLAN geht nur mit seiner eigenen Fernbedienung an."
+        ]
+      },
+      {
+        "id": "touch",
+        "film": "touch",
+        "title": "Das Touchpad benutzen",
+        "steps": [
+          "Tipp auf das Fingerzeichen über den Tasten.",
+          "Wisch mit einem Finger. Bei LG bewegt sich ein Pfeil, sonst das markierte Feld.",
+          "Kurzes Tippen öffnet es."
+        ]
+      },
+      {
+        "id": "motion",
+        "film": "motion",
+        "title": "Steuern durch Drehen des Handys",
+        "steps": [
+          "Tipp auf das Handyzeichen über den Tasten.",
+          "Halt den Daumen auf dem Feld und dreh das Handy wie einen Zeigestab.",
+          "Heb den Daumen zum Anhalten. Kurzes Tippen wählt."
+        ],
+        "premium": true
+      },
+      {
+        "id": "photo",
+        "film": "photo",
+        "title": "Ein Foto deiner Fernbedienung benutzen",
+        "steps": [
+          "Tipp auf den Namen des Fernsehers, dann auf die Fotozeile.",
+          "Mach ein Foto gerade von oben. Die App findet die Tasten und fragt nur nach denen, bei denen sie unsicher ist.",
+          "Drück die Tasten auf dem Foto."
+        ],
+        "premium": true
+      },
+      {
+        "id": "key",
+        "title": "Eine Taste tut nichts",
+        "steps": [
+          "Schau oben auf den Namen des Fernsehers. Ist er nicht verbunden, tipp darauf.",
+          "Probier lauter. Geht das, benutzt der Fernseher die andere Taste nicht.",
+          "Immer noch nichts: trennen und den Fernseher neu wählen."
+        ]
+      }
+    ],
+    "purchases": {
+      "title": "Kündigen, Erstattung, Widerruf",
+      "steps": [
+        "Öffne deine Abos in {store}.",
+        "Wähle Zivmo Remote und kündige das Abo dort.",
+        "Premium bleibt bis zum Ende der bezahlten Zeit aktiv."
+      ],
+      "notes": [
+        "Wenn du die App löschst, läuft das Abo weiter.",
+        "Kündigst du vor dem Ende der Probezeit, zahlst du nichts.",
+        "Der Plan für immer wird einmal bezahlt und verlängert sich nie."
+      ],
+      "manage": "Abo verwalten",
+      "refund": "Erstattung anfragen",
+      "withdraw": {
+        "title": "Vertrag widerrufen",
+        "text": "Nutze das, wenn dir das Recht deines Landes einen Widerruf gibt, in der EU zum Beispiel innerhalb von 14 Tagen.",
+        "mail": "Hiermit widerrufe ich meinen Vertrag über Zivmo Remote Premium.\n\nName:\nBestellnummer:\nGekauft am:\n"
+      }
+    },
+    "data": {
+      "title": "Deine Daten, kurz gesagt",
+      "facts": [
+        "Tasten, Texte und der Name deines Fernsehers bleiben zwischen Handy und Fernseher. Es gibt kein Konto und keinen Server von uns dazwischen.",
+        "Das Foto deiner Fernbedienung bleibt auf diesem Handy. Auch die Tasten werden auf dem Handy gefunden.",
+        "Der Bewegungssensor wird nur gelesen, solange dein Daumen auf dem Feld ist. Nichts davon wird gespeichert.",
+        "Werbung in der Gratisversion: Google AdMob bekommt deine Werbe-ID und IP-Adresse. Premium hat keine Werbung.",
+        "Käufe: Sobald du die Pläne öffnest, bekommt RevenueCat eine zufällige ID und deinen Kauf. Deine Karte sehen wir nie.",
+        "Einmal am Tag liest die App eine kleine Einstellungsdatei von argenext.com. Wie jede Website sieht sie dabei die IP-Adresse.",
+        "Deine Rechte (DSGVO, KVKK): Auskunft, Berichtigung, Löschung, Widerspruch. Schreib uns, wir antworten innerhalb von 30 Tagen."
+      ],
+      "policy": "Datenschutzerklärung",
+      "terms": "Nutzungsbedingungen",
+      "write": "Problem melden"
+    }
+  },
+  "es": {
+    "help": "Ayuda",
+    "description": "Animaciones cortas que muestran cómo se hace",
+    "topics": [
+      {
+        "id": "find",
+        "film": "find",
+        "title": "¿No aparece tu televisor?",
+        "steps": [
+          "Conecta el móvil y el televisor a la misma wifi. Una red de invitados no sirve.",
+          "Desactiva la VPN del móvil.",
+          "Apaga y enciende el televisor y busca otra vez."
+        ],
+        "more": {
+          "title": "¿Sigue sin aparecer?",
+          "facts": [
+            {
+              "title": "Qué televisores funcionan",
+              "text": "LG con webOS, Samsung desde 2016, todo lo que tenga Google TV o Android TV (Sony, Philips, TCL, Xiaomi y otros) y Roku. Los televisores antiguos sin wifi necesitan un mando infrarrojo."
+            },
+            {
+              "title": "El router",
+              "text": "Algunos routers separan los dispositivos. Busca \"AP isolation\" o \"client isolation\" en sus ajustes y desactívalo."
+            }
+          ]
+        }
+      },
+      {
+        "id": "allow",
+        "film": "allow",
+        "title": "El televisor pregunta algo",
+        "steps": [
+          "Toca tu televisor en la lista.",
+          "LG y Samsung piden un sí. Google TV muestra un código de seis signos.",
+          "Di que sí con el mando de siempre o escribe el código en el móvil. Después no vuelve a preguntar."
+        ],
+        "notes": [
+          "Samsung: si dijiste que no una vez, quita este móvil en el televisor. Está en la lista de dispositivos de \"External Device Manager\"."
+        ]
+      },
+      {
+        "id": "power",
+        "film": "power",
+        "title": "Encender el televisor desde el móvil",
+        "steps": [
+          "Conéctate una vez con el televisor encendido, así la app aprende su dirección.",
+          "Permite encenderlo desde el móvil en los ajustes del televisor. En LG se llama \"TV On With Mobile\" (antes \"Mobile TV On\"), en Samsung \"Power On with Mobile\" (red, ajustes avanzados).",
+          "Pulsa la tecla roja. El televisor puede tardar medio minuto."
+        ],
+        "notes": [
+          "Un televisor sin corriente o en reposo profundo con wifi solo se enciende con su propio mando."
+        ]
+      },
+      {
+        "id": "touch",
+        "film": "touch",
+        "title": "Usar el panel táctil",
+        "steps": [
+          "Toca el signo del dedo encima de las teclas.",
+          "Desliza con un dedo. En LG se mueve una flecha, en los demás el recuadro marcado.",
+          "Un toque corto lo abre."
+        ]
+      },
+      {
+        "id": "motion",
+        "film": "motion",
+        "title": "Controlar girando el móvil",
+        "steps": [
+          "Toca el signo del móvil encima de las teclas.",
+          "Mantén el pulgar en el campo y gira el móvil como un puntero.",
+          "Levanta el pulgar para parar. Un toque corto elige."
+        ],
+        "premium": true
+      },
+      {
+        "id": "photo",
+        "film": "photo",
+        "title": "Usar una foto de tu propio mando",
+        "steps": [
+          "Toca el nombre del televisor y luego la línea de la foto.",
+          "Haz una foto justo desde arriba. La app encuentra los botones y solo pregunta por los que no tiene claros.",
+          "Pulsa los botones en la foto."
+        ],
+        "premium": true
+      },
+      {
+        "id": "key",
+        "title": "Una tecla no hace nada",
+        "steps": [
+          "Mira arriba el nombre del televisor. Si no está conectado, tócalo.",
+          "Prueba subir el volumen. Si funciona, el televisor no usa la otra tecla.",
+          "Si nada funciona: desconecta y elige el televisor otra vez."
+        ]
+      }
+    ],
+    "purchases": {
+      "title": "Cancelar, reembolso y desistimiento",
+      "steps": [
+        "Abre tus suscripciones en {store}.",
+        "Elige Zivmo Remote y cancela allí la suscripción.",
+        "Premium sigue activo hasta el final del periodo pagado."
+      ],
+      "notes": [
+        "Eliminar la app no cancela la suscripción.",
+        "Si cancelas antes de que acabe la prueba gratuita, no pagas nada.",
+        "El plan para siempre se paga una vez y no se renueva."
+      ],
+      "manage": "Gestionar suscripción",
+      "refund": "Pedir un reembolso",
+      "withdraw": {
+        "title": "Desistir del contrato",
+        "text": "Úsalo si la ley de tu país te da derecho de desistimiento, por ejemplo 14 días en la UE.",
+        "mail": "Desisto de mi contrato de Zivmo Remote Premium.\n\nNombre:\nNúmero de pedido:\nFecha de compra:\n"
+      }
+    },
+    "data": {
+      "title": "Tus datos, en breve",
+      "facts": [
+        "Las teclas, los textos y el nombre del televisor quedan entre tu móvil y tu televisor. No hay cuenta ni servidor nuestro en medio.",
+        "La foto de tu mando se queda en este móvil. Los botones también se buscan en el móvil.",
+        "El sensor de movimiento solo se lee mientras el pulgar está en el campo, y no se guarda nada.",
+        "Anuncios en la versión gratuita: Google AdMob recibe tu identificador de publicidad y tu dirección IP. Premium no tiene anuncios.",
+        "Compras: cuando abres los planes, RevenueCat recibe un identificador aleatorio y tu compra. Nunca vemos tu tarjeta.",
+        "Una vez al día la app lee un pequeño archivo de ajustes de argenext.com. Como cualquier web, ve la dirección IP.",
+        "Tus derechos (RGPD, KVKK): saber qué datos tenemos, corregirlos, borrarlos u oponerte. Escríbenos y respondemos en 30 días."
+      ],
+      "policy": "Política de privacidad",
+      "terms": "Términos de uso",
+      "write": "Informar de un problema"
+    }
+  },
+  "fr": {
+    "help": "Aide",
+    "description": "De courtes animations montrent comment faire",
+    "topics": [
+      {
+        "id": "find",
+        "film": "find",
+        "title": "Votre télé n'apparaît pas ?",
+        "steps": [
+          "Connectez le téléphone et la télé au même Wi-Fi. Un réseau invité ne convient pas.",
+          "Coupez le VPN du téléphone.",
+          "Éteignez et rallumez la télé, puis relancez la recherche."
+        ],
+        "more": {
+          "title": "Toujours rien ?",
+          "facts": [
+            {
+              "title": "Quelles télés marchent",
+              "text": "LG avec webOS, Samsung depuis 2016, tout ce qui a Google TV ou Android TV (Sony, Philips, TCL, Xiaomi et d'autres) et Roku. Les anciennes télés sans Wi-Fi demandent une télécommande infrarouge."
+            },
+            {
+              "title": "La box",
+              "text": "Certaines box séparent les appareils. Cherchez « AP isolation » ou « client isolation » dans ses réglages et désactivez-le."
+            }
+          ]
+        }
+      },
+      {
+        "id": "allow",
+        "film": "allow",
+        "title": "La télé demande quelque chose",
+        "steps": [
+          "Touchez votre télé dans la liste.",
+          "LG et Samsung demandent un oui. Google TV affiche un code de six signes.",
+          "Dites oui avec l'ancienne télécommande, ou tapez le code sur le téléphone. Ensuite, plus de question."
+        ],
+        "notes": [
+          "Samsung : si vous avez dit non une fois, retirez ce téléphone sur la télé. Il est dans la liste des appareils de « External Device Manager »."
+        ]
+      },
+      {
+        "id": "power",
+        "film": "power",
+        "title": "Allumer la télé depuis le téléphone",
+        "steps": [
+          "Connectez-vous une fois quand la télé est allumée : l'appli apprend son adresse.",
+          "Autorisez l'allumage depuis un téléphone dans les réglages de la télé. LG l'appelle « TV On With Mobile » (avant : « Mobile TV On »), Samsung « Power On with Mobile » (réseau, paramètres expert).",
+          "Appuyez sur la touche rouge. La télé peut mettre une demi-minute."
+        ],
+        "notes": [
+          "Une télé débranchée ou en veille profonde en Wi-Fi ne s'allume qu'avec sa propre télécommande."
+        ]
+      },
+      {
+        "id": "touch",
+        "film": "touch",
+        "title": "Utiliser le pavé tactile",
+        "steps": [
+          "Touchez le signe du doigt au-dessus des touches.",
+          "Glissez avec un doigt. Sur LG une flèche bouge, ailleurs la case marquée.",
+          "Un appui court l'ouvre."
+        ]
+      },
+      {
+        "id": "motion",
+        "film": "motion",
+        "title": "Piloter en tournant le téléphone",
+        "steps": [
+          "Touchez le signe du téléphone au-dessus des touches.",
+          "Gardez le pouce sur la zone et tournez le téléphone comme un pointeur.",
+          "Levez le pouce pour arrêter. Un appui court choisit."
+        ],
+        "premium": true
+      },
+      {
+        "id": "photo",
+        "film": "photo",
+        "title": "Utiliser une photo de votre télécommande",
+        "steps": [
+          "Touchez le nom de la télé, puis la ligne photo.",
+          "Prenez une photo bien au-dessus. L'appli trouve les boutons et ne demande que ceux dont elle n'est pas sûre.",
+          "Appuyez sur les boutons de la photo."
+        ],
+        "premium": true
+      },
+      {
+        "id": "key",
+        "title": "Une touche ne fait rien",
+        "steps": [
+          "Regardez le nom de la télé en haut. Si elle n'est pas connectée, touchez-le.",
+          "Essayez volume +. Si cela marche, la télé n'utilise pas l'autre touche.",
+          "Toujours rien : déconnectez, puis choisissez la télé à nouveau."
+        ]
+      }
+    ],
+    "purchases": {
+      "title": "Résilier, remboursement, rétractation",
+      "steps": [
+        "Ouvrez vos abonnements dans {store}.",
+        "Choisissez Zivmo Remote et résiliez l'abonnement.",
+        "Premium reste actif jusqu'à la fin de la période payée."
+      ],
+      "notes": [
+        "Supprimer l'appli ne résilie pas l'abonnement.",
+        "Si vous résiliez avant la fin de l'essai gratuit, vous ne payez rien.",
+        "La formule à vie se paie une fois et ne se renouvelle jamais."
+      ],
+      "manage": "Gérer l'abonnement",
+      "refund": "Demander un remboursement",
+      "withdraw": {
+        "title": "Renoncer au contrat",
+        "text": "À utiliser si la loi de votre pays vous donne un droit de rétractation, par exemple 14 jours dans l'UE.",
+        "mail": "Je me rétracte de mon contrat Zivmo Remote Premium.\n\nNom :\nNuméro de commande :\nDate d'achat :\n"
+      }
+    },
+    "data": {
+      "title": "Vos données, en bref",
+      "facts": [
+        "Les touches, les textes et le nom de votre télé restent entre votre téléphone et votre télé. Pas de compte, ni de serveur à nous entre les deux.",
+        "La photo de votre télécommande reste sur ce téléphone. Les boutons sont trouvés sur le téléphone aussi.",
+        "Le capteur de mouvement n'est lu que lorsque votre pouce est sur la zone, et rien n'est conservé.",
+        "Publicités de la version gratuite : Google AdMob reçoit votre identifiant publicitaire et votre adresse IP. Premium est sans publicité.",
+        "Achats : dès que vous ouvrez les formules, RevenueCat reçoit un identifiant aléatoire et votre achat. Nous ne voyons jamais votre carte.",
+        "Une fois par jour, l'appli lit un petit fichier de réglages sur argenext.com. Comme tout site, il voit l'adresse IP.",
+        "Vos droits (RGPD, KVKK) : accès, rectification, effacement, opposition. Écrivez-nous, nous répondons sous 30 jours."
+      ],
+      "policy": "Politique de confidentialité",
+      "terms": "Conditions d'utilisation",
+      "write": "Signaler un problème"
+    }
+  },
+  "it": {
+    "help": "Aiuto",
+    "description": "Brevi animazioni mostrano come si fa",
+    "topics": [
+      {
+        "id": "find",
+        "film": "find",
+        "title": "La TV non compare?",
+        "steps": [
+          "Collega telefono e TV allo stesso Wi-Fi. Una rete ospiti non va bene.",
+          "Disattiva la VPN del telefono.",
+          "Spegni e riaccendi la TV, poi cerca di nuovo."
+        ],
+        "more": {
+          "title": "Ancora niente?",
+          "facts": [
+            {
+              "title": "Quali TV funzionano",
+              "text": "LG con webOS, Samsung dal 2016, tutto ciò che ha Google TV o Android TV (Sony, Philips, TCL, Xiaomi e altri) e Roku. Le vecchie TV senza Wi-Fi richiedono un telecomando a infrarossi."
+            },
+            {
+              "title": "Il router",
+              "text": "Alcuni router separano i dispositivi. Cerca \"AP isolation\" o \"client isolation\" nelle impostazioni e disattivalo."
+            }
+          ]
+        }
+      },
+      {
+        "id": "allow",
+        "film": "allow",
+        "title": "La TV chiede qualcosa",
+        "steps": [
+          "Tocca la tua TV nell'elenco.",
+          "LG e Samsung chiedono un sì. Google TV mostra un codice di sei segni.",
+          "Rispondi sì con il vecchio telecomando o scrivi il codice sul telefono. Poi non lo chiede più."
+        ],
+        "notes": [
+          "Samsung: se hai risposto no una volta, rimuovi questo telefono sulla TV. È nell'elenco dei dispositivi di \"External Device Manager\"."
+        ]
+      },
+      {
+        "id": "power",
+        "film": "power",
+        "title": "Accendere la TV dal telefono",
+        "steps": [
+          "Collegati una volta con la TV accesa, così l'app impara il suo indirizzo.",
+          "Nelle impostazioni della TV consenti l'accensione dal telefono. LG lo chiama \"TV On With Mobile\" (prima \"Mobile TV On\"), Samsung \"Power On with Mobile\" (rete, impostazioni avanzate).",
+          "Premi il tasto rosso. La TV può impiegare mezzo minuto."
+        ],
+        "notes": [
+          "Una TV senza corrente o in riposo profondo sul Wi-Fi si accende solo con il suo telecomando."
+        ]
+      },
+      {
+        "id": "touch",
+        "film": "touch",
+        "title": "Usare il touchpad",
+        "steps": [
+          "Tocca il segno del dito sopra i tasti.",
+          "Scorri con un dito. Su LG si muove una freccia, sulle altre TV il riquadro scelto.",
+          "Un tocco breve lo apre."
+        ]
+      },
+      {
+        "id": "motion",
+        "film": "motion",
+        "title": "Controllare girando il telefono",
+        "steps": [
+          "Tocca il segno del telefono sopra i tasti.",
+          "Tieni il pollice sul campo e gira il telefono come un puntatore.",
+          "Alza il pollice per fermarti. Un tocco breve sceglie."
+        ],
+        "premium": true
+      },
+      {
+        "id": "photo",
+        "film": "photo",
+        "title": "Usare una foto del tuo telecomando",
+        "steps": [
+          "Tocca il nome della TV, poi la riga della foto.",
+          "Scatta una foto dritta dall'alto. L'app trova i tasti e chiede solo di quelli su cui ha dubbi.",
+          "Premi i tasti nella foto."
+        ],
+        "premium": true
+      },
+      {
+        "id": "key",
+        "title": "Un tasto non fa nulla",
+        "steps": [
+          "Guarda in alto il nome della TV. Se non è connessa, toccalo.",
+          "Prova volume su. Se funziona, la TV non usa l'altro tasto.",
+          "Ancora niente: disconnetti e scegli di nuovo la TV."
+        ]
+      }
+    ],
+    "purchases": {
+      "title": "Disdire, rimborso e recesso",
+      "steps": [
+        "Apri i tuoi abbonamenti in {store}.",
+        "Scegli Zivmo Remote e annulla lì l'abbonamento.",
+        "Premium resta attivo fino alla fine del periodo pagato."
+      ],
+      "notes": [
+        "Eliminare l'app non annulla l'abbonamento.",
+        "Se annulli prima della fine della prova gratuita, non paghi nulla.",
+        "Il piano per sempre si paga una volta e non si rinnova."
+      ],
+      "manage": "Gestisci abbonamento",
+      "refund": "Chiedi un rimborso",
+      "withdraw": {
+        "title": "Recedere dal contratto",
+        "text": "Usalo se la legge del tuo Paese ti dà il diritto di recesso, per esempio entro 14 giorni nell'UE.",
+        "mail": "Recedo dal mio contratto per Zivmo Remote Premium.\n\nNome:\nNumero d'ordine:\nData di acquisto:\n"
+      }
+    },
+    "data": {
+      "title": "I tuoi dati, in breve",
+      "facts": [
+        "Tasti, testi e il nome della TV restano tra telefono e TV. Non c'è un account né un nostro server in mezzo.",
+        "La foto del telecomando resta su questo telefono. Anche i tasti vengono trovati sul telefono.",
+        "Il sensore di movimento si legge solo mentre il pollice è sul campo e non si conserva nulla.",
+        "Annunci nella versione gratuita: Google AdMob riceve il tuo ID pubblicità e l'indirizzo IP. Premium non ha annunci.",
+        "Acquisti: quando apri i piani, RevenueCat riceve un ID casuale e il tuo acquisto. Non vediamo mai la tua carta.",
+        "Una volta al giorno l'app legge un piccolo file di impostazioni da argenext.com. Come ogni sito, vede l'indirizzo IP.",
+        "I tuoi diritti (GDPR, KVKK): accesso, rettifica, cancellazione, opposizione. Scrivici, rispondiamo entro 30 giorni."
+      ],
+      "policy": "Informativa sulla privacy",
+      "terms": "Termini di utilizzo",
+      "write": "Segnala un problema"
+    }
+  },
+  "pt": {
+    "help": "Ajuda",
+    "description": "Animações curtas mostram como fazer",
+    "topics": [
+      {
+        "id": "find",
+        "film": "find",
+        "title": "Sua TV não aparece?",
+        "steps": [
+          "Conecte o celular e a TV ao mesmo Wi-Fi. Rede de convidados não funciona.",
+          "Desative a VPN do celular.",
+          "Desligue e ligue a TV e procure de novo."
+        ],
+        "more": {
+          "title": "Ainda não apareceu?",
+          "facts": [
+            {
+              "title": "Quais TVs funcionam",
+              "text": "LG com webOS, Samsung a partir de 2016, tudo com Google TV ou Android TV (Sony, Philips, TCL, Xiaomi e outros) e Roku. TVs antigas sem Wi-Fi precisam de um controle infravermelho."
+            },
+            {
+              "title": "O roteador",
+              "text": "Alguns roteadores separam os aparelhos. Procure \"AP isolation\" ou \"client isolation\" nas configurações e desative."
+            }
+          ]
+        }
+      },
+      {
+        "id": "allow",
+        "film": "allow",
+        "title": "A TV pergunta algo",
+        "steps": [
+          "Toque na sua TV na lista.",
+          "LG e Samsung pedem um sim. O Google TV mostra um código de seis sinais.",
+          "Diga sim com o controle antigo ou digite o código no celular. Depois não pergunta mais."
+        ],
+        "notes": [
+          "Samsung: se você disse não uma vez, remova este celular na TV. Ele está na lista de dispositivos do \"External Device Manager\"."
+        ]
+      },
+      {
+        "id": "power",
+        "film": "power",
+        "title": "Ligar a TV pelo celular",
+        "steps": [
+          "Conecte uma vez com a TV ligada, assim o app aprende o endereço.",
+          "Nas configurações da TV, permita ligar pelo celular. Na LG chama-se \"TV On With Mobile\" (antes \"Mobile TV On\"), na Samsung \"Power On with Mobile\" (rede, configurações avançadas).",
+          "Aperte a tecla vermelha. A TV pode levar meio minuto."
+        ],
+        "notes": [
+          "Uma TV sem energia ou em repouso profundo no Wi-Fi só liga com o próprio controle."
+        ]
+      },
+      {
+        "id": "touch",
+        "film": "touch",
+        "title": "Usar o touchpad",
+        "steps": [
+          "Toque no sinal do dedo acima das teclas.",
+          "Deslize com um dedo. Na LG uma seta se move, nas outras o campo marcado.",
+          "Um toque curto abre."
+        ]
+      },
+      {
+        "id": "motion",
+        "film": "motion",
+        "title": "Controlar girando o celular",
+        "steps": [
+          "Toque no sinal do celular acima das teclas.",
+          "Segure o polegar na área e gire o celular como um apontador.",
+          "Levante o polegar para parar. Um toque curto escolhe."
+        ],
+        "premium": true
+      },
+      {
+        "id": "photo",
+        "film": "photo",
+        "title": "Usar uma foto do seu controle",
+        "steps": [
+          "Toque no nome da TV e depois na linha da foto.",
+          "Tire uma foto bem de cima. O app encontra os botões e só pergunta os que não tem certeza.",
+          "Aperte os botões na foto."
+        ],
+        "premium": true
+      },
+      {
+        "id": "key",
+        "title": "Uma tecla não faz nada",
+        "steps": [
+          "Veja o nome da TV no topo. Se não estiver conectada, toque nele.",
+          "Teste aumentar volume. Se funcionar, a TV não usa a outra tecla.",
+          "Ainda nada: desconecte e escolha a TV de novo."
+        ]
+      }
+    ],
+    "purchases": {
+      "title": "Cancelar, reembolso e desistência",
+      "steps": [
+        "Abra as suas assinaturas no {store}.",
+        "Escolha Zivmo Remote e cancele a assinatura ali.",
+        "O Premium continua até o fim do período pago."
+      ],
+      "notes": [
+        "Apagar o app não cancela a assinatura.",
+        "Se cancelar antes do fim do teste grátis, você não paga nada.",
+        "O plano vitalício é pago uma vez e nunca renova."
+      ],
+      "manage": "Gerenciar assinatura",
+      "refund": "Pedir reembolso",
+      "withdraw": {
+        "title": "Desistir do contrato",
+        "text": "Use isto se a lei do seu país der direito de desistência, por exemplo 14 dias na UE.",
+        "mail": "Desisto do meu contrato de Zivmo Remote Premium.\n\nNome:\nNúmero do pedido:\nData da compra:\n"
+      }
+    },
+    "data": {
+      "title": "Seus dados, em resumo",
+      "facts": [
+        "Teclas, textos e o nome da TV ficam entre o seu celular e a sua TV. Não há conta nem servidor nosso no meio.",
+        "A foto do seu controle fica neste celular. Os botões também são encontrados no celular.",
+        "O sensor de movimento só é lido com o polegar na área, e nada é guardado.",
+        "Anúncios na versão grátis: o Google AdMob recebe seu ID de publicidade e endereço IP. O Premium não tem anúncios.",
+        "Compras: ao abrir os planos, a RevenueCat recebe um ID aleatório e a sua compra. Nunca vemos o seu cartão.",
+        "Uma vez por dia o app lê um pequeno arquivo de ajustes em argenext.com. Como qualquer site, ele vê o endereço IP.",
+        "Seus direitos (LGPD, RGPD, KVKK): saber o que temos, corrigir, apagar ou se opor. Escreva para nós; respondemos em até 30 dias."
+      ],
+      "policy": "Política de Privacidade",
+      "terms": "Termos de Uso",
+      "write": "Relatar um problema"
+    }
+  },
+  "ru": {
+    "help": "Помощь",
+    "description": "Короткие анимации показывают, как это сделать",
+    "topics": [
+      {
+        "id": "find",
+        "film": "find",
+        "title": "Телевизор не виден?",
+        "steps": [
+          "Подключите телефон и телевизор к одной сети Wi-Fi. Гостевая сеть не подойдёт.",
+          "Отключите VPN на телефоне.",
+          "Выключите и включите телевизор, затем повторите поиск."
+        ],
+        "more": {
+          "title": "Всё ещё нет?",
+          "facts": [
+            {
+              "title": "Какие телевизоры подходят",
+              "text": "LG с webOS, Samsung с 2016 года, всё с Google TV или Android TV (Sony, Philips, TCL, Xiaomi и другие) и Roku. Старым телевизорам без Wi-Fi нужен инфракрасный пульт."
+            },
+            {
+              "title": "Роутер",
+              "text": "Некоторые роутеры разделяют устройства. Найдите в настройках «AP isolation» или «client isolation» и отключите."
+            }
+          ]
+        }
+      },
+      {
+        "id": "allow",
+        "film": "allow",
+        "title": "Телевизор что-то спрашивает",
+        "steps": [
+          "Коснитесь своего телевизора в списке.",
+          "LG и Samsung просят ответить «да». Google TV показывает код из шести знаков.",
+          "Ответьте «да» старым пультом или введите код на телефоне. Больше он не спросит."
+        ],
+        "notes": [
+          "Samsung: если вы однажды ответили «нет», удалите этот телефон на телевизоре. Он в списке устройств «External Device Manager»."
+        ]
+      },
+      {
+        "id": "power",
+        "film": "power",
+        "title": "Включить телевизор с телефона",
+        "steps": [
+          "Подключитесь один раз, пока телевизор включён: приложение запомнит его адрес.",
+          "Разрешите в настройках телевизора включение с телефона. У LG это «TV On With Mobile» (раньше «Mobile TV On»), у Samsung «Power On with Mobile» (сеть, экспертные настройки).",
+          "Нажмите красную кнопку. Телевизору может понадобиться полминуты."
+        ],
+        "notes": [
+          "Телевизор без питания или в глубоком сне по Wi-Fi включается только своим пультом."
+        ]
+      },
+      {
+        "id": "touch",
+        "film": "touch",
+        "title": "Сенсорная панель",
+        "steps": [
+          "Коснитесь значка пальца над кнопками.",
+          "Ведите одним пальцем. На LG движется стрелка, на других выделенное поле.",
+          "Короткое касание открывает."
+        ]
+      },
+      {
+        "id": "motion",
+        "film": "motion",
+        "title": "Управлять поворотом телефона",
+        "steps": [
+          "Коснитесь значка телефона над кнопками.",
+          "Держите палец на поле и поворачивайте телефон, как указку.",
+          "Уберите палец, чтобы остановить. Короткое касание выбирает."
+        ],
+        "premium": true
+      },
+      {
+        "id": "photo",
+        "film": "photo",
+        "title": "Использовать фото своего пульта",
+        "steps": [
+          "Коснитесь имени телевизора, затем строки с фото.",
+          "Сфотографируйте пульт прямо сверху. Приложение найдёт кнопки и спросит только о тех, в которых не уверено.",
+          "Нажимайте кнопки прямо на фото."
+        ],
+        "premium": true
+      },
+      {
+        "id": "key",
+        "title": "Кнопка не работает",
+        "steps": [
+          "Посмотрите на имя телевизора вверху. Если он не подключён, коснитесь его.",
+          "Попробуйте «громче». Если работает, другую кнопку телевизор не использует.",
+          "Всё ещё ничего: отключите и выберите телевизор снова."
+        ]
+      }
+    ],
+    "purchases": {
+      "title": "Отмена, возврат и отказ от договора",
+      "steps": [
+        "Откройте свои подписки в {store}.",
+        "Выберите Zivmo Remote и отмените там подписку.",
+        "Premium действует до конца оплаченного срока."
+      ],
+      "notes": [
+        "Удаление приложения не отменяет подписку.",
+        "Если отменить до конца пробного периода, платить не придётся.",
+        "План навсегда оплачивается один раз и не продлевается."
+      ],
+      "manage": "Управление подпиской",
+      "refund": "Запросить возврат",
+      "withdraw": {
+        "title": "Отказаться от договора",
+        "text": "Используйте, если закон вашей страны даёт право отказа, например 14 дней в ЕС.",
+        "mail": "Я отказываюсь от договора на Zivmo Remote Premium.\n\nИмя:\nНомер заказа:\nДата покупки:\n"
+      }
+    },
+    "data": {
+      "title": "Коротко о ваших данных",
+      "facts": [
+        "Команды, тексты и имя телевизора остаются между телефоном и телевизором. Нет ни учётной записи, ни нашего сервера.",
+        "Фото пульта остаётся на этом телефоне. Кнопки тоже находит сам телефон.",
+        "Датчик движения читается, только пока палец на поле, и ничего не сохраняется.",
+        "Реклама в бесплатной версии: Google AdMob получает ваш рекламный идентификатор и IP-адрес. В Premium рекламы нет.",
+        "Покупки: когда вы открываете планы, RevenueCat получает случайный идентификатор и вашу покупку. Вашу карту мы не видим.",
+        "Раз в день приложение читает небольшой файл настроек с argenext.com. Как любой сайт, он видит IP-адрес.",
+        "Ваши права (GDPR, KVKK): узнать, что нам известно, исправить, удалить, возразить. Напишите нам, ответим в течение 30 дней."
+      ],
+      "policy": "Политика конфиденциальности",
+      "terms": "Условия использования",
+      "write": "Сообщить о проблеме"
+    }
+  }
+}

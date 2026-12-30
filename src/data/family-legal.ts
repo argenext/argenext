@@ -10,6 +10,10 @@ const REVENUECAT_DATA_SAFETY =
 const GOOGLE_PLAY_REFUNDS = "https://support.google.com/googleplay/answer/2479637";
 const GOOGLE_PLAY_SUBSCRIPTIONS = "https://play.google.com/store/account/subscriptions";
 const VERCEL_PRIVACY = "https://vercel.com/legal/privacy-notice";
+const APPLE_PRIVACY = "https://www.apple.com/legal/privacy/";
+const APPLE_SUBSCRIPTIONS = "https://apps.apple.com/account/subscriptions";
+const APPLE_REFUNDS = "https://reportaproblem.apple.com";
+const APPLE_LICENCE = "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/";
 
 /** Sections that the apps of the Zivmo family have in the same words: a change here changes both apps. */
 type FamilyLegal = {
@@ -29,6 +33,9 @@ type FamilyLegal = {
   security: (local: string) => LegalSection;
   cancel: LegalSection;
   consumers: LegalSection;
+  /** The App Store version: planned. `access` is what iOS asks for in this app. */
+  iphonePrivacy: (access: string) => LegalSection;
+  iphoneTerms: LegalSection;
 };
 
 export const familyLegal: Record<Language, FamilyLegal> = {
@@ -144,6 +151,27 @@ export const familyLegal: Record<Language, FamilyLegal> = {
         "If you live in Türkiye and bought as a consumer, you can take a complaint to a consumer arbitration committee (Tüketici Hakem Heyeti). Before a case at a consumer court you have, as a rule, to apply for mediation first.",
       ],
     },
+    iphonePrivacy: (access) => ({
+      heading: "On iPhone",
+      paragraphs: [
+        "An iPhone version is planned and not out yet. This policy will apply to it too. Where it names Google Play, the App Store takes its place: Apple handles the payment and processes data under its own privacy policy.",
+        `iOS asks you before the app may ${access}. The app gets the advertising identifier of the iPhone only if you agree when iOS asks about tracking. You can change these answers in the iOS settings at any time.`,
+      ],
+      links: [
+        { label: "Apple Privacy Policy", href: APPLE_PRIVACY },
+      ],
+    }),
+    iphoneTerms: {
+      heading: "On iPhone",
+      paragraphs: [
+        "An iPhone version is planned and not out yet. These terms will apply to it too. It will be sold through the App Store: there you cancel a subscription in the settings of your Apple Account, and Apple decides on requests for a refund. Apple's standard licence agreement for apps applies in addition.",
+      ],
+      links: [
+        { label: "App Store: your subscriptions", href: APPLE_SUBSCRIPTIONS },
+        { label: "Apple: request a refund", href: APPLE_REFUNDS },
+        { label: "Apple: standard licence agreement", href: APPLE_LICENCE },
+      ],
+    },
   },
   tr: {
     voluntaryAd:
@@ -255,6 +283,27 @@ export const familyLegal: Record<Language, FamilyLegal> = {
       heading: "Türkiye'deki tüketiciler",
       paragraphs: [
         "Türkiye'de yaşıyorsanız ve tüketici olarak satın aldıysanız şikâyetinizi tüketici hakem heyetine taşıyabilirsiniz. Tüketici mahkemesinde dava açmadan önce, kural olarak, arabulucuya başvurmanız gerekir.",
+      ],
+    },
+    iphonePrivacy: (access) => ({
+      heading: "iPhone'da",
+      paragraphs: [
+        "Bir iPhone sürümü planlanıyor, henüz yayında değil. Bu politika onun için de geçerli olacak. Google Play'in geçtiği yerlerde App Store geçerlidir: ödemeyi Apple alır ve verileri kendi gizlilik politikası kapsamında işler.",
+        `iOS, uygulama ${access} önce size sorar. Uygulama iPhone'un reklam tanımlayıcısını yalnızca iOS izleme için sorduğunda kabul ederseniz alır. Bu yanıtları iOS ayarlarından istediğiniz zaman değiştirebilirsiniz.`,
+      ],
+      links: [
+        { label: "Apple Gizlilik Politikası (İngilizce)", href: APPLE_PRIVACY },
+      ],
+    }),
+    iphoneTerms: {
+      heading: "iPhone'da",
+      paragraphs: [
+        "Bir iPhone sürümü planlanıyor, henüz yayında değil. Bu koşullar onun için de geçerli olacak. App Store üzerinden satılacak: aboneliğinizi Apple hesabınızın ayarlarından iptal edersiniz, iade taleplerine Apple karar verir. Apple'ın uygulamalar için standart lisans sözleşmesi de ayrıca uygulanır.",
+      ],
+      links: [
+        { label: "App Store: abonelikleriniz", href: APPLE_SUBSCRIPTIONS },
+        { label: "Apple: iade isteme", href: APPLE_REFUNDS },
+        { label: "Apple: standart lisans sözleşmesi (İngilizce)", href: APPLE_LICENCE },
       ],
     },
   },
