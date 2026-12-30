@@ -14,7 +14,7 @@ export function AppList({ lang, limit, heading: Heading = "h3", links = false }:
         <li key={app.slug}>
           <Image src={app.icon} alt="" width={56} height={56} unoptimized />
           <div>
-            <Heading>{app.name}</Heading>
+            <Heading>{app.name[lang]}</Heading>
             <p>{app.description[lang]} {t.status[app.status]}.</p>
             {links && (
               <p className={s.links}>
