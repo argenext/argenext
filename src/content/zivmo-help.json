@@ -87,7 +87,7 @@
     "purchases": {
       "title": "Cancel, refund, withdraw",
       "steps": [
-        "Open your subscriptions in Google Play.",
+        "Open your subscriptions in {store}.",
         "Choose Zivmo and cancel the subscription there.",
         "Premium stays on until the end of the time you paid for."
       ],
@@ -97,11 +97,11 @@
         "The lifetime plan is paid once and never renews."
       ],
       "manage": "Manage subscription",
-      "refund": "Ask Google Play for a refund",
+      "refund": "Request a refund",
       "withdraw": {
         "title": "Withdraw from contract",
         "text": "Use this if the law where you live gives you a right of withdrawal, for example within 14 days in the EU.",
-        "mail": "I withdraw from my contract for Zivmo Premium.\n\nName:\nOrder number (GPA...):\nBought on:\n"
+        "mail": "I withdraw from my contract for Zivmo Premium.\n\nName:\nOrder number:\nBought on:\n"
       }
     },
     "data": {
@@ -207,7 +207,7 @@
     "purchases": {
       "title": "İptal, iade ve cayma",
       "steps": [
-        "Google Play aboneliklerini aç.",
+        "{store} aboneliklerini aç.",
         "Zivmo'yu seç ve aboneliği orada iptal et.",
         "Premium, ödediğin sürenin sonuna kadar açık kalır."
       ],
@@ -217,11 +217,11 @@
         "Ömür boyu plan bir kez ödenir, yenilenmez."
       ],
       "manage": "Aboneliği yönet",
-      "refund": "Google Play'den iade iste",
+      "refund": "İade iste",
       "withdraw": {
         "title": "Sözleşmeden cay",
         "text": "Yaşadığın ülkenin yasası cayma hakkı veriyorsa bunu kullan; örneğin AB'de 14 gün içinde.",
-        "mail": "Zivmo Premium sözleşmemden cayıyorum.\n\nAd soyad:\nSipariş numarası (GPA...):\nSatın alma tarihi:\n"
+        "mail": "Zivmo Premium sözleşmemden cayıyorum.\n\nAd soyad:\nSipariş numarası:\nSatın alma tarihi:\n"
       }
     },
     "data": {
@@ -327,7 +327,7 @@
     "purchases": {
       "title": "Kündigen, Erstattung, Widerruf",
       "steps": [
-        "Öffne deine Abos in Google Play.",
+        "Öffne deine Abos in {store}.",
         "Wähle Zivmo und kündige das Abo dort.",
         "Premium bleibt bis zum Ende der bezahlten Zeit aktiv."
       ],
@@ -337,11 +337,11 @@
         "Der Plan für immer wird einmal bezahlt und verlängert sich nie."
       ],
       "manage": "Abo verwalten",
-      "refund": "Erstattung bei Google Play anfragen",
+      "refund": "Erstattung anfragen",
       "withdraw": {
         "title": "Vertrag widerrufen",
         "text": "Nutze das, wenn dir das Recht deines Landes einen Widerruf gibt, in der EU zum Beispiel innerhalb von 14 Tagen.",
-        "mail": "Hiermit widerrufe ich meinen Vertrag über Zivmo Premium.\n\nName:\nBestellnummer (GPA...):\nGekauft am:\n"
+        "mail": "Hiermit widerrufe ich meinen Vertrag über Zivmo Premium.\n\nName:\nBestellnummer:\nGekauft am:\n"
       }
     },
     "data": {
@@ -447,7 +447,7 @@
     "purchases": {
       "title": "Cancelar, reembolso y desistimiento",
       "steps": [
-        "Abre tus suscripciones en Google Play.",
+        "Abre tus suscripciones en {store}.",
         "Elige Zivmo y cancela allí la suscripción.",
         "Premium sigue activo hasta el final del periodo pagado."
       ],
@@ -457,11 +457,11 @@
         "El plan para siempre se paga una vez y no se renueva."
       ],
       "manage": "Gestionar suscripción",
-      "refund": "Pedir un reembolso a Google Play",
+      "refund": "Pedir un reembolso",
       "withdraw": {
         "title": "Desistir del contrato",
         "text": "Úsalo si la ley de tu país te da derecho de desistimiento, por ejemplo 14 días en la UE.",
-        "mail": "Desisto de mi contrato de Zivmo Premium.\n\nNombre:\nNúmero de pedido (GPA...):\nFecha de compra:\n"
+        "mail": "Desisto de mi contrato de Zivmo Premium.\n\nNombre:\nNúmero de pedido:\nFecha de compra:\n"
       }
     },
     "data": {
@@ -567,7 +567,7 @@
     "purchases": {
       "title": "Résilier, remboursement, rétractation",
       "steps": [
-        "Ouvrez vos abonnements dans Google Play.",
+        "Ouvrez vos abonnements dans {store}.",
         "Choisissez Zivmo et résiliez l'abonnement.",
         "Premium reste actif jusqu'à la fin de la période payée."
       ],
@@ -577,11 +577,11 @@
         "La formule à vie se paie une fois et ne se renouvelle jamais."
       ],
       "manage": "Gérer l'abonnement",
-      "refund": "Demander un remboursement à Google Play",
+      "refund": "Demander un remboursement",
       "withdraw": {
         "title": "Renoncer au contrat",
         "text": "À utiliser si la loi de votre pays vous donne un droit de rétractation, par exemple 14 jours dans l'UE.",
-        "mail": "Je me rétracte de mon contrat Zivmo Premium.\n\nNom :\nNuméro de commande (GPA...) :\nDate d'achat :\n"
+        "mail": "Je me rétracte de mon contrat Zivmo Premium.\n\nNom :\nNuméro de commande :\nDate d'achat :\n"
       }
     },
     "data": {
@@ -687,7 +687,7 @@
     "purchases": {
       "title": "Disdire, rimborso e recesso",
       "steps": [
-        "Apri i tuoi abbonamenti in Google Play.",
+        "Apri i tuoi abbonamenti in {store}.",
         "Scegli Zivmo e annulla lì l'abbonamento.",
         "Premium resta attivo fino alla fine del periodo pagato."
       ],
@@ -697,11 +697,11 @@
         "Il piano per sempre si paga una volta e non si rinnova."
       ],
       "manage": "Gestisci abbonamento",
-      "refund": "Chiedi un rimborso a Google Play",
+      "refund": "Chiedi un rimborso",
       "withdraw": {
         "title": "Recedere dal contratto",
         "text": "Usalo se la legge del tuo Paese ti dà il diritto di recesso, per esempio entro 14 giorni nell'UE.",
-        "mail": "Recedo dal mio contratto per Zivmo Premium.\n\nNome:\nNumero d'ordine (GPA...):\nData di acquisto:\n"
+        "mail": "Recedo dal mio contratto per Zivmo Premium.\n\nNome:\nNumero d'ordine:\nData di acquisto:\n"
       }
     },
     "data": {
@@ -807,7 +807,7 @@
     "purchases": {
       "title": "Cancelar, reembolso e desistência",
       "steps": [
-        "Abra as suas assinaturas no Google Play.",
+        "Abra as suas assinaturas no {store}.",
         "Escolha o Zivmo e cancele a assinatura ali.",
         "O Premium continua até o fim do período pago."
       ],
@@ -817,11 +817,11 @@
         "O plano vitalício é pago uma vez e nunca renova."
       ],
       "manage": "Gerenciar assinatura",
-      "refund": "Pedir reembolso ao Google Play",
+      "refund": "Pedir reembolso",
       "withdraw": {
         "title": "Desistir do contrato",
         "text": "Use isto se a lei do seu país der direito de desistência, por exemplo 14 dias na UE.",
-        "mail": "Desisto do meu contrato do Zivmo Premium.\n\nNome:\nNúmero do pedido (GPA...):\nData da compra:\n"
+        "mail": "Desisto do meu contrato do Zivmo Premium.\n\nNome:\nNúmero do pedido:\nData da compra:\n"
       }
     },
     "data": {
@@ -927,7 +927,7 @@
     "purchases": {
       "title": "Отмена, возврат и отказ от договора",
       "steps": [
-        "Откройте свои подписки в Google Play.",
+        "Откройте свои подписки в {store}.",
         "Выберите Zivmo и отмените там подписку.",
         "Premium действует до конца оплаченного срока."
       ],
@@ -937,11 +937,11 @@
         "План навсегда оплачивается один раз и не продлевается."
       ],
       "manage": "Управление подпиской",
-      "refund": "Запросить возврат в Google Play",
+      "refund": "Запросить возврат",
       "withdraw": {
         "title": "Отказаться от договора",
         "text": "Используйте, если закон вашей страны даёт право отказа, например 14 дней в ЕС.",
-        "mail": "Я отказываюсь от договора на Zivmo Premium.\n\nИмя:\nНомер заказа (GPA...):\nДата покупки:\n"
+        "mail": "Я отказываюсь от договора на Zivmo Premium.\n\nИмя:\nНомер заказа:\nДата покупки:\n"
       }
     },
     "data": {

@@ -59,6 +59,7 @@ export const zivmoLegal: Record<LegalKind, Record<Language, LegalDoc>> = {
         en.ads,
         en.premium,
         en.settingsFile,
+        en.iphonePrivacy("look for devices on your local network, and before it may open your photos and videos"),
         en.sister("Zivmo", "Zivmo Remote"),
         en.basis("finding your TV, casting, and checking your purchase"),
         en.recipients("ads, Google Cast, Google Play"),
@@ -120,6 +121,7 @@ export const zivmoLegal: Record<LegalKind, Record<Language, LegalDoc>> = {
         tr.ads,
         tr.premium,
         tr.settingsFile,
+        tr.iphonePrivacy("yerel ağınızdaki cihazları aramadan, fotoğraf ve videolarınızı açmadan"),
         tr.sister("Zivmo", "Zivmo Kumanda"),
         tr.basis("televizyonunuzu bulmak, yayını başlatmak ve satın almanızı kontrol etmek"),
         tr.recipients("reklam, Google Cast, Google Play"),
@@ -165,6 +167,7 @@ export const zivmoLegal: Record<LegalKind, Record<Language, LegalDoc>> = {
           ...en.cancel,
           links: [...(en.cancel.links ?? []), { label: "Zivmo help: cancel, refund, withdraw", href: "/zivmo/help#cancel" }],
         },
+        en.iphoneTerms,
         en.consumers,
         {
           heading: "Your content and your TV",
@@ -216,6 +219,7 @@ export const zivmoLegal: Record<LegalKind, Record<Language, LegalDoc>> = {
           ...tr.cancel,
           links: [...(tr.cancel.links ?? []), { label: "Zivmo yardım: iptal, iade ve cayma", href: "/zivmo/help/tr#cancel" }],
         },
+        tr.iphoneTerms,
         tr.consumers,
         {
           heading: "İçeriğiniz ve televizyonunuz",

@@ -1,8 +1,8 @@
 import { HelpPage } from "@/components/HelpPage";
-import { helpMetadata } from "@/lib/zivmo-help";
+import { helpMetadata } from "@/lib/help";
 
-export const metadata = helpMetadata("tr");
+export const metadata = helpMetadata("zivmo", "tr");
 
 export default function Page() {
-  return <HelpPage lang="tr" />;
+  return <HelpPage product="zivmo" lang="tr" />;
 }
