@@ -3,7 +3,7 @@ import { familyLegal } from "@/data/family-legal";
 import { LEGAL_ADDRESS, LEGAL_NAME, type Language } from "@/lib/site";
 
 const ENTITY = LEGAL_NAME;
-const UPDATED = "2026-12-30";
+const UPDATED = "2026-12-31";
 const { en, tr } = familyLegal;
 
 /** Zivmo Remote, in Turkish "Zivmo Kumanda". */
@@ -30,12 +30,14 @@ export const zivmoRemoteLegal: Record<LegalKind, Record<Language, LegalDoc>> = {
           paragraphs: [
             "To find your TV, the app asks the devices on your home network whether they are a TV. When none answers, it tries the addresses of your home network one after the other. It looks only for TVs. Nothing about your other devices is saved or sent to us.",
             "The keys that you press, the text that you type and the apps that you open go straight to your TV. What the TV does with them is described by the maker of the TV.",
+            "If you use the search on YouTube or in the browser of the TV, or open a website with a shortcut, your TV opens that page itself. YouTube, Google or the website then receives your words or the visit from your TV, under its own privacy policy.",
+            "On a TV with LG webOS the app also asks the TV which app is in front and whether a text field is open, so that it can show the keyboard at the right moment. The answer is not kept and not sent to us.",
           ],
         },
         {
           heading: "On your phone",
           paragraphs: [
-            "The app saves on your phone: the TVs that you connected, their address in your home network, the hardware address that is needed to switch them on, the names that you give them, the key with which a TV recognises your phone, and your settings. Android makes no backup of them. They are removed when you uninstall the app.",
+            "The app saves on your phone: the TVs that you connected, their address in your home network, the hardware address that is needed to switch them on, the names that you give them, the key with which a TV recognises your phone, your shortcuts with their website addresses and drawings, and your settings. The widget on the home screen shows the name of your TV and up to three of your shortcuts. Android makes no backup of them. They are removed when you uninstall the app.",
           ],
         },
         {
@@ -86,12 +88,14 @@ export const zivmoRemoteLegal: Record<LegalKind, Record<Language, LegalDoc>> = {
           paragraphs: [
             "Uygulama televizyonunuzu bulmak için ev ağınızdaki cihazlara televizyon olup olmadıklarını sorar. Yanıt veren olmazsa ev ağınızdaki adresleri sırayla dener. Yalnızca televizyon arar. Diğer cihazlarınızla ilgili hiçbir bilgi kaydedilmez ve bize gönderilmez.",
             "Bastığınız tuşlar, yazdığınız metin ve açtığınız uygulamalar doğrudan televizyonunuza gider. Televizyonun bunları nasıl kullandığını televizyonun üreticisi açıklar.",
+            "YouTube'da veya televizyonun tarayıcısında arama yaparsanız ya da kısayolla bir site açarsanız, o sayfayı televizyonunuz kendisi açar. YouTube, Google veya site, yazdığınız kelimeleri ya da ziyareti televizyonunuzdan, kendi gizlilik politikasına göre alır.",
+            "LG webOS televizyonlarda uygulama, klavyeyi doğru anda gösterebilmek için televizyona hangi uygulamanın önde olduğunu ve bir yazı alanının açık olup olmadığını da sorar. Yanıt saklanmaz ve bize gönderilmez.",
           ],
         },
         {
           heading: "Telefonunuzda",
           paragraphs: [
-            "Uygulama telefonunuza şunları kaydeder: bağladığınız televizyonlar, bunların ev ağınızdaki adresi, onları açmak için gereken donanım adresi, onlara verdiğiniz adlar, televizyonun telefonunuzu tanıdığı anahtar ve ayarlarınız. Android bunları yedeklemez. Uygulamayı kaldırdığınızda silinir.",
+            "Uygulama telefonunuza şunları kaydeder: bağladığınız televizyonlar, bunların ev ağınızdaki adresi, onları açmak için gereken donanım adresi, onlara verdiğiniz adlar, televizyonun telefonunuzu tanıdığı anahtar, kısayollarınız (site adresleri ve çizimleriyle) ve ayarlarınız. Ana ekrandaki widget, televizyonunuzun adını ve en çok üç kısayolunuzu gösterir. Android bunları yedeklemez. Uygulamayı kaldırdığınızda silinir.",
           ],
         },
         {
@@ -141,14 +145,14 @@ export const zivmoRemoteLegal: Record<LegalKind, Record<Language, LegalDoc>> = {
         {
           heading: "Free version",
           paragraphs: [
-            "The remote is free and not limited: all keys, the touchpad, numbers, typing and the apps of the TV. The free version shows ads (Google AdMob) and, where the law asks for it, a consent form (Google UMP).",
+            "The remote is free and not limited: all keys, the touchpad, numbers, typing, the apps of the TV and one shortcut. The free version shows ads (Google AdMob) and, where the law asks for it, a consent form (Google UMP).",
             en.voluntaryAd,
           ],
         },
         {
           heading: "Premium",
           paragraphs: [
-            "Premium removes the ads and opens motion control, the photo of your own remote as the keys, and changing between several TVs with one tap. It is sold through Google Play, using Google Play Billing and RevenueCat.",
+            "Premium removes the ads and opens motion control, the photo of your own remote as the keys, changing between several TVs with one tap, any number of shortcuts, and the remote as a widget on the home screen. It is sold through Google Play, using Google Play Billing and RevenueCat.",
             ...en.plans,
           ],
         },
@@ -190,14 +194,14 @@ export const zivmoRemoteLegal: Record<LegalKind, Record<Language, LegalDoc>> = {
         {
           heading: "Ücretsiz sürüm",
           paragraphs: [
-            "Kumanda ücretsizdir ve sınırı yoktur: bütün tuşlar, dokunmatik alan, rakamlar, yazı yazma ve televizyonun uygulamaları. Ücretsiz sürüm reklam (Google AdMob) ve hukukun istediği yerlerde onay formu (Google UMP) gösterir.",
+            "Kumanda ücretsizdir ve sınırı yoktur: bütün tuşlar, dokunmatik alan, rakamlar, yazı yazma, televizyonun uygulamaları ve bir kısayol. Ücretsiz sürüm reklam (Google AdMob) ve hukukun istediği yerlerde onay formu (Google UMP) gösterir.",
             tr.voluntaryAd,
           ],
         },
         {
           heading: "Premium",
           paragraphs: [
-            "Premium reklamları kaldırır; hareketle yönetimi, kendi kumandanızın fotoğrafını tuş olarak kullanmayı ve televizyonlar arasında tek dokunuşla geçişi açar. Google Play üzerinden, Google Play Billing ve RevenueCat kullanılarak satılır.",
+            "Premium reklamları kaldırır; hareketle yönetimi, kendi kumandanızın fotoğrafını tuş olarak kullanmayı, televizyonlar arasında tek dokunuşla geçişi, sınırsız kısayolu ve ana ekran widget'ını açar. Google Play üzerinden, Google Play Billing ve RevenueCat kullanılarak satılır.",
             ...tr.plans,
           ],
         },
