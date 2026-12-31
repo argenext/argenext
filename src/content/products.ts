@@ -384,11 +384,13 @@ export const products: Record<ProductSlug, Record<Language, ProductText>> = {
       status: "The Android app is being tested and prepared for Google Play. An iPhone version for the App Store is planned after it.",
       does: [
         { name: "All the keys", text: "On and off, volume, channels, arrows, numbers, inputs and the colour keys: the app shows every key that the TV lets apps use." },
-        { name: "Touchpad and typing", text: "A finger on the phone moves the selection on the TV, on LG the arrow on the screen. What is typed on the phone appears in the search field of the TV." },
+        { name: "Touchpad and typing", text: "A finger on the phone moves the selection on the TV, on LG the arrow on the screen. What is typed on the phone appears in the search field of the TV. On LG the words can also go straight to YouTube." },
         { name: "Apps of the TV", text: "The apps on the TV open with a tap on the phone." },
+        { name: "Shortcuts of one's own", text: "A website, an app, a channel or several steps in a row open with one tap, or with a sign that the finger draws on the touchpad. One shortcut is free." },
         { name: "Switching on", text: "If the settings of the TV allow it, the phone also switches the TV on." },
         { name: "Motion", text: "With Premium, the phone steers like a pointer: hold the thumb on the field and turn the phone." },
-        { name: "A photo of one's own remote", text: "With Premium, the photo becomes the keys. The app finds the buttons on the phone itself and asks about the ones that it is not sure of." },
+        { name: "A photo of one's own remote", text: "With Premium, the photo becomes the keys. The app finds the buttons on the phone itself. One that it does not know asks what it does when it is first pressed." },
+        { name: "On the home screen", text: "With Premium, the remote is also a widget: volume, channels, arrows and shortcuts without opening the app." },
       ],
       how: {
         title: "The first connection",
@@ -417,13 +419,13 @@ export const products: Record<ProductSlug, Record<Language, ProductText>> = {
           title: "Free and Premium",
           paragraphs: [
             "The whole remote is free for every brand, with ads. An ad never covers a key and never stands beside one.",
-            "Premium removes the ads and adds motion control, the photo of one's own remote, and one tap between several TVs. It is a weekly or yearly subscription, or a lifetime plan that is paid once. The app shows the price before the purchase.",
+            "Premium removes the ads and adds motion control, the photo of one's own remote, one tap between several TVs, any number of shortcuts, and the remote as a widget. It is a weekly or yearly subscription, or a lifetime plan that is paid once. The app shows the price before the purchase.",
           ],
         },
         {
           title: "Data",
           paragraphs: [
-            "Keys and texts go straight from the phone to the TV, and the photo of the remote stays on the phone. The free version shows ads from Google AdMob; the privacy policy says which data they use.",
+            "Keys and texts go straight from the phone to the TV, and the photo of the remote, shortcuts and drawings stay on the phone. A search on YouTube or in the browser of the TV is made by the TV itself. The free version shows ads from Google AdMob; the privacy policy says which data they use.",
           ],
         },
         {
@@ -433,7 +435,7 @@ export const products: Record<ProductSlug, Record<Language, ProductText>> = {
           ],
         },
       ],
-      faqDescription: "Answers about Zivmo Remote: using the phone as a TV remote, a lost remote, LG, Samsung, Google TV and Roku, switching on, price, Android and iPhone.",
+      faqDescription: "Answers about Zivmo Remote: using the phone as a TV remote, a lost remote, LG, Samsung, Google TV and Roku, switching on, typing, shortcuts, widget, price, Android and iPhone.",
       faq: [
         {
           id: "phone-as-remote",
@@ -477,8 +479,26 @@ export const products: Record<ProductSlug, Record<Language, ProductText>> = {
           id: "typing",
           question: "Can I type on the TV with the phone?",
           answer: [
-            "Yes. Open a search field on the TV, type on the phone and send the text. That is faster than choosing letter by letter with the arrows.",
+            "Yes. Open a search field on the TV and type on the phone. That is faster than choosing letter by letter with the arrows.",
+            "Some apps on the TV, YouTube and Netflix among them, often draw a keyboard of their own that a phone cannot reach. For YouTube on LG there is a search in the app: the phone sends the words, and the TV opens the results.",
           ],
+          link: { label: "Type on the TV from the phone: the steps", product: "zivmo-remote", page: "help", hash: "type" },
+        },
+        {
+          id: "shortcuts",
+          question: "Can one tap open a website, an app or a channel on the TV?",
+          answer: [
+            "Yes, with a shortcut. It opens a website in the browser of the TV, an app, a channel, or takes several steps in a row, for example: open an app, wait, press OK. You can also draw a sign for it on the touchpad, such as a Z. One shortcut is free, any number is a part of Premium. Not every TV lets a phone open websites.",
+          ],
+          link: { label: "Shortcuts and drawings: the steps", product: "zivmo-remote", page: "help", hash: "shortcuts" },
+        },
+        {
+          id: "widget",
+          question: "Is there a TV remote widget for the home screen?",
+          answer: [
+            "Yes, on Android, with Premium. In its smallest size it has volume and channels; larger, it also has the arrows, OK, back, home and up to three shortcuts. The keys work without opening the app. The first key after a pause can take about a second.",
+          ],
+          link: { label: "The remote on the home screen: the steps", product: "zivmo-remote", page: "help", hash: "widget" },
         },
         {
           id: "several",
@@ -491,7 +511,7 @@ export const products: Record<ProductSlug, Record<Language, ProductText>> = {
           id: "photo",
           question: "What does a photo of my own remote do?",
           answer: [
-            "You take a photo of the remote that you know, and its buttons on the photo become the keys. The app finds the buttons by itself and asks about the ones that it is not sure of. The photo stays on the phone. This is a part of Premium.",
+            "You take a photo of the remote that you know, and its buttons on the photo become the keys. The app finds the buttons by itself. One that it does not know asks what it does when you first press it. The photo stays on the phone. This is a part of Premium.",
           ],
           link: { label: "Use a photo of your own remote: the steps", product: "zivmo-remote", page: "help", hash: "photo" },
         },
@@ -499,7 +519,7 @@ export const products: Record<ProductSlug, Record<Language, ProductText>> = {
           id: "price",
           question: "Is Zivmo Remote free?",
           answer: [
-            "The whole remote is free for every brand, with ads that never cover a key. Premium removes the ads and adds motion control, the photo of your own remote, and one tap between several TVs. It is a weekly or yearly subscription, or a lifetime plan that is paid once.",
+            "The whole remote is free for every brand, with ads that never cover a key. Premium removes the ads and adds motion control, the photo of your own remote, one tap between several TVs, any number of shortcuts, and the remote as a widget. It is a weekly or yearly subscription, or a lifetime plan that is paid once.",
           ],
           link: { label: "Cancel, refund, withdraw", product: "zivmo-remote", page: "help", hash: "cancel" },
         },
@@ -548,11 +568,13 @@ export const products: Record<ProductSlug, Record<Language, ProductText>> = {
       status: "Android uygulaması deneniyor ve Google Play için hazırlanıyor. Ardından App Store için bir iPhone sürümü planlanıyor.",
       does: [
         { name: "Bütün tuşlar", text: "Açma kapama, ses, kanal, oklar, rakamlar, kaynak seçimi ve renkli tuşlar: uygulama, televizyonun uygulamalara açtığı her tuşu gösterir." },
-        { name: "Dokunmatik alan ve yazı", text: "Telefondaki parmak televizyondaki seçimi, LG'de ekrandaki oku gezdirir. Telefonda yazılan metin televizyonun arama alanına gelir." },
+        { name: "Dokunmatik alan ve yazı", text: "Telefondaki parmak televizyondaki seçimi, LG'de ekrandaki oku gezdirir. Telefonda yazılan metin televizyonun arama alanına gelir. LG'de kelimeler doğrudan YouTube'da da aranabilir." },
         { name: "Televizyonun uygulamaları", text: "Televizyondaki uygulamalar telefondan bir dokunuşla açılır." },
+        { name: "Kısayollar", text: "Bir site, uygulama, kanal veya art arda birkaç adım tek dokunuşla ya da dokunmatik alana çizilen bir işaretle açılır. Bir kısayol ücretsizdir." },
         { name: "Televizyonu açma", text: "Televizyonun ayarları izin veriyorsa telefon televizyonu da açar." },
         { name: "Hareketle yönetim", text: "Premium ile telefon bir işaret çubuğu gibi kullanılır: başparmak alandayken telefonu çevirmek yeterlidir." },
-        { name: "Kendi kumandanın fotoğrafı", text: "Premium ile fotoğraf, tuşların kendisi olur. Uygulama düğmeleri telefonda bulur, emin olmadıklarını sorar." },
+        { name: "Kendi kumandanın fotoğrafı", text: "Premium ile fotoğraf, tuşların kendisi olur. Uygulama düğmeleri telefonda bulur. Tanımadığı düğme, ilk basıldığında ne yaptığını sorar." },
+        { name: "Ana ekranda kumanda", text: "Premium ile kumanda ana ekrana widget olarak da konur: ses, kanal, oklar ve kısayollar uygulama açılmadan çalışır." },
       ],
       how: {
         title: "İlk bağlantı",
@@ -581,13 +603,13 @@ export const products: Record<ProductSlug, Record<Language, ProductText>> = {
           title: "Ücretsiz ve Premium",
           paragraphs: [
             "Kumandanın tamamı her marka için ücretsizdir; reklam gösterilir. Reklam hiçbir tuşu kapatmaz ve hiçbir tuşun yanında durmaz.",
-            "Premium reklamları kaldırır; hareketle yönetimi, kendi kumandanın fotoğrafını ve televizyonlar arasında tek dokunuşla geçişi açar. Haftalık veya yıllık aboneliktir, bir kez ödenen ömür boyu plan da vardır. Fiyat satın almadan önce uygulamada görünür.",
+            "Premium reklamları kaldırır; hareketle yönetimi, kendi kumandanın fotoğrafını, televizyonlar arasında tek dokunuşla geçişi, sınırsız kısayolu ve ana ekran widget'ını açar. Haftalık veya yıllık aboneliktir, bir kez ödenen ömür boyu plan da vardır. Fiyat satın almadan önce uygulamada görünür.",
           ],
         },
         {
           title: "Veriler",
           paragraphs: [
-            "Tuşlar ve yazılar telefondan doğrudan televizyona gider, kumandanın fotoğrafı telefonda kalır. Ücretsiz sürüm Google AdMob reklamları gösterir; hangi verilerin kullanıldığı gizlilik politikasında yazar.",
+            "Tuşlar ve yazılar telefondan doğrudan televizyona gider, kumandanın fotoğrafı, kısayollar ve çizimler telefonda kalır. YouTube'da veya televizyonun tarayıcısında yapılan aramayı televizyonun kendisi yapar. Ücretsiz sürüm Google AdMob reklamları gösterir; hangi verilerin kullanıldığı gizlilik politikasında yazar.",
           ],
         },
         {
@@ -597,7 +619,7 @@ export const products: Record<ProductSlug, Record<Language, ProductText>> = {
           ],
         },
       ],
-      faqDescription: "Zivmo Kumanda hakkında yanıtlar: telefonu kumanda olarak kullanma, kaybolan kumanda, LG, Samsung, Google TV ve Roku, televizyonu açma, ücret, Android ve iPhone.",
+      faqDescription: "Zivmo Kumanda hakkında yanıtlar: telefonu kumanda olarak kullanma, kaybolan kumanda, LG, Samsung, Google TV ve Roku, televizyonu açma, yazma, kısayollar, widget, ücret, Android ve iPhone.",
       faq: [
         {
           id: "phone-as-remote",
@@ -641,8 +663,26 @@ export const products: Record<ProductSlug, Record<Language, ProductText>> = {
           id: "typing",
           question: "Telefondan televizyona yazı yazabilir miyim?",
           answer: [
-            "Evet. Televizyonda bir arama alanı açın, metni telefonda yazıp gönderin. Oklarla harf harf seçmekten hızlıdır.",
+            "Evet. Televizyonda bir arama alanı açıp telefonda yazın. Oklarla harf harf seçmekten hızlıdır.",
+            "YouTube ve Netflix gibi bazı televizyon uygulamaları çoğu zaman kendi klavyesini çizer, telefon ona ulaşamaz. LG'de YouTube için uygulamada bir arama vardır: telefon kelimeleri gönderir, televizyon sonuçları açar.",
           ],
+          link: { label: "Televizyona telefondan yazma adımları", product: "zivmo-remote", page: "help", hash: "type" },
+        },
+        {
+          id: "shortcuts",
+          question: "Televizyonda bir siteyi, uygulamayı veya kanalı tek dokunuşla açabilir miyim?",
+          answer: [
+            "Evet, kısayolla. Kısayol; televizyonun tarayıcısında bir siteyi, bir uygulamayı veya kanalı açar ya da art arda birkaç adımı yapar, örneğin uygulamayı açar, bekler, OK'a basar. Dokunmatik alana çizeceğiniz bir işareti de, örneğin Z harfini, ona bağlayabilirsiniz. Bir kısayol ücretsizdir, sınırsız kısayol Premium'a dahildir. Her televizyon telefondan site açılmasına izin vermez.",
+          ],
+          link: { label: "Kısayollar ve çizimler: adımlar", product: "zivmo-remote", page: "help", hash: "shortcuts" },
+        },
+        {
+          id: "widget",
+          question: "Ana ekran için TV kumandası widget'ı var mı?",
+          answer: [
+            "Evet, Android'de ve Premium ile. En küçük boyunda ses ve kanal vardır; büyüdükçe oklar, OK, geri, ana sayfa ve en çok üç kısayol eklenir. Tuşlar uygulama açılmadan çalışır. Bir aradan sonraki ilk tuş yaklaşık bir saniye sürebilir.",
+          ],
+          link: { label: "Ana ekranda kumanda: adımlar", product: "zivmo-remote", page: "help", hash: "widget" },
         },
         {
           id: "several",
@@ -655,7 +695,7 @@ export const products: Record<ProductSlug, Record<Language, ProductText>> = {
           id: "photo",
           question: "Kendi kumandamın fotoğrafı ne işe yarar?",
           answer: [
-            "Alışık olduğunuz kumandanın fotoğrafını çekersiniz, fotoğraftaki düğmeler tuş olur. Uygulama düğmeleri kendisi bulur, emin olmadıklarını sorar. Fotoğraf telefonda kalır. Bu özellik Premium'a dahildir.",
+            "Alışık olduğunuz kumandanın fotoğrafını çekersiniz, fotoğraftaki düğmeler tuş olur. Uygulama düğmeleri kendisi bulur. Tanımadığı düğme, ilk bastığınızda ne yaptığını sorar. Fotoğraf telefonda kalır. Bu özellik Premium'a dahildir.",
           ],
           link: { label: "Kendi kumandanın fotoğrafını kullanma adımları", product: "zivmo-remote", page: "help", hash: "photo" },
         },
@@ -663,7 +703,7 @@ export const products: Record<ProductSlug, Record<Language, ProductText>> = {
           id: "price",
           question: "Zivmo Kumanda ücretsiz mi?",
           answer: [
-            "Kumandanın tamamı her marka için ücretsizdir; hiçbir tuşu kapatmayan reklamlar gösterilir. Premium reklamları kaldırır; hareketle yönetimi, kendi kumandanızın fotoğrafını ve televizyonlar arasında tek dokunuşla geçişi açar. Haftalık veya yıllık aboneliktir, bir kez ödenen ömür boyu plan da vardır.",
+            "Kumandanın tamamı her marka için ücretsizdir; hiçbir tuşu kapatmayan reklamlar gösterilir. Premium reklamları kaldırır; hareketle yönetimi, kendi kumandanızın fotoğrafını, televizyonlar arasında tek dokunuşla geçişi, sınırsız kısayolu ve ana ekran widget'ını açar. Haftalık veya yıllık aboneliktir, bir kez ödenen ömür boyu plan da vardır.",
           ],
           link: { label: "İptal, iade ve cayma", product: "zivmo-remote", page: "help", hash: "cancel" },
         },
