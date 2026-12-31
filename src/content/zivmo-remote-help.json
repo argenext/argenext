@@ -59,8 +59,45 @@
         "steps": [
           "Tap the finger sign above the keys.",
           "Slide with one finger. On LG an arrow moves, on other TVs the marked field.",
-          "A short tap opens it."
+          "A short tap opens it. Two fingers turn the page."
         ]
+      },
+      {
+        "id": "type",
+        "film": "type",
+        "title": "Type on the TV",
+        "steps": [
+          "Choose a text field on the TV and press OK. On LG, tap it with the arrow.",
+          "The keyboard opens on your phone. If it does not, tap the keyboard sign at the top.",
+          "Write. On LG each letter appears on the TV at once, on other TVs after \"Send\"."
+        ],
+        "notes": [
+          "YouTube and Netflix draw a keyboard of their own on many TVs, which no phone can reach. On LG, \"Search on YouTube\" opens the results directly."
+        ]
+      },
+      {
+        "id": "shortcuts",
+        "film": "shortcuts",
+        "title": "Shortcuts and drawings",
+        "steps": [
+          "Tap \"Shortcut\" in the bottom row. Choose a website, an app, a channel or a key.",
+          "If you like, draw a sign for it in one stroke.",
+          "Tap it to open. Or hold your finger on the touchpad and draw when the phone vibrates."
+        ],
+        "notes": [
+          "Hold a shortcut to change it. A shortcut can have several steps, for example: open an app, wait, press OK."
+        ]
+      },
+      {
+        "id": "widget",
+        "film": "widget",
+        "title": "The remote on the home screen",
+        "steps": [
+          "Open the settings of the app and tap \"Remote on the home screen\".",
+          "Hold it to make it larger or smaller. One row has volume and channels, more rows bring the arrows and your shortcuts.",
+          "Press the keys without opening the app. The first one after a pause takes about a second."
+        ],
+        "premium": true
       },
       {
         "id": "motion",
@@ -79,7 +116,7 @@
         "title": "Use a photo of your own remote",
         "steps": [
           "Tap the name of the TV, then the photo line.",
-          "Take a photo from straight above. The app finds the buttons and asks only about the ones it is not sure of.",
+          "Take a photo from straight above. The app finds the buttons. One that it does not know asks when you first press it.",
           "Press the buttons on the photo."
         ],
         "premium": true
@@ -117,9 +154,10 @@
     "data": {
       "title": "Your data, in short",
       "facts": [
-        "Keys, texts and the name of your TV go only between your phone and your TV. There is no account and no server of ours in between.",
+        "Keys, texts and the name of your TV go only between your phone and your TV. There is no account and no server of ours in between. If you search in the TV's browser, the TV looks up your words on Google.",
         "The photo of your remote stays on this phone. The buttons are found on the phone too.",
         "The motion sensor is read only while your thumb is on the field, and nothing of it is kept.",
+        "Your shortcuts, saved websites and drawings stay on this phone. When you open one, its address goes only to your TV.",
         "Ads in the free version: Google AdMob gets your advertising ID and IP address. Premium has no ads.",
         "Purchases: once you open the plans, RevenueCat gets a random ID and your purchase. We never see your card.",
         "Once a day the app reads a small settings file from argenext.com. Like any website, it sees the IP address.",
@@ -190,8 +228,45 @@
         "steps": [
           "Tuşların üstündeki parmak işaretine dokun.",
           "Bir parmağınla kaydır. LG'de ok, diğer TV'lerde seçili kutu gezer.",
-          "Kısa dokunuş açar."
+          "Kısa dokunuş açar. İki parmak sayfayı kaydırır."
         ]
+      },
+      {
+        "id": "type",
+        "film": "type",
+        "title": "TV'ye telefondan yaz",
+        "steps": [
+          "TV'de bir yazı alanına gelip OK'a bas. LG'de okla üstüne dokun.",
+          "Klavye telefonunda açılır. Açılmazsa üstteki klavye işaretine dokun.",
+          "Yaz. LG'de harfler anında TV'de görünür, diğerlerinde Gönder'e basınca."
+        ],
+        "notes": [
+          "YouTube ve Netflix çoğu TV'de kendi klavyesini çizer, telefon ona ulaşamaz. LG'de “YouTube'da ara” sonuçları doğrudan açar."
+        ]
+      },
+      {
+        "id": "shortcuts",
+        "film": "shortcuts",
+        "title": "Kısayollar ve çizimler",
+        "steps": [
+          "En alttaki sırada “Kısayol”a dokun. Bir site, uygulama, kanal veya tuş seç.",
+          "İstersen ona tek çizgiyle bir işaret çiz.",
+          "Açmak için dokun. Ya da dokunmatikte basılı tut, telefon titreyince çiz."
+        ],
+        "notes": [
+          "Değiştirmek için kısayolu basılı tut. Bir kısayolun birden çok adımı olabilir, örneğin: uygulamayı aç, bekle, OK'a bas."
+        ]
+      },
+      {
+        "id": "widget",
+        "film": "widget",
+        "title": "Ana ekranda kumanda",
+        "steps": [
+          "Uygulamanın ayarlarını aç, “Ana ekrana kumanda koy”a dokun.",
+          "Büyütüp küçültmek için basılı tut. Tek sırada ses ve kanal olur; büyüdükçe oklar ve kısayolların gelir.",
+          "Uygulamayı açmadan tuşlara bas. Aradan zaman geçtiyse ilk tuş bir saniye kadar sürer."
+        ],
+        "premium": true
       },
       {
         "id": "motion",
@@ -210,7 +285,7 @@
         "title": "Kendi kumandanın fotoğrafını kullan",
         "steps": [
           "TV'nin adına, sonra fotoğraf satırına dokun.",
-          "Tam üstten fotoğraf çek. Uygulama düğmeleri bulur, yalnızca emin olmadıklarını sorar.",
+          "Tam üstten fotoğraf çek. Uygulama düğmeleri bulur. Tanımadığı düğme, ilk bastığında ne yaptığını sorar.",
           "Düğmelere fotoğrafta bas."
         ],
         "premium": true
@@ -248,9 +323,10 @@
     "data": {
       "title": "Verilerin, kısaca",
       "facts": [
-        "Tuşlar, yazdıkların ve TV'nin adı yalnızca telefonunla TV'n arasında kalır. Hesap yok, arada bir sunucumuz da yok.",
+        "Tuşlar, yazdıkların ve TV'nin adı yalnızca telefonunla TV'n arasında kalır. Hesap yok, arada bir sunucumuz da yok. TV'nin tarayıcısında ararsan, TV kelimelerini Google'da arar.",
         "Kumandanın fotoğrafı bu telefonda kalır. Düğmeler de telefonda bulunur.",
         "Hareket sensörü yalnızca parmağın alandayken okunur, hiçbir şey saklanmaz.",
+        "Kısayolların, kaydettiğin siteler ve çizimlerin bu telefonda kalır. Birini açtığında adresi yalnızca TV'ne gider.",
         "Ücretsiz sürümde reklam: Google AdMob reklam kimliğini ve IP adresini alır. Premium'da reklam yok.",
         "Satın alma: planları açtığında RevenueCat rastgele bir kimlik ve satın almanı alır. Kartını biz görmeyiz.",
         "Uygulama günde bir kez argenext.com'dan küçük bir ayar dosyası okur. Her site gibi o da IP adresini görür.",
@@ -321,8 +397,45 @@
         "steps": [
           "Tipp auf das Fingerzeichen über den Tasten.",
           "Wisch mit einem Finger. Bei LG bewegt sich ein Pfeil, sonst das markierte Feld.",
-          "Kurzes Tippen öffnet es."
+          "Kurzes Tippen öffnet es. Zwei Finger bewegen die Seite."
         ]
+      },
+      {
+        "id": "type",
+        "film": "type",
+        "title": "Am Fernseher schreiben",
+        "steps": [
+          "Wähle am Fernseher ein Textfeld und drück OK. Bei LG tippst du es mit dem Pfeil an.",
+          "Die Tastatur öffnet sich auf dem Handy. Wenn nicht, tippe oben auf das Tastaturzeichen.",
+          "Schreib. Bei LG erscheint jeder Buchstabe sofort, bei anderen nach „Senden“."
+        ],
+        "notes": [
+          "YouTube und Netflix zeichnen auf vielen Fernsehern eine eigene Tastatur, die kein Handy erreicht. Bei LG öffnet „Auf YouTube suchen“ direkt die Ergebnisse."
+        ]
+      },
+      {
+        "id": "shortcuts",
+        "film": "shortcuts",
+        "title": "Kurzbefehle und Zeichnungen",
+        "steps": [
+          "Tippe unten auf „Kurzbefehl“. Wähle eine Website, eine App, einen Sender oder eine Taste.",
+          "Wenn du magst, zeichne in einem Zug ein Zeichen dafür.",
+          "Tippe darauf. Oder halte den Finger auf dem Touchpad und zeichne, wenn das Handy vibriert."
+        ],
+        "notes": [
+          "Halte einen Kurzbefehl gedrückt, um ihn zu ändern. Er kann mehrere Schritte haben, zum Beispiel: App öffnen, warten, OK drücken."
+        ]
+      },
+      {
+        "id": "widget",
+        "film": "widget",
+        "title": "Die Fernbedienung auf dem Startbildschirm",
+        "steps": [
+          "Öffne die Einstellungen der App und tippe auf „Fernbedienung auf dem Startbildschirm“.",
+          "Halte es gedrückt, um die Größe zu ändern. Eine Reihe hat Lautstärke und Sender, mehr Reihen bringen die Pfeile und deine Kurzbefehle.",
+          "Drück die Tasten, ohne die App zu öffnen. Die erste nach einer Pause braucht etwa eine Sekunde."
+        ],
+        "premium": true
       },
       {
         "id": "motion",
@@ -341,7 +454,7 @@
         "title": "Ein Foto deiner Fernbedienung benutzen",
         "steps": [
           "Tipp auf den Namen des Fernsehers, dann auf die Fotozeile.",
-          "Mach ein Foto gerade von oben. Die App findet die Tasten und fragt nur nach denen, bei denen sie unsicher ist.",
+          "Mach ein Foto gerade von oben. Die App findet die Tasten. Eine, die sie nicht kennt, fragt beim ersten Drücken.",
           "Drück die Tasten auf dem Foto."
         ],
         "premium": true
@@ -379,9 +492,10 @@
     "data": {
       "title": "Deine Daten, kurz gesagt",
       "facts": [
-        "Tasten, Texte und der Name deines Fernsehers bleiben zwischen Handy und Fernseher. Es gibt kein Konto und keinen Server von uns dazwischen.",
+        "Tasten, Texte und der Name deines Fernsehers bleiben zwischen Handy und Fernseher. Es gibt kein Konto und keinen Server von uns dazwischen. Wenn du im Browser des TVs suchst, sucht der TV deine Wörter bei Google.",
         "Das Foto deiner Fernbedienung bleibt auf diesem Handy. Auch die Tasten werden auf dem Handy gefunden.",
         "Der Bewegungssensor wird nur gelesen, solange dein Daumen auf dem Feld ist. Nichts davon wird gespeichert.",
+        "Deine Kurzbefehle, gespeicherten Websites und Zeichnungen bleiben auf diesem Handy. Öffnest du eine, geht die Adresse nur an deinen Fernseher.",
         "Werbung in der Gratisversion: Google AdMob bekommt deine Werbe-ID und IP-Adresse. Premium hat keine Werbung.",
         "Käufe: Sobald du die Pläne öffnest, bekommt RevenueCat eine zufällige ID und deinen Kauf. Deine Karte sehen wir nie.",
         "Einmal am Tag liest die App eine kleine Einstellungsdatei von argenext.com. Wie jede Website sieht sie dabei die IP-Adresse.",
@@ -452,8 +566,45 @@
         "steps": [
           "Toca el signo del dedo encima de las teclas.",
           "Desliza con un dedo. En LG se mueve una flecha, en los demás el recuadro marcado.",
-          "Un toque corto lo abre."
+          "Un toque corto lo abre. Dos dedos mueven la página."
         ]
+      },
+      {
+        "id": "type",
+        "film": "type",
+        "title": "Escribir en la TV",
+        "steps": [
+          "Elige un campo de texto en el televisor y pulsa OK. En LG, tócalo con la flecha.",
+          "El teclado se abre en el móvil. Si no, toca el signo del teclado arriba.",
+          "Escribe. En LG cada letra aparece al momento; en otros televisores, tras «Enviar»."
+        ],
+        "notes": [
+          "YouTube y Netflix dibujan en muchos televisores su propio teclado, al que ningún móvil llega. En LG, «Buscar en YouTube» abre directamente los resultados."
+        ]
+      },
+      {
+        "id": "shortcuts",
+        "film": "shortcuts",
+        "title": "Atajos y dibujos",
+        "steps": [
+          "Toca «Atajo» en la fila de abajo. Elige una web, una app, un canal o una tecla.",
+          "Si quieres, dibújale un signo de un solo trazo.",
+          "Tócalo para abrir. O mantén el dedo en el panel táctil y dibuja cuando vibre el móvil."
+        ],
+        "notes": [
+          "Mantén pulsado un atajo para cambiarlo. Puede tener varios pasos, por ejemplo: abrir una app, esperar, pulsar OK."
+        ]
+      },
+      {
+        "id": "widget",
+        "film": "widget",
+        "title": "El mando en la pantalla de inicio",
+        "steps": [
+          "Abre los ajustes de la app y toca «Mando en la pantalla de inicio».",
+          "Mantenlo pulsado para cambiar su tamaño. Una fila tiene volumen y canales; con más filas llegan las flechas y tus atajos.",
+          "Pulsa las teclas sin abrir la app. La primera tras una pausa tarda cerca de un segundo."
+        ],
+        "premium": true
       },
       {
         "id": "motion",
@@ -472,7 +623,7 @@
         "title": "Usar una foto de tu propio mando",
         "steps": [
           "Toca el nombre del televisor y luego la línea de la foto.",
-          "Haz una foto justo desde arriba. La app encuentra los botones y solo pregunta por los que no tiene claros.",
+          "Haz una foto justo desde arriba. La app encuentra los botones. Si no conoce uno, te pregunta la primera vez que lo pulsas.",
           "Pulsa los botones en la foto."
         ],
         "premium": true
@@ -510,9 +661,10 @@
     "data": {
       "title": "Tus datos, en breve",
       "facts": [
-        "Las teclas, los textos y el nombre del televisor quedan entre tu móvil y tu televisor. No hay cuenta ni servidor nuestro en medio.",
+        "Las teclas, los textos y el nombre del televisor quedan entre tu móvil y tu televisor. No hay cuenta ni servidor nuestro en medio. Si buscas en el navegador de la TV, la TV busca tus palabras en Google.",
         "La foto de tu mando se queda en este móvil. Los botones también se buscan en el móvil.",
         "El sensor de movimiento solo se lee mientras el pulgar está en el campo, y no se guarda nada.",
+        "Tus atajos, webs guardadas y dibujos se quedan en este móvil. Al abrir uno, su dirección va solo a tu televisor.",
         "Anuncios en la versión gratuita: Google AdMob recibe tu identificador de publicidad y tu dirección IP. Premium no tiene anuncios.",
         "Compras: cuando abres los planes, RevenueCat recibe un identificador aleatorio y tu compra. Nunca vemos tu tarjeta.",
         "Una vez al día la app lee un pequeño archivo de ajustes de argenext.com. Como cualquier web, ve la dirección IP.",
@@ -583,8 +735,45 @@
         "steps": [
           "Touchez le signe du doigt au-dessus des touches.",
           "Glissez avec un doigt. Sur LG une flèche bouge, ailleurs la case marquée.",
-          "Un appui court l'ouvre."
+          "Un appui court l'ouvre. Deux doigts font défiler la page."
         ]
+      },
+      {
+        "id": "type",
+        "film": "type",
+        "title": "Écrire sur la télé",
+        "steps": [
+          "Choisissez un champ de texte sur la télé et appuyez sur OK. Sur LG, touchez-le avec la flèche.",
+          "Le clavier s'ouvre sur le téléphone. Sinon, touchez le signe du clavier en haut.",
+          "Écrivez. Sur LG, chaque lettre apparaît aussitôt ; ailleurs, après « Envoyer »."
+        ],
+        "notes": [
+          "Sur beaucoup de télés, YouTube et Netflix dessinent leur propre clavier, qu'aucun téléphone n'atteint. Sur LG, « Rechercher sur YouTube » ouvre directement les résultats."
+        ]
+      },
+      {
+        "id": "shortcuts",
+        "film": "shortcuts",
+        "title": "Raccourcis et dessins",
+        "steps": [
+          "Touchez « Raccourci » dans la rangée du bas. Choisissez un site, une appli, une chaîne ou une touche.",
+          "Si vous voulez, dessinez-lui un signe d'un seul trait.",
+          "Touchez-le pour ouvrir. Ou maintenez le doigt sur le pavé tactile et dessinez quand le téléphone vibre."
+        ],
+        "notes": [
+          "Maintenez un raccourci pour le modifier. Il peut avoir plusieurs étapes, par exemple : ouvrir une appli, attendre, appuyer sur OK."
+        ]
+      },
+      {
+        "id": "widget",
+        "film": "widget",
+        "title": "La télécommande sur l'écran d'accueil",
+        "steps": [
+          "Ouvrez les réglages de l'appli et touchez « Télécommande sur l'écran d'accueil ».",
+          "Maintenez-le pour changer sa taille. Une ligne a le volume et les chaînes ; plus de lignes ajoutent les flèches et vos raccourcis.",
+          "Appuyez sur les touches sans ouvrir l'appli. La première après une pause prend environ une seconde."
+        ],
+        "premium": true
       },
       {
         "id": "motion",
@@ -603,7 +792,7 @@
         "title": "Utiliser une photo de votre télécommande",
         "steps": [
           "Touchez le nom de la télé, puis la ligne photo.",
-          "Prenez une photo bien au-dessus. L'appli trouve les boutons et ne demande que ceux dont elle n'est pas sûre.",
+          "Prenez une photo bien au-dessus. L'appli trouve les boutons. Si elle n'en connaît pas un, elle demande au premier appui.",
           "Appuyez sur les boutons de la photo."
         ],
         "premium": true
@@ -641,9 +830,10 @@
     "data": {
       "title": "Vos données, en bref",
       "facts": [
-        "Les touches, les textes et le nom de votre télé restent entre votre téléphone et votre télé. Pas de compte, ni de serveur à nous entre les deux.",
+        "Les touches, les textes et le nom de votre télé restent entre votre téléphone et votre télé. Pas de compte, ni de serveur à nous entre les deux. Si vous cherchez dans le navigateur de la TV, elle cherche vos mots sur Google.",
         "La photo de votre télécommande reste sur ce téléphone. Les boutons sont trouvés sur le téléphone aussi.",
         "Le capteur de mouvement n'est lu que lorsque votre pouce est sur la zone, et rien n'est conservé.",
+        "Vos raccourcis, sites enregistrés et dessins restent sur ce téléphone. Quand vous en ouvrez un, son adresse va seulement à votre télé.",
         "Publicités de la version gratuite : Google AdMob reçoit votre identifiant publicitaire et votre adresse IP. Premium est sans publicité.",
         "Achats : dès que vous ouvrez les formules, RevenueCat reçoit un identifiant aléatoire et votre achat. Nous ne voyons jamais votre carte.",
         "Une fois par jour, l'appli lit un petit fichier de réglages sur argenext.com. Comme tout site, il voit l'adresse IP.",
@@ -714,8 +904,45 @@
         "steps": [
           "Tocca il segno del dito sopra i tasti.",
           "Scorri con un dito. Su LG si muove una freccia, sulle altre TV il riquadro scelto.",
-          "Un tocco breve lo apre."
+          "Un tocco breve lo apre. Due dita scorrono la pagina."
         ]
+      },
+      {
+        "id": "type",
+        "film": "type",
+        "title": "Scrivere sulla TV",
+        "steps": [
+          "Scegli un campo di testo sulla TV e premi OK. Su LG toccalo con la freccia.",
+          "La tastiera si apre sul telefono. Altrimenti tocca il segno della tastiera in alto.",
+          "Scrivi. Su LG ogni lettera appare subito, sulle altre TV dopo \"Invia\"."
+        ],
+        "notes": [
+          "YouTube e Netflix su molte TV disegnano una tastiera propria, che nessun telefono raggiunge. Su LG \"Cerca su YouTube\" apre subito i risultati."
+        ]
+      },
+      {
+        "id": "shortcuts",
+        "film": "shortcuts",
+        "title": "Scorciatoie e disegni",
+        "steps": [
+          "Tocca \"Scorciatoia\" nella riga in basso. Scegli un sito, un'app, un canale o un tasto.",
+          "Se vuoi, disegna per lei un segno con un solo tratto.",
+          "Toccala per aprire. Oppure tieni il dito sul touchpad e disegna quando il telefono vibra."
+        ],
+        "notes": [
+          "Tieni premuta una scorciatoia per modificarla. Può avere più passi, per esempio: apri un'app, attendi, premi OK."
+        ]
+      },
+      {
+        "id": "widget",
+        "film": "widget",
+        "title": "Il telecomando nella schermata Home",
+        "steps": [
+          "Apri le impostazioni dell'app e tocca \"Telecomando nella schermata Home\".",
+          "Tienilo premuto per cambiarne la grandezza. Una riga ha volume e canali; con più righe arrivano le frecce e le tue scorciatoie.",
+          "Premi i tasti senza aprire l'app. Il primo dopo una pausa richiede circa un secondo."
+        ],
+        "premium": true
       },
       {
         "id": "motion",
@@ -734,7 +961,7 @@
         "title": "Usare una foto del tuo telecomando",
         "steps": [
           "Tocca il nome della TV, poi la riga della foto.",
-          "Scatta una foto dritta dall'alto. L'app trova i tasti e chiede solo di quelli su cui ha dubbi.",
+          "Scatta una foto dritta dall'alto. L'app trova i tasti. Se non ne conosce uno, te lo chiede la prima volta che lo premi.",
           "Premi i tasti nella foto."
         ],
         "premium": true
@@ -772,9 +999,10 @@
     "data": {
       "title": "I tuoi dati, in breve",
       "facts": [
-        "Tasti, testi e il nome della TV restano tra telefono e TV. Non c'è un account né un nostro server in mezzo.",
+        "Tasti, testi e il nome della TV restano tra telefono e TV. Non c'è un account né un nostro server in mezzo. Se cerchi nel browser della TV, la TV cerca le tue parole su Google.",
         "La foto del telecomando resta su questo telefono. Anche i tasti vengono trovati sul telefono.",
         "Il sensore di movimento si legge solo mentre il pollice è sul campo e non si conserva nulla.",
+        "Le tue scorciatoie, i siti salvati e i disegni restano su questo telefono. Quando ne apri una, l'indirizzo va solo alla tua TV.",
         "Annunci nella versione gratuita: Google AdMob riceve il tuo ID pubblicità e l'indirizzo IP. Premium non ha annunci.",
         "Acquisti: quando apri i piani, RevenueCat riceve un ID casuale e il tuo acquisto. Non vediamo mai la tua carta.",
         "Una volta al giorno l'app legge un piccolo file di impostazioni da argenext.com. Come ogni sito, vede l'indirizzo IP.",
@@ -845,8 +1073,45 @@
         "steps": [
           "Toque no sinal do dedo acima das teclas.",
           "Deslize com um dedo. Na LG uma seta se move, nas outras o campo marcado.",
-          "Um toque curto abre."
+          "Um toque curto abre. Dois dedos rolam a página."
         ]
+      },
+      {
+        "id": "type",
+        "film": "type",
+        "title": "Escrever na TV",
+        "steps": [
+          "Escolha um campo de texto na TV e aperte OK. Na LG, toque nele com a seta.",
+          "O teclado abre no celular. Se não abrir, toque no sinal do teclado no alto.",
+          "Escreva. Na LG cada letra aparece na hora; nas outras, depois de \"Enviar\"."
+        ],
+        "notes": [
+          "Em muitas TVs, o YouTube e a Netflix desenham um teclado próprio, que nenhum celular alcança. Na LG, \"Buscar no YouTube\" abre os resultados direto."
+        ]
+      },
+      {
+        "id": "shortcuts",
+        "film": "shortcuts",
+        "title": "Atalhos e desenhos",
+        "steps": [
+          "Toque em \"Atalho\" na linha de baixo. Escolha um site, um app, um canal ou uma tecla.",
+          "Se quiser, desenhe um sinal para ele em um só traço.",
+          "Toque para abrir. Ou mantenha o dedo no touchpad e desenhe quando o celular vibrar."
+        ],
+        "notes": [
+          "Segure um atalho para alterá-lo. Ele pode ter vários passos, por exemplo: abrir um app, esperar, apertar OK."
+        ]
+      },
+      {
+        "id": "widget",
+        "film": "widget",
+        "title": "O controle na tela inicial",
+        "steps": [
+          "Abra os ajustes do app e toque em \"Controle na tela inicial\".",
+          "Segure para mudar o tamanho. Uma linha tem volume e canais; mais linhas trazem as setas e seus atalhos.",
+          "Aperte as teclas sem abrir o app. A primeira depois de uma pausa leva cerca de um segundo."
+        ],
+        "premium": true
       },
       {
         "id": "motion",
@@ -865,7 +1130,7 @@
         "title": "Usar uma foto do seu controle",
         "steps": [
           "Toque no nome da TV e depois na linha da foto.",
-          "Tire uma foto bem de cima. O app encontra os botões e só pergunta os que não tem certeza.",
+          "Tire uma foto bem de cima. O app encontra os botões. Se não conhece um, pergunta na primeira vez que você aperta.",
           "Aperte os botões na foto."
         ],
         "premium": true
@@ -903,9 +1168,10 @@
     "data": {
       "title": "Seus dados, em resumo",
       "facts": [
-        "Teclas, textos e o nome da TV ficam entre o seu celular e a sua TV. Não há conta nem servidor nosso no meio.",
+        "Teclas, textos e o nome da TV ficam entre o seu celular e a sua TV. Não há conta nem servidor nosso no meio. Se você busca no navegador da TV, ela procura suas palavras no Google.",
         "A foto do seu controle fica neste celular. Os botões também são encontrados no celular.",
         "O sensor de movimento só é lido com o polegar na área, e nada é guardado.",
+        "Seus atalhos, sites salvos e desenhos ficam neste celular. Ao abrir um, o endereço vai só para a sua TV.",
         "Anúncios na versão grátis: o Google AdMob recebe seu ID de publicidade e endereço IP. O Premium não tem anúncios.",
         "Compras: ao abrir os planos, a RevenueCat recebe um ID aleatório e a sua compra. Nunca vemos o seu cartão.",
         "Uma vez por dia o app lê um pequeno arquivo de ajustes em argenext.com. Como qualquer site, ele vê o endereço IP.",
@@ -976,8 +1242,45 @@
         "steps": [
           "Коснитесь значка пальца над кнопками.",
           "Ведите одним пальцем. На LG движется стрелка, на других выделенное поле.",
-          "Короткое касание открывает."
+          "Короткое касание открывает. Два пальца листают страницу."
         ]
+      },
+      {
+        "id": "type",
+        "film": "type",
+        "title": "Ввод текста на телевизоре",
+        "steps": [
+          "Выберите поле для текста на телевизоре и нажмите OK. На LG нажмите на него стрелкой.",
+          "На телефоне откроется клавиатура. Если нет, нажмите знак клавиатуры вверху.",
+          "Пишите. На LG буквы появляются сразу, на других телевизорах — после «Отправить»."
+        ],
+        "notes": [
+          "YouTube и Netflix на многих телевизорах рисуют свою клавиатуру, до которой телефон не достаёт. На LG «Найти на YouTube» сразу открывает результаты."
+        ]
+      },
+      {
+        "id": "shortcuts",
+        "film": "shortcuts",
+        "title": "Команды и рисунки",
+        "steps": [
+          "Нажмите «Команда» в нижнем ряду. Выберите сайт, приложение, канал или кнопку.",
+          "Если хотите, нарисуйте для неё знак одной линией.",
+          "Нажмите, чтобы открыть. Или удерживайте палец на тачпаде и рисуйте, когда телефон завибрирует."
+        ],
+        "notes": [
+          "Удерживайте команду, чтобы изменить её. В ней может быть несколько шагов, например: открыть приложение, подождать, нажать OK."
+        ]
+      },
+      {
+        "id": "widget",
+        "film": "widget",
+        "title": "Пульт на главном экране",
+        "steps": [
+          "Откройте настройки приложения и нажмите «Пульт на главном экране».",
+          "Удерживайте его, чтобы изменить размер. В одном ряду громкость и каналы, в нескольких — стрелки и ваши команды.",
+          "Нажимайте кнопки, не открывая приложение. Первая после паузы занимает около секунды."
+        ],
+        "premium": true
       },
       {
         "id": "motion",
@@ -996,7 +1299,7 @@
         "title": "Использовать фото своего пульта",
         "steps": [
           "Коснитесь имени телевизора, затем строки с фото.",
-          "Сфотографируйте пульт прямо сверху. Приложение найдёт кнопки и спросит только о тех, в которых не уверено.",
+          "Сфотографируйте пульт прямо сверху. Приложение найдёт кнопки. Незнакомая кнопка спросит, что она делает, при первом нажатии.",
           "Нажимайте кнопки прямо на фото."
         ],
         "premium": true
@@ -1034,9 +1337,10 @@
     "data": {
       "title": "Коротко о ваших данных",
       "facts": [
-        "Команды, тексты и имя телевизора остаются между телефоном и телевизором. Нет ни учётной записи, ни нашего сервера.",
+        "Команды, тексты и имя телевизора остаются между телефоном и телевизором. Нет ни учётной записи, ни нашего сервера. Если искать в браузере телевизора, он найдёт ваши слова через Google.",
         "Фото пульта остаётся на этом телефоне. Кнопки тоже находит сам телефон.",
         "Датчик движения читается, только пока палец на поле, и ничего не сохраняется.",
+        "Ваши команды, сохранённые сайты и рисунки остаются на этом телефоне. При открытии адрес уходит только на ваш телевизор.",
         "Реклама в бесплатной версии: Google AdMob получает ваш рекламный идентификатор и IP-адрес. В Premium рекламы нет.",
         "Покупки: когда вы открываете планы, RevenueCat получает случайный идентификатор и вашу покупку. Вашу карту мы не видим.",
         "Раз в день приложение читает небольшой файл настроек с argenext.com. Как любой сайт, он видит IP-адрес.",
